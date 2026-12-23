@@ -57,11 +57,14 @@ export function MuseumPiece({ src, width, height, alt, label }: Props) {
         </span>
       </button>
       <figcaption id={labelId} hidden={!open}>
-        <p className="artist">
-          {text(label.artist)} <span>({label.life})</span>
-        </p>
+        {label.artist && (
+          <p className="artist">
+            {text(label.artist)} {label.life && <span>({label.life})</span>}
+          </p>
+        )}
         <p className="work">
-          <cite>{text(label.title)}</cite>, {text(label.year)}
+          <cite>{text(label.title)}</cite>
+          {label.year && `, ${text(label.year)}`}
         </p>
         {label.facts.map((fact) => (
           <p className="fact" key={text(fact)}>

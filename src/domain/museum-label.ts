@@ -1,11 +1,11 @@
 import type { Text } from './localized';
 
 export interface MuseumLabel {
-  artist: Text;
+  artist?: Text;
   /** Years of birth and death. */
-  life: string;
+  life?: string;
   title: Text;
-  year: Text;
+  year?: Text;
   /** A few words, shown on the picture under the title. */
   summary: Text;
   /** Series, technique, size, collection: one line each. */

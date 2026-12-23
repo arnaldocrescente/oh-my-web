@@ -1,7 +1,8 @@
+import desk from '../assets/desk.webp';
+import { DESK } from '../content/desk';
 import { useText } from '../preferences/preferences';
-import desk from '../ui/art/starry-desk.svg?raw';
 import { BookShelf } from '../ui/BookShelf';
-import { Illustration } from '../ui/Illustration';
+import { MuseumPiece } from '../ui/MuseumPiece';
 import { Page } from '../ui/Page';
 import { SectionArticles } from '../ui/SectionArticles';
 import { Stack } from '../ui/Stack';
@@ -25,12 +26,15 @@ export function ProfessionalPage() {
         en: 'Study, projects, next steps.',
       })}
     >
-      <Illustration
-        svg={desk}
-        caption={text({
-          it: 'la scrivania, sotto le stelle',
-          en: 'the desk, under the stars',
-        })}
+      <MuseumPiece
+        src={desk}
+        width={1024}
+        height={576}
+        alt={{
+          it: 'Uno sviluppatore di spalle alla scrivania, davanti al codice, sotto un cielo stellato pieno di vortici',
+          en: 'A developer seen from behind at the desk, in front of the code, under a starry sky full of swirls',
+        }}
+        label={DESK}
       />
       <h2>{text({ it: 'Libri professionali', en: 'Professional books' })}</h2>
       <BookShelf shelf="professionale" />

@@ -56,3 +56,17 @@ describe('the picture of the personal section', () => {
     expect(label.hasAttribute('hidden')).toBe(true);
   });
 });
+
+describe('the pictures without a known artist', () => {
+  it.each([
+    ['/', /Ritratto di Arnaldo/, 'Ritratto low-poly, studio'],
+    ['/professionale', /La scrivania sotto le stelle/, 'versione precedente'],
+  ])('on %s open their label too', async (path, title, fact) => {
+    open(path);
+    await userEvent.click(screen.getByRole('button', { name: title }));
+    const label = document.querySelector('.museum-piece figcaption')!;
+    expect(label.hasAttribute('hidden')).toBe(false);
+    expect(label.textContent).toContain(fact);
+    expect(label.querySelector('.artist')).toBeNull();
+  });
+});

@@ -1,28 +1,22 @@
 import portrait from '../assets/portrait.webp';
-import { useText } from '../preferences/preferences';
+import { PORTRAIT } from '../content/portrait';
 import { Art } from './Art';
+import { MuseumPiece } from './MuseumPiece';
 
 export function Portrait({ stars }: { stars: string }) {
-  const text = useText();
   return (
-    <figure className="hero-art">
+    <div className="hero-art">
       <Art svg={stars} className="stars" />
-      <img
-        className="portrait"
+      <MuseumPiece
         src={portrait}
-        width="720"
-        height="1080"
-        alt={text({
+        width={720}
+        height={1080}
+        alt={{
           it: 'Ritratto low-poly di Arnaldo',
           en: 'Low-poly portrait of Arnaldo',
-        })}
+        }}
+        label={PORTRAIT}
       />
-      <figcaption>
-        {text({
-          it: 'ritratto low-poly, studio su fondo ocra',
-          en: 'low-poly portrait, study on ochre',
-        })}
-      </figcaption>
-    </figure>
+    </div>
   );
 }
