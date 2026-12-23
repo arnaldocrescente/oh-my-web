@@ -12,5 +12,5 @@ export interface MuseumLabel {
   facts: readonly Text[];
   text: Text;
   /** What was done to the original. */
-  version: Text;
+  version?: Text;
 }

@@ -72,7 +72,7 @@ export function MuseumPiece({ src, width, height, alt, label }: Props) {
           </p>
         ))}
         <p className="story">{text(label.text)}</p>
-        <p className="fact">{text(label.version)}</p>
+        {label.version && <p className="fact">{text(label.version)}</p>}
       </figcaption>
     </figure>
   );
