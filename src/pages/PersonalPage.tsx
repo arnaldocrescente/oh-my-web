@@ -31,7 +31,7 @@ export function PersonalPage() {
           en: 'the wave and the mountain',
         })}
       />
-      <h2>{text({ it: 'Libri letti', en: 'Books I have read' })}</h2>
+      <h2>{text({ it: 'La mia libreria', en: 'My library' })}</h2>
       <BookShelf shelf="personale" />
 
       <h2>{text({ it: 'Progetti personali', en: 'Personal projects' })}</h2>

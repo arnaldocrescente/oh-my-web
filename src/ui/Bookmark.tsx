@@ -10,7 +10,7 @@ interface Props {
 /** A ribbon that sticks out of the books being read right now. */
 export function Bookmark({ book, labelled }: Props) {
   const text = useText();
-  if (book.status !== 'reading') return null;
+  if (book.read !== 1) return null;
   return (
     <span className="bookmark" aria-hidden={!labelled}>
       {labelled && text(READING_LABEL)}

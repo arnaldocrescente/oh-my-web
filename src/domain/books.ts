@@ -1,7 +1,8 @@
 import { localized, type Localized, type Text } from './localized';
 
 export type Shelf = 'personale' | 'professionale';
-export type ReadingStatus = 'read' | 'reading' | 'next';
+/** 0: finished, 1: being read, 2: to read. */
+export type ReadingStatus = 0 | 1 | 2;
 export type BookFormat = 'paper' | 'audiobook';
 
 /** A book as written in `src/content/books.json`. */
@@ -13,11 +14,11 @@ export interface BookEntry {
   author: Text;
   /** Sets how thick the spine is. */
   pages?: number;
-  /** Defaults to `read`. `reading` puts a bookmark in the book. */
-  status?: ReadingStatus;
+  /** Defaults to 0. A book being read has a bookmark. */
+  read?: ReadingStatus;
   /** Nothing is shown when missing. */
   format?: BookFormat;
-  /** Shown in place of the status, for example the genre. */
+  /** For example the genre. Shown in place of “finished”. */
   tag?: Text;
   note?: Text;
   review?: Text;
@@ -33,8 +34,9 @@ export interface Book {
   shelf: Shelf;
   title: Localized;
   author: Localized;
-  status: ReadingStatus;
+  read: ReadingStatus;
   format?: BookFormat;
+  /** The genre and how far the reading is, as shown to the reader. */
   tag: Localized;
   color: string;
   pages?: number;
@@ -45,9 +47,9 @@ export interface Book {
 }
 
 const STATUS_LABELS: Record<ReadingStatus, Localized> = {
-  read: { it: 'letto', en: 'read' },
-  reading: { it: 'in lettura', en: 'reading' },
-  next: { it: 'prossimo', en: 'up next' },
+  0: { it: 'completo', en: 'finished' },
+  1: { it: 'sto leggendo', en: 'reading' },
+  2: { it: 'lo leggerò', en: 'to read' },
 };
 
 export const FORMAT_LABELS: Record<BookFormat, Localized> = {
@@ -55,7 +57,15 @@ export const FORMAT_LABELS: Record<BookFormat, Localized> = {
   audiobook: { it: 'audiolibro', en: 'audiobook' },
 };
 
-export const READING_LABEL = STATUS_LABELS.reading;
+export const READING_LABEL = STATUS_LABELS[1];
+
+function tagOf({ tag, read = 0 }: BookEntry): Localized {
+  const status = STATUS_LABELS[read];
+  if (!tag) return status;
+  const { it, en } = localized(tag);
+  if (read === 0) return { it, en };
+  return { it: `${it} · ${status.it}`, en: `${en} · ${status.en}` };
+}
 
 const COLORS = ['#2c6b8f', '#a84a2f', '#4a5a3a', '#1f3a5a', '#7a3a3a'];
 
@@ -64,13 +74,13 @@ const colorFor = (id: string) => {
   return COLORS[sum % COLORS.length]!;
 };
 
-export function toBook({ status = 'read', ...entry }: BookEntry): Book {
+export function toBook(entry: BookEntry): Book {
   return {
     ...entry,
-    status,
+    read: entry.read ?? 0,
     title: localized(entry.title),
     author: localized(entry.author),
-    tag: entry.tag ? localized(entry.tag) : STATUS_LABELS[status],
+    tag: tagOf(entry),
     note: entry.note ? localized(entry.note) : undefined,
     review: entry.review ? localized(entry.review) : undefined,
     color: entry.color ?? colorFor(entry.id),

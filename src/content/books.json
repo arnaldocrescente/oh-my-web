@@ -5,6 +5,7 @@
     "title": "Harry Potter",
     "author": "J. K. Rowling",
     "pages": 293,
+    "read": 0,
     "tag": "saga",
     "note": {
       "it": "Riletta più volte. Cresci con i personaggi, e ogni rilettura rivela qualcosa di diverso.",
@@ -23,6 +24,7 @@
     "title": "The Maze Runner",
     "author": "James Dashner",
     "pages": 407,
+    "read": 0,
     "tag": {
       "it": "trilogia",
       "en": "trilogy"
@@ -46,6 +48,7 @@
     },
     "author": "Alessandro Baricco",
     "pages": 227,
+    "read": 0,
     "tag": {
       "it": "romanzo",
       "en": "novel"
@@ -66,6 +69,7 @@
     "title": "Novecento",
     "author": "Alessandro Baricco",
     "pages": 64,
+    "read": 0,
     "tag": {
       "it": "monologo",
       "en": "monologue"
@@ -86,6 +90,7 @@
     "title": "Mr Gwyn",
     "author": "Alessandro Baricco",
     "pages": 158,
+    "read": 0,
     "tag": {
       "it": "romanzo",
       "en": "novel"
@@ -108,6 +113,7 @@
       "en": "The Prince of Mist"
     },
     "author": "Carlos Ruiz Zafón",
+    "read": 0,
     "tag": {
       "it": "gotico",
       "en": "gothic"
@@ -131,6 +137,7 @@
     },
     "author": "Douglas Adams",
     "pages": 212,
+    "read": 0,
     "tag": "sci-fi",
     "note": "42.",
     "review": {
@@ -148,6 +155,7 @@
       "en": "The Restaurant at the End of the Universe"
     },
     "author": "Douglas Adams",
+    "read": 0,
     "tag": "sci-fi",
     "note": {
       "it": "Seguito all’altezza.",
@@ -165,6 +173,7 @@
     "title": "The Witcher — saga",
     "author": "Andrzej Sapkowski",
     "pages": 372,
+    "read": 0,
     "tag": {
       "it": "saga fantasy",
       "en": "fantasy saga"
@@ -188,6 +197,7 @@
     },
     "author": "Robert Louis Stevenson",
     "pages": 237,
+    "read": 0,
     "tag": {
       "it": "avventura",
       "en": "adventure"
@@ -210,6 +220,7 @@
       "en": "Long John Silver"
     },
     "author": "Björn Larsson",
+    "read": 0,
     "tag": {
       "it": "avventura",
       "en": "adventure"
@@ -230,7 +241,7 @@
     "title": "AI Engineering",
     "author": "Chip Huyen",
     "pages": 534,
-    "status": "reading",
+    "read": 1,
     "note": {
       "it": "Sistemi LLM in produzione: evaluation, costi, guardrails.",
       "en": "LLM systems in production: evaluation, costs, guardrails."
@@ -247,7 +258,7 @@
     "title": "The Staff Engineer’s Path",
     "author": "Tanya Reilly",
     "pages": 250,
-    "status": "next",
+    "read": 2,
     "note": {
       "it": "Da senior a staff: ambito tecnico e politico.",
       "en": "From senior to staff: technical and political scope."
@@ -264,6 +275,7 @@
     "title": "Learning Domain-Driven Design",
     "author": "Vladik Khononov",
     "pages": 180,
+    "read": 0,
     "note": {
       "it": "DDD moderno, asciutto, applicabile.",
       "en": "Modern DDD, lean and applicable."
@@ -280,6 +292,7 @@
     "title": "Clean Code",
     "author": "Robert C. Martin",
     "pages": 431,
+    "read": 0,
     "note": {
       "it": "Discusso, citato, comunque utile come prima palestra.",
       "en": "Debated, quoted, still useful as a first training ground."
@@ -296,6 +309,7 @@
     "title": "Clean Architecture",
     "author": "Robert C. Martin",
     "pages": 432,
+    "read": 0,
     "note": "Boundaries, dependencies, layers.",
     "review": {
       "it": "Mi è piaciuto più di Clean Code. La parte sulle dependencies mi è tornata utile in mille refactoring.",
@@ -309,6 +323,7 @@
     "title": "Designing Data-Intensive Applications",
     "author": "Martin Kleppmann",
     "pages": 624,
+    "read": 0,
     "note": {
       "it": "Indispensabile.",
       "en": "Indispensable."
@@ -327,6 +342,7 @@
       "it": "certificazione",
       "en": "certification"
     },
+    "read": 0,
     "tag": {
       "it": "certificazione",
       "en": "certification"

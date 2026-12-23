@@ -16,7 +16,7 @@ describe('toBook', () => {
     expect(book).toMatchObject({
       title: same('DDIA'),
       author: same('Martin Kleppmann'),
-      tag: { it: 'letto', en: 'read' },
+      tag: { it: 'completo', en: 'finished' },
     });
     expect(book.color).toMatch(/^#/);
     expect(book.goodreads).toBeUndefined();
@@ -27,9 +27,11 @@ describe('toBook', () => {
     expect(toBook({ ...entry, title }).title).toEqual(title);
   });
 
-  it('shows the tag in place of the status', () => {
-    const book = toBook({ ...entry, status: 'next', tag: 'saga' });
-    expect(book.tag).toEqual(same('saga'));
-    expect(book.status).toBe('next');
+  it('adds the status to the tag, unless the book is finished', () => {
+    const tagWith = (read: BookEntry['read']) =>
+      toBook({ ...entry, read, tag: 'saga' }).tag.it;
+    expect(tagWith(0)).toBe('saga');
+    expect(tagWith(1)).toBe('saga · sto leggendo');
+    expect(tagWith(2)).toBe('saga · lo leggerò');
   });
 });

@@ -52,7 +52,7 @@ export function HomePage() {
         <div className="list">
           <ListItem
             to="/libri/aieng"
-            meta={text({ it: 'in lettura', en: 'reading' })}
+            meta={text({ it: 'sto leggendo', en: 'reading' })}
             title="AI Engineering"
             detail={text({
               it: 'Chip Huyen, sistemi LLM production-ready',
@@ -61,7 +61,7 @@ export function HomePage() {
           />
           <ListItem
             to="/libri/staff"
-            meta={text({ it: 'prossimo', en: 'up next' })}
+            meta={text({ it: 'lo leggerò', en: 'to read' })}
             title="The Staff Engineer’s Path"
             detail={text({
               it: 'Tanya Reilly, la traiettoria IC senior',

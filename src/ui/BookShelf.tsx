@@ -132,7 +132,7 @@ interface ShelfBookProps {
 function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
   const text = useText();
   const { height, width, thickness } = sizeOf(book);
-  const reading = book.status === 'reading';
+  const reading = book.read === 1;
   const name = [
     book.title,
     reading && READING_LABEL,
