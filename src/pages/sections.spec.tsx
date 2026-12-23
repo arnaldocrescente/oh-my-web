@@ -35,3 +35,13 @@ describe('a post tagged blog and personal', () => {
     expect(screen.queryByRole('heading', { name: TITLE })).toBeNull();
   });
 });
+
+describe('the picture of the personal section', () => {
+  it('comes with its museum label', () => {
+    open('/personale');
+    const picture = screen.getByRole('img', { name: /Hokusai in pixel art/ });
+    const label = picture.closest('figure')!.querySelector('figcaption')!;
+    expect(label.textContent).toContain('Katsushika Hokusai (1760–1849)');
+    expect(label.textContent).toContain('Metropolitan Museum');
+  });
+});

@@ -1,7 +1,8 @@
+import wave from '../assets/great-wave.png';
+import { GREAT_WAVE } from '../content/great-wave';
 import { useText } from '../preferences/preferences';
-import wave from '../ui/art/great-wave.svg?raw';
 import { BookShelf } from '../ui/BookShelf';
-import { Illustration } from '../ui/Illustration';
+import { MuseumPiece } from '../ui/MuseumPiece';
 import { Page } from '../ui/Page';
 import { SectionArticles } from '../ui/SectionArticles';
 
@@ -24,12 +25,15 @@ export function PersonalPage() {
         en: 'Books on my bedside table, projects I make by hand, music I play loud.',
       })}
     >
-      <Illustration
-        svg={wave}
-        caption={text({
-          it: 'l’onda e il monte',
-          en: 'the wave and the mountain',
-        })}
+      <MuseumPiece
+        src={wave}
+        width={1536}
+        height={768}
+        alt={{
+          it: 'La grande onda di Hokusai in pixel art: l’onda, le barche e il Fuji',
+          en: 'Hokusai’s Great Wave in pixel art: the wave, the boats and Mount Fuji',
+        }}
+        label={GREAT_WAVE}
       />
       <h2>{text({ it: 'La mia libreria', en: 'My library' })}</h2>
       <BookShelf shelf="personale" />
