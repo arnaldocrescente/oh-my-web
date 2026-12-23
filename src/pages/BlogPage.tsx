@@ -3,7 +3,7 @@ import { useText } from '../preferences/preferences';
 import night from '../ui/art/writing-night.svg?raw';
 import { Illustration } from '../ui/Illustration';
 import { Page } from '../ui/Page';
-import { PostGrid } from '../ui/PostGrid';
+import { PostCard } from '../ui/PostCard';
 import { RandomPostButton } from '../ui/RandomPostButton';
 
 export function BlogPage() {
@@ -38,7 +38,11 @@ export function BlogPage() {
             })}
           </p>
         )}
-        <PostGrid posts={posts} heading="h2" />
+        <div className="article-grid">
+          {posts.map((post) => (
+            <PostCard key={post.id} post={post} heading="h2" />
+          ))}
+        </div>
       </Page>
       <RandomPostButton />
     </>

@@ -3,8 +3,7 @@ import wave from '../ui/art/great-wave.svg?raw';
 import { BookShelf } from '../ui/BookShelf';
 import { Illustration } from '../ui/Illustration';
 import { Page } from '../ui/Page';
-import { ProjectGrid } from '../ui/ProjectGrid';
-import { SectionPosts } from '../ui/SectionPosts';
+import { SectionArticles } from '../ui/SectionArticles';
 
 export function PersonalPage() {
   const text = useText();
@@ -35,10 +34,8 @@ export function PersonalPage() {
       <h2>{text({ it: 'La mia libreria', en: 'My library' })}</h2>
       <BookShelf shelf="personale" />
 
-      <h2>{text({ it: 'Progetti personali', en: 'Personal projects' })}</h2>
-      <ProjectGrid section="personale" />
-
-      <SectionPosts tag="personal" />
+      <h2>{text({ it: 'Progetti e articoli', en: 'Projects and posts' })}</h2>
+      <SectionArticles section="personale" />
     </Page>
   );
 }

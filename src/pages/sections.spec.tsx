@@ -21,9 +21,17 @@ describe('a post tagged blog and personal', () => {
     expect(screen.getByRole('heading', { name: TITLE })).toBeTruthy();
   });
 
+  it('shares the grid with the projects', () => {
+    open('/personale');
+    const post = screen.getByRole('heading', { name: TITLE });
+    const project = screen.getByRole('heading', { name: 'arnaldo.link' });
+    expect(post.closest('.article-grid')).toBe(
+      project.closest('.article-grid'),
+    );
+  });
+
   it('is not listed in the professional section', () => {
     open('/professionale');
     expect(screen.queryByRole('heading', { name: TITLE })).toBeNull();
-    expect(screen.queryByRole('heading', { name: 'Articoli' })).toBeNull();
   });
 });

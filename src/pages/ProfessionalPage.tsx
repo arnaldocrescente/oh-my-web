@@ -3,8 +3,7 @@ import desk from '../ui/art/starry-desk.svg?raw';
 import { BookShelf } from '../ui/BookShelf';
 import { Illustration } from '../ui/Illustration';
 import { Page } from '../ui/Page';
-import { ProjectGrid } from '../ui/ProjectGrid';
-import { SectionPosts } from '../ui/SectionPosts';
+import { SectionArticles } from '../ui/SectionArticles';
 import { Stack } from '../ui/Stack';
 
 export function ProfessionalPage() {
@@ -36,10 +35,13 @@ export function ProfessionalPage() {
       <h2>{text({ it: 'Libri professionali', en: 'Professional books' })}</h2>
       <BookShelf shelf="professionale" />
 
-      <h2>{text({ it: 'Progetti e ruoli', en: 'Projects and roles' })}</h2>
-      <ProjectGrid section="professionale" />
-
-      <SectionPosts tag="professional" />
+      <h2>
+        {text({
+          it: 'Progetti, ruoli e articoli',
+          en: 'Projects, roles and posts',
+        })}
+      </h2>
+      <SectionArticles section="professionale" />
 
       <h2>Roadmap</h2>
       <blockquote className="pull">
