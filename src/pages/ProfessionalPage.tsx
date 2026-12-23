@@ -27,8 +27,8 @@ export function ProfessionalPage() {
       <Illustration
         svg={desk}
         caption={text({
-          it: 'la scrivania, sotto la notte stellata',
-          en: 'the desk, under the starry night',
+          it: 'la scrivania, sotto le stelle',
+          en: 'the desk, under the stars',
         })}
       />
       <h2>{text({ it: 'Libri professionali', en: 'Professional books' })}</h2>

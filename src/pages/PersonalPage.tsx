@@ -26,7 +26,10 @@ export function PersonalPage() {
     >
       <Illustration
         svg={wave}
-        caption={text({ it: 'dopo Hokusai', en: 'after Hokusai' })}
+        caption={text({
+          it: 'l’onda e il monte',
+          en: 'the wave and the mountain',
+        })}
       />
       <h2>{text({ it: 'Libri letti', en: 'Books I have read' })}</h2>
       <BookShelf shelf="personale" />

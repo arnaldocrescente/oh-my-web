@@ -52,8 +52,8 @@ export const PROJECTS: readonly Project[] = [
       {
         heading: { it: 'Navigazione e temi', en: 'Navigation and themes' },
         text: {
-          it: 'Le sezioni si sfogliano con le frecce o con WASD, e con uno swipe su mobile. I temi sono tre: chiaro, scuro e seppia per la lettura. I disegni si ispirano a Van Gogh e Hokusai.',
-          en: 'You browse the sections with the arrow keys or WASD, and with a swipe on mobile. There are three themes: light, dark, and sepia for reading. The drawings are inspired by Van Gogh and Hokusai.',
+          it: 'Le sezioni si sfogliano con le frecce o con WASD, e con uno swipe su mobile. I temi sono tre: chiaro, scuro e seppia per la lettura. I disegni si ispirano all’arte, con un tocco di digitale.',
+          en: 'You browse the sections with the arrow keys or WASD, and with a swipe on mobile. There are three themes: light, dark, and sepia for reading. The drawings are inspired by art, with a digital touch.',
         },
       },
       {

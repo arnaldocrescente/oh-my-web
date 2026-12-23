@@ -117,8 +117,8 @@ export function AboutPage() {
         <h2>Colophon</h2>
         <p>
           {text({
-            it: 'Ispirato alla Notte stellata di Van Gogh e alla Grande onda di Hokusai. Caratteri: Fraunces, Instrument Serif, JetBrains Mono. ',
-            en: 'Inspired by Van Gogh’s Starry Night and Hokusai’s Great Wave. Typefaces: Fraunces, Instrument Serif, JetBrains Mono. ',
+            it: 'Ispirato all’arte, con quel tocco di digitale che lo rende unico. Caratteri: Fraunces, Instrument Serif, JetBrains Mono. ',
+            en: 'Inspired by art, with the digital touch that makes it unique. Typefaces: Fraunces, Instrument Serif, JetBrains Mono. ',
           })}
           <a href="https://github.com/arnaldocrescente/oh-my-web">
             {text({ it: 'Codice sorgente', en: 'Source code' })}
