@@ -190,7 +190,7 @@ export const BOOKS: readonly Book[] = [
       en: 'LLM systems in production: evaluation, costs, guardrails.',
     },
     review: {
-      it: 'Il libro che mi mancava per smettere di considerare gli LLM una scatola magica. Capitoli su valutazione e costi sono oro.',
+      it: 'Il libro che mi mancava per smettere di considerare gli LLM una scatola magica. I capitoli su evaluation e costi sono oro.',
       en: 'The book I needed to stop treating LLMs as a magic box. The chapters on evaluation and costs are gold.',
     },
   },
@@ -250,11 +250,11 @@ export const BOOKS: readonly Book[] = [
     cover: '#3a3a3a',
     tag: { it: 'letto', en: 'read' },
     note: {
-      it: 'Boundaries, dipendenze, livelli.',
+      it: 'Boundaries, dependencies, layers.',
       en: 'Boundaries, dependencies, layers.',
     },
     review: {
-      it: 'Mi è piaciuto più di Clean Code. La parte sulle dipendenze mi è tornata utile in mille refactoring.',
+      it: 'Mi è piaciuto più di Clean Code. La parte sulle dependencies mi è tornata utile in mille refactoring.',
       en: 'I liked it more than Clean Code. The part on dependencies has helped me in countless refactorings.',
     },
   },
@@ -267,7 +267,7 @@ export const BOOKS: readonly Book[] = [
     tag: { it: 'letto', en: 'read' },
     note: { it: 'Indispensabile.', en: 'Indispensable.' },
     review: {
-      it: 'Il libro che cito più spesso. Storage, replicazione, consistenza spiegati con un livello di chiarezza raro.',
+      it: 'Il libro che cito più spesso. Storage, replication e consistency spiegati con un livello di chiarezza raro.',
       en: 'The book I quote most often. Storage, replication and consistency explained with rare clarity.',
     },
   },

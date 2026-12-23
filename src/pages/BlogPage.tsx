@@ -26,8 +26,8 @@ export function BlogPage() {
           </>
         }
         subtitle={text({
-          it: 'Note dal campo, letture commentate, appunti di architettura.',
-          en: 'Field notes, annotated readings, notes on architecture.',
+          it: 'Note dal campo, letture commentate, appunti di software architecture.',
+          en: 'Field notes, annotated readings, notes on software architecture.',
         })}
       >
         <Illustration

@@ -6,7 +6,7 @@ export const CV: Cv = {
   name: 'Arnaldo Crescente',
   headline: 'Senior Full Stack Engineer & Solution Architect',
   profile: {
-    it: 'Progetto e sviluppo piattaforme SaaS e a microservizi nel cloud, seguendo il sistema end-to-end. Scrivo il codice secondo le linee guida del “Clean Code” e con approcci che lo rendano manutenibile. Studio attivamente al di fuori dell’orario di lavoro per trovare le migliori soluzioni e rimanere aggiornato, e mi fa piacere prendere parte alla formazione del team.',
+    it: 'Progetto e sviluppo piattaforme SaaS e a microservices nel cloud, seguendo il sistema end-to-end. Scrivo il codice secondo le linee guida del “Clean Code” e con approcci che lo rendano manutenibile. Studio attivamente al di fuori dell’orario di lavoro per trovare le migliori soluzioni e rimanere aggiornato, e mi fa piacere prendere parte alla formazione del team.',
     en: 'I design and build SaaS and microservice platforms in the cloud, owning the system end to end. I write code following “Clean Code” guidelines and approaches that keep it maintainable. I actively study outside of work hours to find the best solutions and stay up to date, and I enjoy being involved in team training.',
   },
   links: [
@@ -34,7 +34,7 @@ export const CV: Cv = {
     {
       label: same('Cloud'),
       items: {
-        it: 'AWS serverless, Infrastructure as Code, SaaS multi-tenant',
+        it: 'AWS serverless, Infrastructure as Code, multi-tenant SaaS',
         en: 'AWS serverless, Infrastructure as Code, multi-tenant SaaS',
       },
     },
@@ -60,7 +60,7 @@ export const CV: Cv = {
           title: same('P&P Solution Architect'),
           from: '2024-02',
           description: {
-            it: 'Nell’unità “Product and Platform” sono responsabile del design e dello sviluppo di soluzioni innovative SaaS e basate su microservizi nel cloud. Adottiamo una vasta gamma di servizi AWS e pratiche di Infrastructure as Code per garantire la scalabilità e l’affidabilità delle infrastrutture.',
+            it: 'Nell’unità “Product and Platform” sono responsabile del design e dello sviluppo di soluzioni innovative SaaS e basate su microservices nel cloud. Adottiamo una vasta gamma di servizi AWS e pratiche di Infrastructure as Code per garantire la scalabilità e l’affidabilità delle infrastrutture.',
             en: 'Within the “Product and Platform” unit, I am responsible for designing and developing innovative SaaS and cloud-based microservices solutions. We leverage a wide range of AWS services and Infrastructure as Code practices to ensure the scalability and reliability of our infrastructures.',
           },
           tech: [
@@ -79,7 +79,7 @@ export const CV: Cv = {
           from: '2023-09',
           to: '2024-01',
           description: {
-            it: 'Coordinamento e sviluppo di un’applicazione per la pianificazione e l’automazione dei test nel settore automotive. Mi sono occupato della raccolta dei requisiti, della scrittura della documentazione e della produzione di GANTT a lungo termine.',
+            it: 'Coordinamento e sviluppo di un’applicazione per il planning e la test automation nel settore automotive. Mi sono occupato della raccolta dei requisiti, della scrittura della documentazione e della produzione di GANTT a lungo termine.',
             en: 'Coordination and development of an application for planning and automating tests in the automotive sector. I was responsible for requirements gathering, documentation writing and long-term GANTT chart production.',
           },
           tech: [
@@ -137,7 +137,7 @@ export const CV: Cv = {
           from: '2020-01',
           to: '2021-12',
           description: {
-            it: 'Ho progettato e sviluppato nuove soluzioni cloud per la gestione delle identità digitali, inclusi un microservizio di autenticazione condiviso tra vari applicativi e un nuovo portale per la pianificazione dei flussi di firma digitale con videoconferenza e aggiornamenti live. Mi sono occupato anche del deployment in ambienti cloud e on-premises.',
+            it: 'Ho progettato e sviluppato nuove soluzioni cloud per la gestione delle identità digitali, inclusi un microservice di autenticazione condiviso tra vari applicativi e un nuovo portale per la pianificazione dei flussi di firma digitale con videoconferenza e aggiornamenti live. Mi sono occupato anche del deployment in ambienti cloud e on-premises.',
             en: 'I designed and developed new cloud solutions for digital identity management, including an authentication microservice shared between various applications and a new portal for planning digital signature workflows with videoconferencing and live updates. I also handled deployment in cloud and on-premises environments.',
           },
           tech: [
@@ -274,7 +274,7 @@ export const CV: Cv = {
           from: '2015-03',
           to: '2015-05',
           description: {
-            it: 'Un gioco basato su Pac-Man ma con obiettivi diversi: codice strutturato simulando la programmazione a oggetti, labirinto come grafo implicito e un’IA che rende autonome le guardie.',
+            it: 'Un gioco basato su Pac-Man ma con obiettivi diversi: codice strutturato simulando l’object-oriented programming, labirinto come implicit graph e un’AI che rende autonome le guardie.',
             en: 'A game based on Pac-Man but with different goals: code structured to simulate object-oriented programming, the maze as an implicit graph and an AI that makes the guards autonomous.',
           },
           tech: ['C'],

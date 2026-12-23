@@ -36,7 +36,7 @@ export function AboutPage() {
         </p>
         <p>
           {text({
-            it: 'Al lavoro mi occupo del design di piattaforme distribuite, di ownership end-to-end del sistema e di mentoring del team tecnico.',
+            it: 'Al lavoro mi occupo del design di distributed platforms, di ownership end-to-end del sistema e di mentoring del team tecnico.',
             en: 'At work I design distributed platforms, own the system end to end and mentor the technical team.',
           })}
         </p>
@@ -97,7 +97,7 @@ export function AboutPage() {
                   />
                   <span className="stack-name">
                     {item.name}
-                    <span className="sub">{text(item.detail)}</span>
+                    <span className="sub">{item.detail}</span>
                   </span>
                   <span className="stack-yrs">
                     {item.years} {text({ it: 'anni', en: 'years' })}

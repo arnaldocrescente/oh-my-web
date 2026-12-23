@@ -29,8 +29,8 @@ export function HomePage() {
       >
         <p className="lead">
           {text({
-            it: 'Costruisco sistemi per mestiere e oggetti con le mani per piacere. Scrivo codice pulito e lo difendo in revisione; studio architetture distribuite; suono la chitarra, faccio trekking, lavoro il legno e il ferro.',
-            en: 'I build systems for a living and things with my hands for pleasure. I write clean code and defend it in review; I study distributed architectures; I play the guitar, go trekking, and work wood and iron.',
+            it: 'Costruisco sistemi per mestiere e oggetti con le mani per piacere. Scrivo Clean Code e lo difendo in code review; studio distributed systems; suono la chitarra, faccio trekking, lavoro il legno e il ferro.',
+            en: 'I build systems for a living and things with my hands for pleasure. I write Clean Code and defend it in code review; I study distributed systems; I play the guitar, go trekking, and work wood and iron.',
           })}
         </p>
         <div className="btn-row">

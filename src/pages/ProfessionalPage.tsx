@@ -41,7 +41,7 @@ export function ProfessionalPage() {
           meta={text({ it: 'dal 2024', en: 'since 2024' })}
           title="Solution Architecture"
           detail={text({
-            it: 'piattaforme distribuite, ownership end-to-end, mentoring',
+            it: 'distributed platforms, ownership end-to-end, mentoring',
             en: 'distributed platforms, end-to-end ownership, mentoring',
           })}
         />
@@ -52,7 +52,7 @@ export function ProfessionalPage() {
             en: 'Internal design system',
           })}
           detail={text({
-            it: 'componenti, token, developer experience',
+            it: 'components, tokens, developer experience',
             en: 'components, tokens, developer experience',
           })}
         />
@@ -60,7 +60,7 @@ export function ProfessionalPage() {
           meta="talk"
           title="DevOps & team culture"
           detail={text({
-            it: 'interventi su pratiche di ingegneria scalabili',
+            it: 'talk su engineering practices che scalano',
             en: 'talks on engineering practices that scale',
           })}
         />
@@ -74,7 +74,7 @@ export function ProfessionalPage() {
       <h2>Roadmap</h2>
       <blockquote className="pull">
         {text({
-          it: 'In corso: AI Engineering. In programma: percorso da Staff Engineer, sistemi distribuiti applicati, algoritmi probabilistici.',
+          it: 'In corso: AI Engineering. In programma: percorso da Staff Engineer, applied distributed systems, probabilistic algorithms.',
           en: 'In progress: AI Engineering. Planned: the Staff Engineer path, applied distributed systems, probabilistic algorithms.',
         })}
       </blockquote>

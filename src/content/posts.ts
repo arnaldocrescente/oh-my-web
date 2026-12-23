@@ -15,7 +15,7 @@ export const POSTS: readonly Post[] = [
       it: 'Come traduco requisiti confusi in un design documentabile — un template che uso ogni lunedì.',
       en: 'How I turn fuzzy requirements into a design you can document: a template I use every Monday.',
     },
-    tag: { it: 'architettura', en: 'architecture' },
+    tag: { it: 'architecture', en: 'architecture' },
     minutes: 8,
     art: 'desk',
     body: [
@@ -85,7 +85,7 @@ export const POSTS: readonly Post[] = [
     art: 'wave',
     body: [
       {
-        text: 'Tutti dicono di "fare DDD". Pochi mi sanno spiegare cosa intendono. Dopo qualche anno passato a tradurre il libro blu in codice vero, ho capito che il valore di DDD non è nella tassonomia (entity, value object, aggregate root) ma in *una sola idea politica*: il bounded context.',
+        text: 'Tutti dicono di "fare DDD". Pochi mi sanno spiegare cosa intendono. Dopo qualche anno passato a tradurre il Blue Book in codice vero, ho capito che il valore di DDD non è nella tassonomia (entity, value object, aggregate root) ma in *una sola idea politica*: il bounded context.',
       },
       {
         heading: 'Bounded context come confine organizzativo',
@@ -93,7 +93,7 @@ export const POSTS: readonly Post[] = [
       },
       {
         heading: 'Lo strumento più sottovalutato: il context map',
-        text: 'Il context map è la mappa politica del sistema. Mostra le relazioni di potere tra contesti — chi è upstream, chi è downstream, chi accetta il modello dell’altro e chi no. La uso in ogni discussione di architettura.',
+        text: 'Il context map è la mappa politica del sistema. Mostra le relazioni di potere tra context — chi è upstream, chi è downstream, chi accetta il modello dell’altro e chi no. La uso in ogni discussione di architettura.',
       },
     ],
   },
@@ -145,11 +145,11 @@ export const POSTS: readonly Post[] = [
       },
       {
         heading: 'Dove brilla',
-        text: 'Servizi piccoli, con I/O semplice, dove il deploy come singolo binario è un valore reale. Latenze prevedibili, footprint ridotto, ottimo onboarding per chi viene da altri stack.',
+        text: 'Servizi piccoli, con I/O semplice, dove il deploy come single binary è un valore reale. Latency prevedibile, footprint ridotto, ottimo onboarding per chi viene da altri stack.',
       },
       {
         heading: 'Dove scotta',
-        text: 'Modelli di dominio ricchi. Scrivere DDD pesante in Go significa combattere il linguaggio. Anche la parte di error handling, dopo un certo livello di nesting, smette di essere "esplicita" e diventa solo verbosa.',
+        text: 'Rich domain model. Scrivere DDD pesante in Go significa combattere il linguaggio. Anche la parte di error handling, dopo un certo livello di nesting, smette di essere "esplicita" e diventa solo verbosa.',
       },
       {
         heading: 'Quando lo userei ancora',
@@ -178,7 +178,7 @@ export const POSTS: readonly Post[] = [
       },
       {
         heading: 'Capitoli che invecchiano benissimo',
-        text: 'Tutto il blocco su replicazione e consistenza. Il capitolo sui log come astrazione fondamentale. La parte su batch vs stream processing è ancora il modo migliore di spiegarli a un junior.',
+        text: 'Tutto il blocco su replication e consistency. Il capitolo sui log come astrazione fondamentale. La parte su batch vs stream processing è ancora il modo migliore di spiegarli a un junior.',
       },
       {
         heading: 'Capitoli che oggi salterei',
@@ -236,7 +236,7 @@ export const POSTS: readonly Post[] = [
       },
       {
         heading: 'Dove brilla',
-        text: 'Latenza percepita su asset dinamici personalizzati: A/B testing, geo-routing, autenticazione leggera. Tutto ciò che è "decisione veloce, payload piccolo".',
+        text: 'Perceived latency su asset dinamici personalizzati: A/B testing, geo-routing, autenticazione leggera. Tutto ciò che è "decisione veloce, payload piccolo".',
       },
       {
         heading: 'Dove scotta',
