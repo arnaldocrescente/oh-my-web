@@ -32,8 +32,8 @@ export function BlogPage() {
           width={1600}
           height={900}
           alt={{
-            it: 'Una scrivania con tastiera e mouse molli che colano dal bordo, un monitor intatto con quattro AI agents, un orologio molle al muro e una persona molle abbandonata sulla sedia',
-            en: 'A desk with a limp keyboard and mouse dripping off its edge, an intact monitor with four AI agents, a limp clock on the wall and a limp person slumped over the chair',
+            it: 'Una scrivania con tastiera e mouse molli che colano dal bordo, un monitor intatto con quattro AI agents, due orologi molli e una persona molle abbandonata sulla sedia, davanti a un mare calmo',
+            en: 'A desk with a limp keyboard and mouse dripping off its edge, an intact monitor with four AI agents, two limp clocks and a limp person slumped over the chair, by a calm sea',
           }}
           label={MELTING_TIME}
         />

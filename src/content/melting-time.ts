@@ -8,8 +8,8 @@ export const MELTING_TIME: MuseumLabel = {
   },
   facts: [
     {
-      it: 'Scena surrealista in grafica 3D',
-      en: 'Surrealist scene in 3D graphics',
+      it: 'Scena surrealista in grafica 3D, resa come un olio',
+      en: 'Surrealist scene in 3D graphics, finished like an oil painting',
     },
   ],
   text: {
