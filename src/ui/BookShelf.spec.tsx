@@ -70,7 +70,7 @@ describe('BookShelf', () => {
     expect(toRead[0]!.querySelector('.spine .to-read-dot')).toBeTruthy();
     expect(toRead[0]!.querySelector('.face .to-read-dot')).toBeTruthy();
     expect(
-      screen.getByRole('button', { name: /Staff.*non iniziato/ }),
+      screen.getByRole('button', { name: /Go Programming.*non iniziato/ }),
     ).toBeTruthy();
   });
 

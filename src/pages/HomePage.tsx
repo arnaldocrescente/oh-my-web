@@ -51,21 +51,21 @@ export function HomePage() {
         <h2>{text({ it: 'In questo momento', en: 'Right now' })}</h2>
         <div className="list">
           <ListItem
-            to="/libri/aieng"
-            meta={text({ it: 'in corso', en: 'in progress' })}
-            title="AI Engineering"
-            detail={text({
-              it: 'Chip Huyen, sistemi LLM production-ready',
-              en: 'Chip Huyen, production-ready LLM systems',
-            })}
-          />
-          <ListItem
             to="/libri/staff"
-            meta={text({ it: 'non iniziato', en: 'not started' })}
+            meta={text({ it: 'in corso', en: 'in progress' })}
             title="The Staff Engineer’s Path"
             detail={text({
               it: 'Tanya Reilly, la traiettoria IC senior',
               en: 'Tanya Reilly, the senior IC path',
+            })}
+          />
+          <ListItem
+            to="/libri/go"
+            meta={text({ it: 'non iniziato', en: 'not started' })}
+            title="The Go Programming Language"
+            detail={text({
+              it: 'Donovan e Kernighan, il prossimo sullo scaffale',
+              en: 'Donovan and Kernighan, next on the shelf',
             })}
           />
           <ListItem

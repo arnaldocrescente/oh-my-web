@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { sizeOf } from './book-size';
+import { isCrowded, sizeOf } from './book-size';
 
 const thickness = (pages?: number) => sizeOf({ id: 'x', pages }).thickness;
 
@@ -23,5 +23,14 @@ describe('sizeOf', () => {
 
   it('gives a typical thickness when the pages are unknown', () => {
     expect(thickness()).toBe(thickness(300));
+  });
+});
+
+describe('isCrowded', () => {
+  it('tells when a long title does not fit on a thin spine', () => {
+    const title = 'Information Security of Intelligent Vehicles Communication';
+    expect(isCrowded(title, 40)).toBe(true);
+    expect(isCrowded(title, 80)).toBe(false);
+    expect(isCrowded('Clean Code', 30)).toBe(false);
   });
 });

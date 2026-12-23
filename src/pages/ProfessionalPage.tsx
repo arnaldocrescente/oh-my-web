@@ -50,8 +50,8 @@ export function ProfessionalPage() {
       <h2>Roadmap</h2>
       <blockquote className="pull">
         {text({
-          it: 'In corso: AI Engineering. In programma: percorso da Staff Engineer, applied distributed systems, probabilistic algorithms.',
-          en: 'In progress: AI Engineering. Planned: the Staff Engineer path, applied distributed systems, probabilistic algorithms.',
+          it: 'In corso: The Staff Engineer’s Path. In programma: Go, applied distributed systems, probabilistic algorithms.',
+          en: 'In progress: The Staff Engineer’s Path. Planned: Go, applied distributed systems, probabilistic algorithms.',
         })}
       </blockquote>
 

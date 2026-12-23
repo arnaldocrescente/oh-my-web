@@ -122,6 +122,9 @@
   overflow: hidden;
   font: 500 15px/1.15 var(--serif);
 }
+.spine-title[data-crowded] {
+  font-size: 12px;
+}
 .spine-author {
   flex: none;
   font: italic 14px/1 var(--display);

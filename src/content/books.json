@@ -2174,7 +2174,8 @@
     "title": "AI Engineering",
     "author": "Chip Huyen",
     "pages": 534,
-    "read": 1,
+    "read": 0,
+    "format": "paper",
     "note": {
       "it": "Sistemi LLM in produzione: evaluation, costi, guardrails.",
       "en": "LLM systems in production: evaluation, costs, guardrails."
@@ -2183,6 +2184,7 @@
       "it": "Il libro che mi mancava per smettere di considerare gli LLM una scatola magica. I capitoli su evaluation e costi sono oro.",
       "en": "The book I needed to stop treating LLMs as a magic box. The chapters on evaluation and costs are gold."
     },
+    "cover": "https://m.media-amazon.com/images/P/1098166302.01._SCLZZZZZZZ_.jpg",
     "color": "#1f3a8a"
   },
   {
@@ -2191,15 +2193,12 @@
     "title": "The Staff Engineer’s Path",
     "author": "Tanya Reilly",
     "pages": 250,
-    "read": 2,
+    "read": 1,
     "note": {
       "it": "Da senior a staff: ambito tecnico e politico.",
       "en": "From senior to staff: technical and political scope."
     },
-    "review": {
-      "it": "In coda di lettura. Le recensioni promettono molto sull’asse \"influenza senza autorità\".",
-      "en": "In my reading queue. The reviews promise a lot on “influence without authority”."
-    },
+    "cover": "https://m.media-amazon.com/images/P/1098118731.01._SCLZZZZZZZ_.jpg",
     "color": "#2c6b8f"
   },
   {
@@ -2207,8 +2206,9 @@
     "shelf": "professionale",
     "title": "Learning Domain-Driven Design",
     "author": "Vladik Khononov",
-    "pages": 180,
+    "pages": 342,
     "read": 0,
+    "format": "paper",
     "note": {
       "it": "DDD moderno, asciutto, applicabile.",
       "en": "Modern DDD, lean and applicable."
@@ -2217,6 +2217,7 @@
       "it": "Versione contemporanea del Blue Book di Evans, senza lo zucchero accademico. La parte sui bounded context è la più lucida che ho letto.",
       "en": "A contemporary take on Evans’ Blue Book, without the academic sugar. The part on bounded contexts is the clearest I have read."
     },
+    "cover": "https://m.media-amazon.com/images/P/1098100131.01._SCLZZZZZZZ_.jpg",
     "color": "#a84a2f"
   },
   {
@@ -2226,6 +2227,7 @@
     "author": "Robert C. Martin",
     "pages": 431,
     "read": 0,
+    "format": "paper",
     "note": {
       "it": "Discusso, citato, comunque utile come prima palestra.",
       "en": "Debated, quoted, still useful as a first training ground."
@@ -2234,6 +2236,7 @@
       "it": "Da leggere e poi mettere in discussione. Il valore non sta nelle regole ma nel ragionare sull’estetica del codice.",
       "en": "Read it, then question it. The value is not in the rules but in thinking about the aesthetics of code."
     },
+    "cover": "https://m.media-amazon.com/images/P/0132350882.01._SCLZZZZZZZ_.jpg",
     "color": "#1a1a1a"
   },
   {
@@ -2243,11 +2246,13 @@
     "author": "Robert C. Martin",
     "pages": 432,
     "read": 0,
+    "format": "paper",
     "note": "Boundaries, dependencies, layers.",
     "review": {
       "it": "Mi è piaciuto più di Clean Code. La parte sulle dependencies mi è tornata utile in mille refactoring.",
       "en": "I liked it more than Clean Code. The part on dependencies has helped me in countless refactorings."
     },
+    "cover": "https://m.media-amazon.com/images/P/0134494164.01._SCLZZZZZZZ_.jpg",
     "color": "#3a3a3a"
   },
   {
@@ -2257,6 +2262,7 @@
     "author": "Martin Kleppmann",
     "pages": 624,
     "read": 0,
+    "format": "paper",
     "note": {
       "it": "Indispensabile.",
       "en": "Indispensable."
@@ -2265,17 +2271,17 @@
       "it": "Il libro che cito più spesso. Storage, replication e consistency spiegati con un livello di chiarezza raro.",
       "en": "The book I quote most often. Storage, replication and consistency explained with rare clarity."
     },
+    "cover": "https://m.media-amazon.com/images/P/1449373321.01._SCLZZZZZZZ_.jpg",
     "color": "#5a3a1a"
   },
   {
     "id": "awsdev",
     "shelf": "professionale",
-    "title": "AWS Certified Developer · Associate",
-    "author": {
-      "it": "certificazione",
-      "en": "certification"
-    },
+    "title": "AWS Certified Developer Official Study Guide",
+    "author": "Nick Alteen",
+    "pages": 504,
     "read": 0,
+    "format": "paper",
     "tag": {
       "it": "certificazione",
       "en": "certification"
@@ -2288,6 +2294,346 @@
       "it": "Più operativo che concettuale. Utile per fissare i nomi dei servizi e i pattern minimi.",
       "en": "More operational than conceptual. Useful to fix service names and the basic patterns."
     },
+    "cover": "https://m.media-amazon.com/images/P/1119508193.01._SCLZZZZZZZ_.jpg",
     "color": "#c79428"
+  },
+  {
+    "id": "building-microservices",
+    "shelf": "professionale",
+    "title": "Building Microservices",
+    "author": "Sam Newman",
+    "pages": 612,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Seconda edizione: come dividere un sistema in microservices, farli comunicare e portarli in produzione.",
+      "en": "Second edition: how to split a system into microservices, make them talk and run them in production."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1492034029.01._SCLZZZZZZZ_.jpg",
+    "color": "#b8462f"
+  },
+  {
+    "id": "production-ready-microservices",
+    "shelf": "professionale",
+    "title": "Production-Ready Microservices",
+    "author": "Susan J. Fowler",
+    "pages": 172,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Gli standard che rendono un microservice affidabile: stability, scalability, monitoring, documentazione.",
+      "en": "The standards that make a microservice reliable: stability, scalability, monitoring, documentation."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1491965975.01._SCLZZZZZZZ_.jpg",
+    "color": "#5b2a7a"
+  },
+  {
+    "id": "pragmatic-programmer",
+    "shelf": "professionale",
+    "title": "The Pragmatic Programmer",
+    "author": "David Thomas, Andrew Hunt",
+    "pages": 352,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Edizione del ventesimo anniversario: DRY, orthogonality, tracer bullets e cura del mestiere.",
+      "en": "20th anniversary edition: DRY, orthogonality, tracer bullets and care for the craft."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0135957052.01._SCLZZZZZZZ_.jpg",
+    "color": "#6b5442"
+  },
+  {
+    "id": "goos",
+    "shelf": "professionale",
+    "title": "Growing Object-Oriented Software, Guided by Tests",
+    "author": "Steve Freeman, Nat Pryce",
+    "pages": 358,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "TDD dall’esterno verso l’interno: acceptance test, mock objects e design che emerge dai test.",
+      "en": "Outside-in TDD: acceptance tests, mock objects and design that emerges from the tests."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0321503627.01._SCLZZZZZZZ_.jpg",
+    "color": "#1f2a33"
+  },
+  {
+    "id": "clean-coder",
+    "shelf": "professionale",
+    "title": "The Clean Coder",
+    "author": "Robert C. Martin",
+    "pages": 256,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Un codice di condotta: stime, impegni, saper dire di no.",
+      "en": "A code of conduct: estimates, commitments, knowing how to say no."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0137081073.01._SCLZZZZZZZ_.jpg",
+    "color": "#4a2f6b"
+  },
+  {
+    "id": "go",
+    "shelf": "professionale",
+    "title": "The Go Programming Language",
+    "author": "Alan A. A. Donovan, Brian W. Kernighan",
+    "pages": 380,
+    "read": 2,
+    "format": "paper",
+    "note": {
+      "it": "Il linguaggio Go dalle basi a goroutine, channel, testing e reflection.",
+      "en": "The Go language from the basics to goroutines, channels, testing and reflection."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0134190440.01._SCLZZZZZZZ_.jpg",
+    "color": "#2f8fc4"
+  },
+  {
+    "id": "fundamentals-data-engineering",
+    "shelf": "professionale",
+    "title": "Fundamentals of Data Engineering",
+    "author": "Joe Reis, Matt Housley",
+    "pages": 450,
+    "read": 0,
+    "note": {
+      "it": "Il ciclo di vita del data engineering: generation, storage, ingestion, transformation, serving.",
+      "en": "The data engineering lifecycle: generation, storage, ingestion, transformation, serving."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1098108302.01._SCLZZZZZZZ_.jpg",
+    "color": "#a5532a"
+  },
+  {
+    "id": "rest-api-design-rulebook",
+    "shelf": "professionale",
+    "title": "REST API Design Rulebook",
+    "author": "Mark Massé",
+    "pages": 112,
+    "read": 0,
+    "note": {
+      "it": "Regole concrete per progettare REST API coerenti: URI, metodi HTTP, metadata, rappresentazioni.",
+      "en": "Concrete rules to design consistent REST APIs: URIs, HTTP methods, metadata, representations."
+    },
+    "cover": "https://m.media-amazon.com/images/P/B005XE5A7Q.01._SCLZZZZZZZ_.jpg",
+    "color": "#1a9a94"
+  },
+  {
+    "id": "building-software-platforms",
+    "shelf": "professionale",
+    "title": "Building Software Platforms",
+    "author": "Pablo Bermejo",
+    "pages": 253,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Dalla migrazione in cloud a una piattaforma SaaS su AWS.",
+      "en": "From cloud migration to a SaaS platform on AWS."
+    },
+    "cover": "https://m.media-amazon.com/images/P/B09L56CZKD.01._SCLZZZZZZZ_.jpg",
+    "color": "#24282b"
+  },
+  {
+    "id": "applied-cryptography",
+    "shelf": "professionale",
+    "title": "Applied Cryptography",
+    "author": "Bruce Schneier",
+    "pages": 784,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Protocolli, algoritmi e codice sorgente in C. Edizione del ventesimo anniversario.",
+      "en": "Protocols, algorithms and source code in C. 20th anniversary edition."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1119096723.01._SCLZZZZZZZ_.jpg",
+    "color": "#7a1f24"
+  },
+  {
+    "id": "crittografia-reti",
+    "shelf": "professionale",
+    "title": {
+      "it": "Crittografia e sicurezza delle reti",
+      "en": "Cryptography and Network Security"
+    },
+    "author": "William Stallings",
+    "pages": 694,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Dai cifrari classici alla crittografia a chiave pubblica, fino ai protocolli di sicurezza in rete.",
+      "en": "From classical ciphers to public-key cryptography and network security protocols."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8838663777.01._SCLZZZZZZZ_.jpg",
+    "color": "#c2571f"
+  },
+  {
+    "id": "vehicles-security",
+    "shelf": "professionale",
+    "title": "Information Security of Intelligent Vehicles Communication",
+    "author": "Madhusudan Singh",
+    "pages": 245,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "La sicurezza delle comunicazioni tra veicoli intelligenti: minacce, trust e possibili soluzioni.",
+      "en": "Security of the communication between intelligent vehicles: threats, trust and possible solutions."
+    },
+    "cover": "https://m.media-amazon.com/images/P/9811622167.01._SCLZZZZZZZ_.jpg",
+    "color": "#c23b2e"
+  },
+  {
+    "id": "intelligenza-artificiale",
+    "shelf": "professionale",
+    "title": {
+      "it": "Intelligenza artificiale. Un approccio moderno, vol. 1",
+      "en": "Artificial Intelligence: A Modern Approach, vol. 1"
+    },
+    "author": "Stuart Russell, Peter Norvig",
+    "pages": 704,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Agenti, ricerca, logica, pianificazione e incertezza. Terza edizione.",
+      "en": "Agents, search, logic, planning and uncertainty. Third edition."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8871925939.01._SCLZZZZZZZ_.jpg",
+    "color": "#c47a2c"
+  },
+  {
+    "id": "reti-neurali",
+    "shelf": "professionale",
+    "title": {
+      "it": "Reti neurali e neurofuzzy",
+      "en": "Neural Networks and Neuro-Fuzzy"
+    },
+    "author": "Marco Buttolo",
+    "pages": 136,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Reti neurali e fuzzy logic, con esempi pratici e librerie open source.",
+      "en": "Neural networks and fuzzy logic, with practical examples and open source libraries."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8897599583.01._SCLZZZZZZZ_.jpg",
+    "color": "#2d5fa8"
+  },
+  {
+    "id": "hci",
+    "shelf": "professionale",
+    "title": "Human-Computer Interaction",
+    "author": "Luciano Gamberini, Luca Chittaro, Fabio Paternò",
+    "pages": 336,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "I fondamenti dell’interazione tra persone e computer: usabilità, progettazione, evaluation.",
+      "en": "The foundations of human-computer interaction: usability, design, evaluation."
+    },
+    "color": "#1f4fa3"
+  },
+  {
+    "id": "cpp",
+    "shelf": "professionale",
+    "title": {
+      "it": "C++. Linguaggio, libreria standard, principi di programmazione",
+      "en": "The C++ Programming Language"
+    },
+    "author": "Bjarne Stroustrup",
+    "pages": 1257,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Quarta edizione: il C++11 raccontato da chi ha creato il linguaggio.",
+      "en": "Fourth edition: C++11 told by the creator of the language."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8865184485.01._SCLZZZZZZZ_.jpg",
+    "color": "#1b2147"
+  },
+  {
+    "id": "java",
+    "shelf": "professionale",
+    "title": {
+      "it": "Java. La guida completa",
+      "en": "Java: The Complete Reference"
+    },
+    "author": "Herbert Schildt",
+    "pages": 1166,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Ottava edizione, aggiornata a Java SE 7.",
+      "en": "Eighth edition, updated to Java SE 7."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8838667667.01._SCLZZZZZZZ_.jpg",
+    "color": "#5d7fa3"
+  },
+  {
+    "id": "imparare-python",
+    "shelf": "professionale",
+    "title": {
+      "it": "Imparare Python",
+      "en": "Learning Python"
+    },
+    "author": "Mark Lutz",
+    "pages": 1100,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Quarta edizione: Python 2.6 e 3, dai tipi di base a classi e decorator.",
+      "en": "Fourth edition: Python 2.6 and 3, from core types to classes and decorators."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8848125956.01._SCLZZZZZZZ_.jpg",
+    "color": "#23307a"
+  },
+  {
+    "id": "csharp",
+    "shelf": "professionale",
+    "title": {
+      "it": "Programmare con C# 5. Guida completa",
+      "en": "Programming with C# 5"
+    },
+    "author": "Antonio Pelleriti",
+    "pages": 783,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Dalla sintassi alla programmazione asincrona, fino alle app per Windows e web.",
+      "en": "From the syntax to asynchronous programming, up to Windows and web apps."
+    },
+    "cover": "https://m.media-amazon.com/images/P/B00L990DGC.01._SCLZZZZZZZ_.jpg",
+    "color": "#3f86c8"
+  },
+  {
+    "id": "php6",
+    "shelf": "professionale",
+    "title": {
+      "it": "PHP 6. Guida per lo sviluppatore",
+      "en": "Professional PHP6"
+    },
+    "author": "Ed Lecky-Thompson, Steven D. Nowicki, Thomas Myer",
+    "pages": 656,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "La versione di PHP mai uscita: object-oriented, design pattern e architettura di applicazioni web.",
+      "en": "The PHP version that never shipped: object-oriented code, design patterns and web application architecture."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8820343592.01._SCLZZZZZZZ_.jpg",
+    "color": "#b01c22"
+  },
+  {
+    "id": "gnu-linux",
+    "shelf": "professionale",
+    "title": {
+      "it": "Amministrare GNU/Linux",
+      "en": "Administering GNU/Linux"
+    },
+    "author": "Simone Piccardi",
+    "pages": 678,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Quarta edizione: shell, filesystem, servizi e rete, con la preparazione all’esame LPIC-1.",
+      "en": "Fourth edition: shell, filesystem, services and networking, with LPIC-1 exam preparation."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1326160842.01._SCLZZZZZZZ_.jpg",
+    "color": "#d9861f"
   }
 ]

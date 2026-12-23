@@ -24,7 +24,7 @@ import {
 } from '../domain/shelf-order';
 import { stepOf } from '../navigation/key-intent';
 import { usePreferences, useText } from '../preferences/preferences';
-import { sizeOf } from './book-size';
+import { isCrowded, sizeOf } from './book-size';
 import { BookCover } from './BookCover';
 import { AudiobookBadge, BookFormat } from './BookFormat';
 import { ReadingMark } from './ReadingMark';
@@ -215,7 +215,12 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
           aria-label={name}
         >
           <ReadingMark book={book} />
-          <span className="spine-title">{text(book.title)}</span>
+          <span
+            className="spine-title"
+            data-crowded={isCrowded(text(book.title), thickness) || undefined}
+          >
+            {text(book.title)}
+          </span>
           <span className="spine-author">{surnameOf(text(book.author))}</span>
           <AudiobookBadge book={book} />
         </button>

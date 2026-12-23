@@ -22,3 +22,12 @@ export function sizeOf({
   const width = format === 'audiobook' ? height : (height * 2) / 3;
   return { height, width, thickness: thicknessOf(pages) };
 }
+
+/** Rough measures of `.spine-title` in books.css, at its normal size. */
+const CHARS_PER_LINE = 22;
+const LINE_WIDTH = 17.25;
+
+/** Whether the title needs more lines than a spine this thick can hold. */
+export function isCrowded(title: string, thickness: number) {
+  return Math.ceil(title.length / CHARS_PER_LINE) * LINE_WIDTH > thickness;
+}
