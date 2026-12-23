@@ -52,7 +52,7 @@ export function HomePage() {
         <div className="list">
           <ListItem
             to="/libri/aieng"
-            meta={text({ it: 'sto leggendo', en: 'reading' })}
+            meta={text({ it: 'in corso', en: 'in progress' })}
             title="AI Engineering"
             detail={text({
               it: 'Chip Huyen, sistemi LLM production-ready',

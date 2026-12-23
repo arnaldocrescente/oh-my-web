@@ -31,7 +31,7 @@ describe('toBook', () => {
     const tagWith = (read: BookEntry['read']) =>
       toBook({ ...entry, read, tag: 'saga' }).tag.it;
     expect(tagWith(0)).toBe('saga');
-    expect(tagWith(1)).toBe('saga · sto leggendo');
+    expect(tagWith(1)).toBe('saga · in corso');
     expect(tagWith(2)).toBe('saga · lo leggerò');
   });
 });

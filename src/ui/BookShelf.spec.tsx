@@ -55,7 +55,7 @@ describe('BookShelf', () => {
     expect(reading).toHaveLength(1);
     expect(reading[0]!.querySelector('.spine .bookmark')).toBeTruthy();
     expect(reading[0]!.querySelector('.face .bookmark')!.textContent).toBe(
-      'sto leggendo',
+      'in corso',
     );
   });
 

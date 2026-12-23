@@ -48,7 +48,7 @@ export interface Book {
 
 export const STATUS_LABELS: Record<ReadingStatus, Localized> = {
   0: { it: 'completo', en: 'finished' },
-  1: { it: 'sto leggendo', en: 'reading' },
+  1: { it: 'in corso', en: 'in progress' },
   2: { it: 'lo leggerò', en: 'to read' },
 };
 
