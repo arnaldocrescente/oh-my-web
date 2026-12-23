@@ -126,7 +126,7 @@
   background: none;
   transition: padding-left 0.25s ease;
 }
-a.list-item:hover {
+.list-item:hover {
   padding-left: 10px;
 }
 .list-item .meta {
@@ -149,6 +149,44 @@ a.list-item:hover {
 }
 .list-item:hover .arr {
   color: var(--terra);
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted);
+  font: 13px/1 var(--mono);
+}
+.stepper button {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+.stepper button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.stepper button[aria-disabled='true'] {
+  background: none;
+  color: var(--ink);
+  opacity: 0.3;
+  cursor: default;
+}
+.stepper svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .pull {

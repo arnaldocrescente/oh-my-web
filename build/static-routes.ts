@@ -5,6 +5,8 @@ import type { Plugin } from 'vite';
 
 import { BOOKS } from '../src/content/books';
 import { POSTS } from '../src/content/posts';
+import { PROJECTS } from '../src/content/projects';
+import { hasPage } from '../src/domain/projects';
 import { SECTIONS } from '../src/domain/sections';
 
 interface Page {
@@ -20,6 +22,10 @@ const pages = (): Page[] => [
     title: s.label.it,
   })),
   ...BOOKS.map((b) => ({ path: `/libri/${b.id}`, title: b.title.it })),
+  ...PROJECTS.filter(hasPage).map((p) => ({
+    path: `/progetti/${p.id}`,
+    title: p.title.it,
+  })),
   ...POSTS.filter((p) => !p.draft).map((p) => ({
     path: `/blog/${p.id}`,
     title: p.title.it,

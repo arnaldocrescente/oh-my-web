@@ -33,3 +33,10 @@ export function directionOf(
   }
   return BINDINGS[scheme][press.code] ?? null;
 }
+
+/** For widgets that are browsed sideways. */
+export function stepOf(press: KeyPress, scheme: KeyScheme): -1 | 0 | 1 {
+  const direction = directionOf(press, scheme);
+  if (direction === 'left') return -1;
+  return direction === 'right' ? 1 : 0;
+}

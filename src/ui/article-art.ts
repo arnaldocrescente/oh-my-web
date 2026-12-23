@@ -1,4 +1,4 @@
-import type { CoverArt } from '../domain/posts';
+import type { CoverArt } from '../domain/article';
 import coverCypress from './art/cover-cypress.svg?raw';
 import coverDesk from './art/cover-desk.svg?raw';
 import coverStars from './art/cover-stars.svg?raw';

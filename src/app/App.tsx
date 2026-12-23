@@ -9,6 +9,7 @@ import { NotFoundPage } from '../pages/NotFoundPage';
 import { PersonalPage } from '../pages/PersonalPage';
 import { PostPage } from '../pages/PostPage';
 import { ProfessionalPage } from '../pages/ProfessionalPage';
+import { ProjectPage } from '../pages/ProjectPage';
 import { PreferencesProvider } from '../preferences/preferences';
 import { Layout } from './Layout';
 
@@ -23,6 +24,7 @@ export function App() {
           <Route path="cv" element={<CvPage />} />
           <Route path="blog" element={<BlogPage />} />
           <Route path="blog/:id" element={<PostPage />} />
+          <Route path="progetti/:id" element={<ProjectPage />} />
           <Route path="libri/:id" element={<BookPage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="*" element={<NotFoundPage />} />

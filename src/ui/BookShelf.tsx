@@ -9,11 +9,12 @@ import { Link } from 'react-router';
 
 import { BOOKS } from '../content/books';
 import { READING_LABEL, type Book, type Shelf } from '../domain/books';
-import { directionOf } from '../navigation/key-intent';
+import { stepOf } from '../navigation/key-intent';
 import { usePreferences, useText } from '../preferences/preferences';
 import { sizeOf } from './book-size';
 import { BookCover } from './BookCover';
 import { Bookmark } from './Bookmark';
+import { Stepper } from './Stepper';
 
 /** Same values as `.shelf-row` in books.css. */
 const GAP = 3;
@@ -61,41 +62,23 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
       (document.activeElement as HTMLElement | null)?.blur();
       return;
     }
-    const direction = directionOf(event.nativeEvent, keys);
-    if (direction !== 'left' && direction !== 'right') return;
+    const step = stepOf(event.nativeEvent, keys);
+    if (!step) return;
     event.preventDefault();
-    select(current + (direction === 'left' ? -1 : 1), true);
+    select(current + step, true);
   };
 
   return (
     <div className="bookshelf">
-      <div className="shelf-head">
-        <span>
-          {current + 1} / {books.length}
-        </span>
-        <div>
-          <button
-            type="button"
-            onClick={() => select(current - 1, false)}
-            aria-disabled={current === 0}
-            aria-label={text({ it: 'Libro precedente', en: 'Previous book' })}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M15 6l-6 6 6 6" />
-            </svg>
-          </button>
-          <button
-            type="button"
-            onClick={() => select(current + 1, false)}
-            aria-disabled={current === books.length - 1}
-            aria-label={text({ it: 'Libro successivo', en: 'Next book' })}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M9 6l6 6-6 6" />
-            </svg>
-          </button>
-        </div>
-      </div>
+      <Stepper
+        index={current}
+        count={books.length}
+        onStep={(step) => select(current + step, false)}
+        labels={{
+          previous: text({ it: 'Libro precedente', en: 'Previous book' }),
+          next: text({ it: 'Libro successivo', en: 'Next book' }),
+        }}
+      />
 
       <ul
         className="shelf-row"

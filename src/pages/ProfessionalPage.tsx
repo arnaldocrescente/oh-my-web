@@ -2,8 +2,8 @@ import { useText } from '../preferences/preferences';
 import desk from '../ui/art/starry-desk.svg?raw';
 import { BookShelf } from '../ui/BookShelf';
 import { Illustration } from '../ui/Illustration';
-import { ListItem } from '../ui/ListItem';
 import { Page } from '../ui/Page';
+import { ProjectGrid } from '../ui/ProjectGrid';
 
 export function ProfessionalPage() {
   const text = useText();
@@ -35,41 +35,7 @@ export function ProfessionalPage() {
       <BookShelf shelf="professionale" />
 
       <h2>{text({ it: 'Progetti e ruoli', en: 'Projects and roles' })}</h2>
-      <div className="list">
-        <ListItem
-          to="/cv"
-          meta={text({ it: 'dal 2024', en: 'since 2024' })}
-          title="Solution Architecture"
-          detail={text({
-            it: 'distributed platforms, ownership end-to-end, mentoring',
-            en: 'distributed platforms, end-to-end ownership, mentoring',
-          })}
-        />
-        <ListItem
-          meta="framework"
-          title={text({
-            it: 'Design system interno',
-            en: 'Internal design system',
-          })}
-          detail={text({
-            it: 'components, tokens, developer experience',
-            en: 'components, tokens, developer experience',
-          })}
-        />
-        <ListItem
-          meta="talk"
-          title="DevOps & team culture"
-          detail={text({
-            it: 'talk su engineering practices che scalano',
-            en: 'talks on engineering practices that scale',
-          })}
-        />
-        <ListItem
-          meta="open source"
-          title="Utility & side tools"
-          detail="CLI, edge runtime, TypeScript"
-        />
-      </div>
+      <ProjectGrid section="professionale" />
 
       <h2>Roadmap</h2>
       <blockquote className="pull">

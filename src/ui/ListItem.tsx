@@ -4,28 +4,19 @@ interface Props {
   meta: string;
   title: string;
   detail: string;
-  to?: string;
+  to: string;
 }
 
 export function ListItem({ meta, title, detail, to }: Props) {
-  const content = (
-    <>
+  return (
+    <Link className="list-item" to={to}>
       <span className="meta">{meta}</span>
       <span className="title">
         {title} <span className="sub">{detail}</span>
       </span>
-      {to && (
-        <span className="arr" aria-hidden="true">
-          →
-        </span>
-      )}
-    </>
-  );
-  return to ? (
-    <Link className="list-item" to={to}>
-      {content}
+      <span className="arr" aria-hidden="true">
+        →
+      </span>
     </Link>
-  ) : (
-    <div className="list-item">{content}</div>
   );
 }

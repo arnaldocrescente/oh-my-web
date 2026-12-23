@@ -1,0 +1,107 @@
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 36px 28px;
+  margin-top: 36px;
+}
+.article-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: none;
+  transition: transform 0.25s ease;
+}
+a.article-card:hover {
+  transform: translateY(-3px);
+}
+.article-card .cover {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+}
+.article-card svg,
+.article-hero svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.article-card .meta,
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  color: var(--muted);
+  font: 12px/1.4 var(--mono);
+}
+.article-card :is(h2, h3) {
+  margin: 0;
+  font-size: 22px;
+}
+.article-card p {
+  margin: 0;
+  color: var(--ink-med);
+  font: italic 17px/1.4 var(--display);
+}
+
+.article-hero {
+  aspect-ratio: 21 / 9;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+}
+.article {
+  max-width: 660px;
+  margin-top: 28px;
+  line-height: 1.75;
+}
+.article h2 {
+  margin-top: 36px;
+  font-size: 26px;
+}
+.article em {
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ---- Gallery ---- */
+.gallery {
+  margin-bottom: 20px;
+}
+.gallery-track {
+  display: flex;
+  overflow: auto hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.gallery figure {
+  margin: 0;
+}
+.gallery-track figure {
+  flex: none;
+  width: 100%;
+  scroll-snap-align: start;
+}
+.gallery img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+/* Every slide has the same height, whatever the shape of its picture. */
+.gallery-track img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+}
+.gallery.single img {
+  max-height: 80vh;
+  object-fit: contain;
+}
+.gallery figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font: italic 16px/1.4 var(--display);
+}

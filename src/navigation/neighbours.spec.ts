@@ -31,6 +31,12 @@ describe('neighboursOf', () => {
     ]);
   });
 
+  it('goes back from a project to its section', () => {
+    const parentOf = (id: string) => paths(`/progetti/${id}`)[1];
+    expect(parentOf('arnaldo-link')).toBe('/personale');
+    expect(parentOf('solution-architecture')).toBe('/professionale');
+  });
+
   it('knows nothing about unknown pages', () => {
     expect(paths('/nope')).toEqual([undefined, undefined, undefined]);
   });

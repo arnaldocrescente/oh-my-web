@@ -1,7 +1,7 @@
 import { same } from '../domain/localized';
 import type { Post } from '../domain/posts';
 
-/** Newest first. In `text`, *asterisks* mark emphasis. */
+/** Newest first. */
 export const POSTS: readonly Post[] = [
   {
     id: 'sa-pratica',

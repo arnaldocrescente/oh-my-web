@@ -1,41 +1,4 @@
 /* ---- Shelf ---- */
-.shelf-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  color: var(--muted);
-  font: 13px/1 var(--mono);
-}
-.shelf-head button {
-  display: inline-grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 0;
-  border-radius: 50%;
-  background: none;
-  color: var(--ink);
-  cursor: pointer;
-}
-.shelf-head button:hover {
-  background: var(--ink);
-  color: var(--paper);
-}
-.shelf-head button[aria-disabled='true'] {
-  background: none;
-  color: var(--ink);
-  opacity: 0.3;
-  cursor: default;
-}
-.shelf-head svg {
-  width: 20px;
-  height: 20px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
 .shelf-row {
   display: flex;
   align-items: flex-end;

@@ -1,13 +1,10 @@
-import { Link } from 'react-router';
-
 import { visiblePosts } from '../navigation/visible-posts';
 import { usePreferences, useText } from '../preferences/preferences';
-import { Art } from '../ui/Art';
 import night from '../ui/art/writing-night.svg?raw';
+import { ArticleCard } from '../ui/ArticleCard';
 import { formatDay } from '../ui/dates';
 import { Illustration } from '../ui/Illustration';
 import { Page } from '../ui/Page';
-import { COVERS } from '../ui/post-art';
 import { RandomPostButton } from '../ui/RandomPostButton';
 
 export function BlogPage() {
@@ -42,18 +39,19 @@ export function BlogPage() {
             })}
           </p>
         )}
-        <div className="blog-grid">
+        <div className="article-grid">
           {visiblePosts.map((post) => (
-            <Link className="post-card" key={post.id} to={`/blog/${post.id}`}>
-              <Art className="cover" svg={COVERS[post.art]} />
-              <span className="meta">
-                <span>{formatDay(post.date, lang)}</span>
-                <span>{text(post.tag)}</span>
-                <span>{post.minutes} min</span>
-              </span>
-              <h2>{text(post.title)}</h2>
-              <p>{text(post.excerpt)}</p>
-            </Link>
+            <ArticleCard
+              key={post.id}
+              article={post}
+              meta={[
+                formatDay(post.date, lang),
+                text(post.tag),
+                `${post.minutes} min`,
+              ]}
+              to={`/blog/${post.id}`}
+              heading="h2"
+            />
           ))}
         </div>
       </Page>

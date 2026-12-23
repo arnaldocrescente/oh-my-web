@@ -1,10 +1,7 @@
-import { same, type Localized } from './localized';
+import { localized, type Localized, type Text } from './localized';
 
 export type Shelf = 'personale' | 'professionale';
 export type ReadingStatus = 'read' | 'reading' | 'next';
-
-/** A plain string reads the same in every language. */
-type Text = string | Localized;
 
 /** A book as written in `src/content/books.json`. */
 export interface BookEntry {
@@ -57,9 +54,6 @@ const colorFor = (id: string) => {
   const sum = [...id].reduce((total, char) => total + char.charCodeAt(0), 0);
   return COLORS[sum % COLORS.length]!;
 };
-
-const localized = (text: Text) =>
-  typeof text === 'string' ? same(text) : text;
 
 export function toBook({ status = 'read', ...entry }: BookEntry): Book {
   return {
