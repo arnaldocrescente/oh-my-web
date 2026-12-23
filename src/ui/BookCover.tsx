@@ -3,10 +3,20 @@ import { useState, type CSSProperties } from 'react';
 import type { Book } from '../domain/books';
 import { useText } from '../preferences/preferences';
 
-/** The real cover, laid over a drawn one that shows if the picture fails. */
-export function BookCover({ book, large }: { book: Book; large?: boolean }) {
+interface Props {
+  book: Book;
+  /** The picture is only requested once the cover is in view. */
+  active?: boolean;
+  large?: boolean;
+}
+
+/** A drawn cover, replaced by the real one as soon as it has loaded. */
+export function BookCover({ book, active = true, large }: Props) {
   const text = useText();
-  const [failedUrl, setFailedUrl] = useState<string>();
+  const [settled, setSettled] = useState<{ url: string; ok: boolean }>();
+  const url = book.coverUrl;
+  const status = settled?.url === url ? settled : undefined;
+  const loading = active && url !== undefined && !status;
 
   return (
     <span
@@ -15,12 +25,23 @@ export function BookCover({ book, large }: { book: Book; large?: boolean }) {
     >
       <span className="book-title">{text(book.title)}</span>
       <span className="book-author">{text(book.author)}</span>
-      {book.coverUrl && book.coverUrl !== failedUrl && (
+      {url && (loading || status?.ok) && (
         <img
-          src={book.coverUrl}
+          src={url}
           alt=""
-          loading="lazy"
-          onError={() => setFailedUrl(book.coverUrl)}
+          data-loaded={status?.ok}
+          onLoad={() => setSettled({ url, ok: true })}
+          onError={() => setSettled({ url, ok: false })}
+        />
+      )}
+      {loading && (
+        <span
+          className="loader"
+          role="status"
+          aria-label={text({
+            it: 'Carico la copertina',
+            en: 'Loading the cover',
+          })}
         />
       )}
     </span>

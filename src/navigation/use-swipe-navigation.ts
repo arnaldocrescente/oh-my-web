@@ -18,7 +18,7 @@ export function useSwipeNavigation() {
       const touch = event.touches[0];
       const blocked =
         event.touches.length !== 1 ||
-        (event.target as Element).closest('dialog, [data-own-keys]');
+        (event.target as Element).closest('dialog, [data-no-swipe]');
       start =
         touch && !blocked
           ? { x: touch.clientX, y: touch.clientY, time: event.timeStamp }

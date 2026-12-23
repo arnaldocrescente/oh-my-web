@@ -6,8 +6,8 @@ import { neighboursOf } from './neighbours';
 
 const SCROLL_SPEED = 1100; // px per second
 
-/** Fields and native scrollers keep their own keys. */
-const OWN_KEYS = 'input, textarea, select, [contenteditable], [data-own-keys]';
+/** Fields keep their own keys. Widgets call preventDefault() on theirs. */
+const OWN_KEYS = 'input, textarea, select, [contenteditable]';
 
 const isBusy = (target: EventTarget | null) =>
   document.querySelector('dialog[open]') !== null ||
