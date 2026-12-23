@@ -130,7 +130,9 @@ export const PROJECTS: readonly Project[] = [
       },
       {
         heading: { it: 'Lo stack', en: 'The stack' },
-        text: 'TypeScript, NestJS, Python, FastAPI, AWS, IaC, React, React Native.',
+        text: same(
+          'TypeScript, NestJS, Python, FastAPI, AWS, IaC, React, React Native.',
+        ),
       },
     ],
   },

@@ -54,7 +54,15 @@ Posts, projects and roles are all articles, with a title, an excerpt and a `body
 
 Image files go in `public/images`. A project with an empty `body` shows its card but has no page.
 
-Every text has an `it` and an `en` version; the compiler flags a missing one, or the tests for `books.json`. There, and in the text of an article, a plain string stands for both.
+A `body` is a list of blocks, each with an optional `heading`:
+
+- `text`: a paragraph
+- `items`: a list, numbered with `ordered: true`
+- `code` and `language`: a code sample, with an optional `caption`. The text is kept as it is; `language` is one of `CODE_LANGUAGES` in `src/domain/article.ts`
+
+In paragraphs, list items and captions, `*asterisks*` mark emphasis, backticks mark code and `[text](https://…)` is a link; a link to a page of the site starts with a slash.
+
+Every text has an `it` and an `en` version; the compiler flags a missing one, or the tests for `books.json`. There, and in the `alt` and `caption` of an image, a plain string stands for both. The body of an article is always in both languages: `same()` marks a text that needs no translation.
 
 ## Structure
 

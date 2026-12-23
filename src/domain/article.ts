@@ -10,11 +10,57 @@ export interface ArticleImage {
   caption?: Text;
 }
 
-export interface ArticleBlock {
-  heading?: Text;
-  /** *Asterisks* mark emphasis. */
-  text: Text;
+interface Titled {
+  heading?: Localized;
 }
+
+/**
+ * Prose may hold *emphasis*, `code` and [links](https://example.com).
+ * A link to a page of the site starts with a slash.
+ */
+export interface Paragraph extends Titled {
+  text: Localized;
+}
+
+export interface BulletList extends Titled {
+  /** Prose, one entry per item. */
+  items: readonly Localized[];
+  /** Numbered, for steps that follow one another. */
+  ordered?: boolean;
+}
+
+export const CODE_LANGUAGES = [
+  'bash',
+  'c',
+  'cpp',
+  'csharp',
+  'css',
+  'diff',
+  'dockerfile',
+  'go',
+  'graphql',
+  'html',
+  'java',
+  'javascript',
+  'json',
+  'php',
+  'python',
+  'sql',
+  'text',
+  'typescript',
+  'yaml',
+] as const;
+export type CodeLanguage = (typeof CODE_LANGUAGES)[number];
+
+export interface CodeSample extends Titled {
+  /** Shown as it is, spaces and asterisks included. Same in both languages. */
+  code: string;
+  language: CodeLanguage;
+  /** Prose, such as a file name or what to look at. */
+  caption?: Localized;
+}
+
+export type ArticleBlock = Paragraph | BulletList | CodeSample;
 
 /** What blog posts, projects and roles have in common. */
 export interface Article {

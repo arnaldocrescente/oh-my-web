@@ -28,9 +28,7 @@ export function PostPage() {
           formatDay(post.date, lang),
           text(post.tag),
           `${post.minutes} min`,
-          ...(lang === 'en' ? ['in Italian'] : []),
         ]}
-        lang="it"
       />
       {home.tag === 'blog' && <RandomPostButton currentId={post.id} />}
     </>

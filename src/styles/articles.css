@@ -154,3 +154,86 @@ a.article-card:hover {
   color: var(--muted);
   font: italic 16px/1.4 var(--display);
 }
+
+/* ---- Lists and code ---- */
+/* Shows != and => as they are typed. */
+.article code {
+  font-variant-ligatures: none;
+}
+.article :is(ul, ol) {
+  margin: 16px 0;
+  padding-left: 1.4em;
+}
+.article li + li {
+  margin-top: 6px;
+}
+.article li::marker {
+  color: var(--accent);
+}
+.article :not(pre) > code {
+  padding: 0.12em 0.35em;
+  background: var(--bg-soft);
+  font-family: var(--mono);
+  font-size: 0.86em;
+  overflow-wrap: anywhere;
+}
+.code-block {
+  position: relative;
+  margin: 24px 0;
+}
+.code-block pre {
+  margin: 0;
+  padding: 36px 18px 18px;
+  overflow-x: auto;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  font: 14px/1.6 var(--mono);
+  tab-size: 2;
+}
+.code-block pre code {
+  font-family: inherit;
+  font-size: inherit;
+}
+.code-language {
+  position: absolute;
+  top: 10px;
+  left: 18px;
+  color: var(--muted);
+  font: 12px/1.4 var(--mono);
+}
+.code-block figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font: italic 16px/1.4 var(--display);
+}
+.hljs-comment,
+.hljs-quote,
+.hljs-meta {
+  color: var(--muted);
+}
+.hljs-keyword,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-tag,
+.hljs-selector-class {
+  color: var(--accent);
+}
+.hljs-string,
+.hljs-regexp,
+.hljs-number,
+.hljs-literal,
+.hljs-addition {
+  color: var(--terra);
+}
+.hljs-title,
+.hljs-attr,
+.hljs-attribute,
+.hljs-built_in,
+.hljs-type {
+  color: var(--wave);
+}
+.hljs-deletion {
+  color: var(--muted);
+  text-decoration: line-through;
+}

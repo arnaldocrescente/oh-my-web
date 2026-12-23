@@ -15,7 +15,7 @@ const article: Article = {
   title: same('Titolo'),
   excerpt: same('Sommario'),
   tag: same('Tag'),
-  body: [{ text: 'Testo' }],
+  body: [{ text: same('Testo') }],
 };
 const image = (name: string) => ({ src: `/${name}.webp`, alt: name });
 

@@ -4,7 +4,6 @@ import type { SectionId } from './sections';
 /** Where a post is listed. */
 export type PostTag = 'blog' | 'personal' | 'professional';
 
-/** Posts are written in Italian only. */
 export interface Post extends Article {
   /** ISO date, yyyy-mm-dd. */
   date: string;

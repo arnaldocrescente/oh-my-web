@@ -21,36 +21,78 @@ export const POSTS: readonly Post[] = [
     art: 'wave',
     body: [
       {
-        text: 'Chi inizia a suonare la chitarra impara quasi sempre nello stesso modo: un accordo, poi un altro, poi una scala, tutto a memoria. È come imparare a programmare copiando snippet. Funziona, finché non devi scrivere qualcosa di tuo.',
+        text: {
+          it: 'Chi inizia a suonare la chitarra impara quasi sempre nello stesso modo: un accordo, poi un altro, poi una scala, tutto a memoria. È come imparare a programmare copiando snippet. Funziona, finché non devi scrivere qualcosa di tuo.',
+          en: 'Most people learn the guitar the same way: one chord, then another, then a scale, all by heart. It is like learning to program by copying snippets. It works, until you need to write something of your own.',
+        },
       },
       {
-        text: '*Fretboard Logic SE* di Bill Edwards parte da un’altra domanda: perché la chitarra è accordata proprio così? La risposta mi ha fatto vedere lo strumento come qualcosa che conosco bene. La fretboard è un *sistema operativo*, i pattern sono i pezzi riutilizzabili che ci girano sopra, le canzoni sono il software.',
+        text: {
+          it: '*Fretboard Logic SE* di Bill Edwards parte da un’altra domanda: perché la chitarra è accordata proprio così? La risposta mi ha fatto vedere lo strumento come qualcosa che conosco bene. La fretboard è un *sistema operativo*, i pattern sono i pezzi riutilizzabili che ci girano sopra, le canzoni sono il software.',
+          en: '*Fretboard Logic SE* by Bill Edwards starts from a different question: why is the guitar tuned exactly this way? The answer made me see the instrument as something I know well. The fretboard is an *operating system*, the patterns are the reusable pieces that run on it, the songs are the software.',
+        },
       },
       {
-        heading: 'L’accordatura è il sistema operativo',
-        text: 'Legno e corde sono l’hardware. Da soli non dicono dove stanno le note: lo decide l’accordatura. Mi, La, Re, Sol, Si, Mi: tutti intervalli di quarta, tranne uno, la terza maggiore tra Sol e Si. Sembra un’eccezione fastidiosa, invece è la scelta di design che rende comodi gli accordi sotto le dita. E, come un sistema operativo, sta sotto a tutto: non la vedi mentre suoni, ma decide cosa è facile e cosa no.',
+        heading: {
+          it: 'L’accordatura è il sistema operativo',
+          en: 'The tuning is the operating system',
+        },
+        text: {
+          it: 'Legno e corde sono l’hardware. Da soli non dicono dove stanno le note: lo decide l’accordatura. Mi, La, Re, Sol, Si, Mi: tutti intervalli di quarta, tranne uno, la terza maggiore tra Sol e Si. Sembra un’eccezione fastidiosa, invece è la scelta di design che rende comodi gli accordi sotto le dita. E, come un sistema operativo, sta sotto a tutto: non la vedi mentre suoni, ma decide cosa è facile e cosa no.',
+          en: 'Wood and strings are the hardware. On their own they do not say where the notes are: the tuning does. E, A, D, G, B, E: all fourths, except one, the major third between G and B. It looks like an annoying exception, but it is the design choice that makes chords comfortable under the fingers. And, like an operating system, it sits beneath everything: you do not see it while you play, but it decides what is easy and what is not.',
+        },
       },
       {
-        heading: 'Cinque forme, una sola API',
-        text: 'Da quell’accordatura escono cinque forme di accordo maggiore: Do, La, Sol, Mi, Re, in inglese *CAGED*. Si incastrano una nell’altra, sempre nello stesso ordine, e coprono tutta la fretboard. Poi il giro ricomincia. È un’interfaccia piccola e stabile: cinque chiamate, valide ovunque.',
+        heading: {
+          it: 'Cinque forme, una sola API',
+          en: 'Five shapes, one API',
+        },
+        text: {
+          it: 'Da quell’accordatura escono cinque forme di accordo maggiore: Do, La, Sol, Mi, Re, in inglese *CAGED*. Si incastrano una nell’altra, sempre nello stesso ordine, e coprono tutta la fretboard. Poi il giro ricomincia. È un’interfaccia piccola e stabile: cinque chiamate, valide ovunque.',
+          en: 'That tuning gives five major chord shapes: C, A, G, E, D, hence *CAGED*. They fit into one another, always in the same order, and cover the whole fretboard. Then the cycle starts again. It is a small, stable interface: five calls that work everywhere.',
+        },
       },
       {
-        text: 'Un accordo aperto è un valore hardcoded: vale solo lì, in fondo al manico. La stessa forma con il barré diventa una funzione, e il tasto è il parametro. Cambiare tonalità non vuol dire imparare accordi nuovi, vuol dire *passare un argomento diverso*.',
+        text: {
+          it: 'Un accordo aperto è un valore hardcoded: vale solo lì, in fondo al manico. La stessa forma con il barré diventa una funzione, e il tasto è il parametro. Cambiare tonalità non vuol dire imparare accordi nuovi, vuol dire *passare un argomento diverso*.',
+          en: 'An open chord is a hardcoded value: it only works there, at the end of the neck. The same shape with a barre becomes a function, and the fret is its parameter. Changing key does not mean learning new chords, it means *passing a different argument*.',
+        },
       },
       {
-        heading: 'I pattern sono la libreria',
-        text: 'Sopra le forme si appoggiano scale e arpeggi. Non sono altre cose da memorizzare: condividono la stessa struttura, vista con più o meno note. L’accordo sono le note suonate insieme, l’arpeggio le stesse note una alla volta, la scala riempie gli spazi in mezzo. Sono moduli piccoli, con una responsabilità chiara, che si compongono bene. Clean Code, ma con sei corde.',
+        heading: {
+          it: 'I pattern sono la libreria',
+          en: 'Patterns are the library',
+        },
+        text: {
+          it: 'Sopra le forme si appoggiano scale e arpeggi. Non sono altre cose da memorizzare: condividono la stessa struttura, vista con più o meno note. L’accordo sono le note suonate insieme, l’arpeggio le stesse note una alla volta, la scala riempie gli spazi in mezzo. Sono moduli piccoli, con una responsabilità chiara, che si compongono bene. Clean Code, ma con sei corde.',
+          en: 'Scales and arpeggios rest on top of the shapes. They are not more things to memorize: they share the same structure, seen with more or fewer notes. A chord is the notes played together, an arpeggio the same notes one at a time, a scale fills the gaps in between. They are small modules, each with a clear responsibility, and they compose well. Clean Code, but with six strings.',
+        },
       },
       {
-        heading: 'Le canzoni sono il software',
-        text: 'Una canzone, a quel punto, è un’applicazione: prende i pattern dalla libreria, li mette in ordine e ci aggiunge la sua logica. Per questo tante canzoni diverse usano gli stessi giri, come tanti prodotti diversi usano gli stessi design pattern. Il valore non sta nel pezzo riutilizzato, sta in *come lo metti insieme*.',
+        heading: {
+          it: 'Le canzoni sono il software',
+          en: 'Songs are the software',
+        },
+        text: {
+          it: 'Una canzone, a quel punto, è un’applicazione: prende i pattern dalla libreria, li mette in ordine e ci aggiunge la sua logica. Per questo tante canzoni diverse usano gli stessi giri, come tanti prodotti diversi usano gli stessi design pattern. Il valore non sta nel pezzo riutilizzato, sta in *come lo metti insieme*.',
+          en: 'A song, at that point, is an application: it takes patterns from the library, puts them in order and adds its own logic. That is why so many different songs use the same progressions, just as many different products use the same design patterns. The value is not in the reused piece, it is in *how you put it together*.',
+        },
       },
       {
-        text: 'Funziona anche al contrario. Se cambi accordatura, per esempio in *open G*, hai installato un altro sistema operativo: le vecchie forme non girano più, ma diventano semplici cose che prima erano scomode. È un trade-off, come sempre.',
+        text: {
+          it: 'Funziona anche al contrario. Se cambi accordatura, per esempio in *open G*, hai installato un altro sistema operativo: le vecchie forme non girano più, ma diventano semplici cose che prima erano scomode. È un trade-off, come sempre.',
+          en: 'It works the other way round too. If you change the tuning, to *open G* for example, you have installed another operating system: the old shapes no longer run, but things that used to be awkward become simple. It is a trade-off, as always.',
+        },
       },
       {
-        heading: 'Dove l’analogia si ferma',
-        text: 'Il software, se è corretto, fa sempre la stessa cosa. Una canzone no. Puoi avere tutti i pattern giusti e suonare qualcosa che compila ma non dice niente: tempo, dinamica e intenzione non stanno in nessuna libreria. Conoscere il sistema serve a questo: a smettere di pensare a dove mettere le dita e iniziare a pensare a cosa vuoi dire.',
+        heading: {
+          it: 'Dove l’analogia si ferma',
+          en: 'Where the analogy ends',
+        },
+        text: {
+          it: 'Il software, se è corretto, fa sempre la stessa cosa. Una canzone no. Puoi avere tutti i pattern giusti e suonare qualcosa che compila ma non dice niente: tempo, dinamica e intenzione non stanno in nessuna libreria. Conoscere il sistema serve a questo: a smettere di pensare a dove mettere le dita e iniziare a pensare a cosa vuoi dire.',
+          en: 'Software, when it is correct, always does the same thing. A song does not. You can have all the right patterns and play something that compiles but says nothing: timing, dynamics and intention are not in any library. That is what knowing the system is for: to stop thinking about where to put your fingers and start thinking about what you want to say.',
+        },
       },
     ],
   },
@@ -71,21 +113,39 @@ export const POSTS: readonly Post[] = [
     art: 'desk',
     body: [
       {
-        text: 'Lunedì mattina. C’è un nuovo progetto, un brief vago, due stakeholder con priorità diverse e un sospetto: che si finisca a scrivere codice prima di aver capito cosa scrivere.',
+        text: {
+          it: 'Lunedì mattina. C’è un nuovo progetto, un brief vago, due stakeholder con priorità diverse e un sospetto: che si finisca a scrivere codice prima di aver capito cosa scrivere.',
+          en: 'Monday morning. There is a new project, a vague brief, two stakeholders with different priorities and a suspicion: that we will end up writing code before understanding what to write.',
+        },
       },
       {
-        text: 'Negli anni ho ridotto questo rischio con un’unica abitudine: prima di disegnare, prima di stimare, prima di tutto, scrivo un *solution brief* di una pagina. Una pagina sola, sempre con la stessa struttura.',
+        text: {
+          it: 'Negli anni ho ridotto questo rischio con un’unica abitudine: prima di disegnare, prima di stimare, prima di tutto, scrivo un *solution brief* di una pagina. Una pagina sola, sempre con la stessa struttura.',
+          en: 'Over the years I have reduced this risk with a single habit: before drawing, before estimating, before anything else, I write a one-page *solution brief*. Just one page, always with the same structure.',
+        },
       },
       {
-        heading: 'Le sei sezioni che uso',
-        text: 'Problema. Vincoli. Opzioni considerate. Decisione. Conseguenze. Cose che restano aperte. Sembra banale, ma costringe a fare ordine: ogni sezione che non riesco a riempire è una zona grigia, e le zone grigie sono i futuri bug.',
+        heading: { it: 'Le sei sezioni che uso', en: 'The six sections I use' },
+        text: {
+          it: 'Problema. Vincoli. Opzioni considerate. Decisione. Conseguenze. Cose che restano aperte. Sembra banale, ma costringe a fare ordine: ogni sezione che non riesco a riempire è una zona grigia, e le zone grigie sono i futuri bug.',
+          en: 'Problem. Constraints. Options considered. Decision. Consequences. What is still open. It sounds trivial, but it forces you to tidy up: every section I cannot fill in is a grey area, and grey areas are future bugs.',
+        },
       },
       {
-        text: 'La parte che funziona meglio è "opzioni considerate". Documentare almeno tre alternative — anche solo per scartarle — fa due cose: aiuta chi legge in futuro, e aiuta me adesso a non innamorarmi della prima idea.',
+        text: {
+          it: 'La parte che funziona meglio è "opzioni considerate". Documentare almeno tre alternative — anche solo per scartarle — fa due cose: aiuta chi legge in futuro, e aiuta me adesso a non innamorarmi della prima idea.',
+          en: 'The part that works best is "options considered". Documenting at least three alternatives, even just to rule them out, does two things: it helps whoever reads it in the future, and it helps me now not to fall in love with the first idea.',
+        },
       },
       {
-        heading: 'Cosa cambia con il tempo',
-        text: 'I brief più vecchi che rileggo oggi mi imbarazzano un po’. Sono pieni di certezze. Quelli più recenti sono più cauti, più "questo è ciò che penso oggi, sapendo questo". Trovo che sia il segno migliore di crescita: non saper di più, ma *sapere di sapere meno*.',
+        heading: {
+          it: 'Cosa cambia con il tempo',
+          en: 'What changes over time',
+        },
+        text: {
+          it: 'I brief più vecchi che rileggo oggi mi imbarazzano un po’. Sono pieni di certezze. Quelli più recenti sono più cauti, più "questo è ciò che penso oggi, sapendo questo". Trovo che sia il segno migliore di crescita: non saper di più, ma *sapere di sapere meno*.',
+          en: 'The oldest briefs I reread today embarrass me a little. They are full of certainties. The more recent ones are more cautious, more "this is what I think today, knowing this". I find it the best sign of growth: not knowing more, but *knowing that you know less*.',
+        },
       },
     ],
   },
@@ -106,19 +166,40 @@ export const POSTS: readonly Post[] = [
     art: 'stars',
     body: [
       {
-        text: 'Sto leggendo *AI Engineering* di Chip Huyen e mi sta cambiando il modo in cui penso ai sistemi LLM in produzione. Ho preso appunti — qui i tre passaggi che mi hanno colpito di più nei primi capitoli.',
+        text: {
+          it: 'Sto leggendo *AI Engineering* di Chip Huyen e mi sta cambiando il modo in cui penso ai sistemi LLM in produzione. Ho preso appunti — qui i tre passaggi che mi hanno colpito di più nei primi capitoli.',
+          en: 'I am reading *AI Engineering* by Chip Huyen and it is changing how I think about LLM systems in production. I took notes: here are the three passages that struck me most in the first chapters.',
+        },
       },
       {
-        heading: 'Evaluation prima di tutto',
-        text: 'La metrica viene prima del modello. Sembra ovvio, ma nella pratica costruiamo prima e misuriamo dopo. Huyen ribalta l’ordine: cosa significa per il tuo prodotto "questa risposta è buona"? Se non sai rispondere, non hai un sistema da valutare, hai una demo.',
+        heading: {
+          it: 'Evaluation prima di tutto',
+          en: 'Evaluation comes first',
+        },
+        text: {
+          it: 'La metrica viene prima del modello. Sembra ovvio, ma nella pratica costruiamo prima e misuriamo dopo. Huyen ribalta l’ordine: cosa significa per il tuo prodotto "questa risposta è buona"? Se non sai rispondere, non hai un sistema da valutare, hai una demo.',
+          en: 'The metric comes before the model. It sounds obvious, but in practice we build first and measure later. Huyen reverses the order: what does "this answer is good" mean for your product? If you cannot tell, you do not have a system to evaluate, you have a demo.',
+        },
       },
       {
-        heading: 'Costi come vincolo di design',
-        text: 'I costi non sono un fastidio operativo, sono un vincolo architetturale. Cambiano cosa puoi e cosa non puoi fare, e devono entrare nelle decisioni di design dal giorno zero.',
+        heading: {
+          it: 'Costi come vincolo di design',
+          en: 'Costs as a design constraint',
+        },
+        text: {
+          it: 'I costi non sono un fastidio operativo, sono un vincolo architetturale. Cambiano cosa puoi e cosa non puoi fare, e devono entrare nelle decisioni di design dal giorno zero.',
+          en: 'Costs are not an operational nuisance, they are an architectural constraint. They change what you can and cannot do, and they have to be part of design decisions from day zero.',
+        },
       },
       {
-        heading: 'Guardrails non sono "filtri"',
-        text: 'L’idea di guardrail come componente di sistema, con il suo proprio modello di evaluation e il suo SLO, è stata la cosa più nuova per me. Ho passato troppo tempo a pensare ai guardrail come a una regex più sofisticata.',
+        heading: {
+          it: 'Guardrails non sono "filtri"',
+          en: 'Guardrails are not "filters"',
+        },
+        text: {
+          it: 'L’idea di guardrail come componente di sistema, con il suo proprio modello di evaluation e il suo SLO, è stata la cosa più nuova per me. Ho passato troppo tempo a pensare ai guardrail come a una regex più sofisticata.',
+          en: 'The idea of the guardrail as a system component, with its own evaluation model and its own SLO, was the newest thing for me. I spent too long thinking of guardrails as a more sophisticated regex.',
+        },
       },
     ],
   },
@@ -135,15 +216,30 @@ export const POSTS: readonly Post[] = [
     minutes: 7,
     body: [
       {
-        text: 'Tutti dicono di "fare DDD". Pochi mi sanno spiegare cosa intendono. Dopo qualche anno passato a tradurre il Blue Book in codice vero, ho capito che il valore di DDD non è nella tassonomia (entity, value object, aggregate root) ma in *una sola idea politica*: il bounded context.',
+        text: {
+          it: 'Tutti dicono di "fare DDD". Pochi mi sanno spiegare cosa intendono. Dopo qualche anno passato a tradurre il Blue Book in codice vero, ho capito che il valore di DDD non è nella tassonomia (entity, value object, aggregate root) ma in *una sola idea politica*: il bounded context.',
+          en: 'Everyone says they "do DDD". Few can explain to me what they mean. After a few years spent turning the Blue Book into real code, I understood that the value of DDD is not in the taxonomy (entity, value object, aggregate root) but in *a single political idea*: the bounded context.',
+        },
       },
       {
-        heading: 'Bounded context come confine organizzativo',
-        text: 'Definire un bounded context significa stabilire chi parla con chi, chi decide cosa, e *quale linguaggio* vince in caso di ambiguità. È più una conversazione di product/management che un esercizio di modellazione.',
+        heading: {
+          it: 'Bounded context come confine organizzativo',
+          en: 'The bounded context as an organizational boundary',
+        },
+        text: {
+          it: 'Definire un bounded context significa stabilire chi parla con chi, chi decide cosa, e *quale linguaggio* vince in caso di ambiguità. È più una conversazione di product/management che un esercizio di modellazione.',
+          en: 'Defining a bounded context means settling who talks to whom, who decides what, and *which language* wins when there is ambiguity. It is more of a product/management conversation than a modelling exercise.',
+        },
       },
       {
-        heading: 'Lo strumento più sottovalutato: il context map',
-        text: 'Il context map è la mappa politica del sistema. Mostra le relazioni di potere tra context — chi è upstream, chi è downstream, chi accetta il modello dell’altro e chi no. La uso in ogni discussione di architettura.',
+        heading: {
+          it: 'Lo strumento più sottovalutato: il context map',
+          en: 'The most underrated tool: the context map',
+        },
+        text: {
+          it: 'Il context map è la mappa politica del sistema. Mostra le relazioni di potere tra context — chi è upstream, chi è downstream, chi accetta il modello dell’altro e chi no. La uso in ogni discussione di architettura.',
+          en: 'The context map is the political map of the system. It shows the power relations between contexts: who is upstream, who is downstream, who accepts the other’s model and who does not. I use it in every architecture discussion.',
+        },
       },
     ],
   },
@@ -161,19 +257,34 @@ export const POSTS: readonly Post[] = [
     art: 'cypress',
     body: [
       {
-        text: 'Gioco a rugby da quindici anni. Faccio code review da dieci. Le tre cose che ho imparato in campo e che porto al lavoro ogni settimana.',
+        text: {
+          it: 'Gioco a rugby da quindici anni. Faccio code review da dieci. Le tre cose che ho imparato in campo e che porto al lavoro ogni settimana.',
+          en: 'I have been playing rugby for fifteen years. I have been doing code review for ten. These are the three things I learned on the pitch and bring to work every week.',
+        },
       },
       {
-        heading: '1. Il pallone è del gruppo',
-        text: 'Nessuno tiene il pallone più del necessario. Se lo tieni troppo, vieni placcato. Vale anche per il codice: tenersi un branch aperto per giorni è un placcaggio garantito.',
+        heading: {
+          it: '1. Il pallone è del gruppo',
+          en: '1. The ball belongs to the group',
+        },
+        text: {
+          it: 'Nessuno tiene il pallone più del necessario. Se lo tieni troppo, vieni placcato. Vale anche per il codice: tenersi un branch aperto per giorni è un placcaggio garantito.',
+          en: 'Nobody keeps the ball longer than needed. Hold it too long and you get tackled. The same goes for code: keeping a branch open for days is a guaranteed tackle.',
+        },
       },
       {
-        heading: '2. Si parla in difesa',
-        text: 'In difesa, chi tace lascia un buco. Ogni placcaggio è preceduto da una chiamata. Lo stesso vale nelle review: il commento più utile è quello detto, non quello scritto in un blocco di linee con tre thread.',
+        heading: { it: '2. Si parla in difesa', en: '2. In defence you talk' },
+        text: {
+          it: 'In difesa, chi tace lascia un buco. Ogni placcaggio è preceduto da una chiamata. Lo stesso vale nelle review: il commento più utile è quello detto, non quello scritto in un blocco di linee con tre thread.',
+          en: 'In defence, whoever stays silent leaves a gap. Every tackle is preceded by a call. The same goes for reviews: the most useful comment is the one you say, not the one you write on a block of lines with three threads.',
+        },
       },
       {
-        heading: '3. Si vince in 15',
-        text: 'Non c’è un MVP del rugby. La squadra che vince è quella che si copre meglio i buchi. Il codice migliore è quello che chiunque del team può modificare la mattina dopo.',
+        heading: { it: '3. Si vince in 15', en: '3. You win as fifteen' },
+        text: {
+          it: 'Non c’è un MVP del rugby. La squadra che vince è quella che si copre meglio i buchi. Il codice migliore è quello che chiunque del team può modificare la mattina dopo.',
+          en: 'There is no MVP in rugby. The team that wins is the one that covers its gaps best. The best code is the code that anyone on the team can change the morning after.',
+        },
       },
     ],
   },
@@ -191,19 +302,67 @@ export const POSTS: readonly Post[] = [
     art: 'desk',
     body: [
       {
-        text: 'Ho scritto tre service interni in Go nell’ultimo anno. Riassumo qui dove ha brillato e dove ha scottato, sapendo che la mia intuizione iniziale ("Go è un default sicuro") era troppo ottimistica.',
+        text: {
+          it: 'Ho scritto tre service interni in Go nell’ultimo anno. Riassumo qui dove ha brillato e dove ha scottato, sapendo che la mia intuizione iniziale ("Go è un default sicuro") era troppo ottimistica.',
+          en: 'I wrote three internal services in Go in the last year. Here is where it shone and where it burned, knowing that my initial intuition ("Go is a safe default") was too optimistic.',
+        },
       },
       {
-        heading: 'Dove brilla',
-        text: 'Servizi piccoli, con I/O semplice, dove il deploy come single binary è un valore reale. Latency prevedibile, footprint ridotto, ottimo onboarding per chi viene da altri stack.',
+        heading: { it: 'Dove brilla', en: 'Where it shines' },
+        text: {
+          it: 'Servizi piccoli, con I/O semplice, dove il deploy come single binary è un valore reale. Latency prevedibile, footprint ridotto, ottimo onboarding per chi viene da altri stack.',
+          en: 'Small services with simple I/O, where deploying a single binary has real value. Predictable latency, small footprint, excellent onboarding for people coming from other stacks.',
+        },
       },
       {
-        heading: 'Dove scotta',
-        text: 'Rich domain model. Scrivere DDD pesante in Go significa combattere il linguaggio. Anche la parte di error handling, dopo un certo livello di nesting, smette di essere "esplicita" e diventa solo verbosa.',
+        heading: { it: 'Dove scotta', en: 'Where it burns' },
+        text: {
+          it: 'Rich domain model. Scrivere DDD pesante in Go significa combattere il linguaggio. Anche la parte di error handling, dopo un certo livello di nesting, smette di essere "esplicita" e diventa solo verbosa.',
+          en: 'Rich domain models. Writing heavy DDD in Go means fighting the language. Error handling too, past a certain level of nesting, stops being "explicit" and just becomes verbose.',
+        },
       },
       {
-        heading: 'Quando lo userei ancora',
-        text: 'Per CLI interne, per service di edge molto puntuali, per tooling. Per il core di prodotto preferisco linguaggi con tipi più espressivi.',
+        language: 'go',
+        code: `func (s *Service) Ship(ctx context.Context, id OrderID) error {
+	order, err := s.orders.Find(ctx, id)
+	if err != nil {
+		return fmt.Errorf("find order %s: %w", id, err)
+	}
+	if err := order.Ship(s.clock.Now()); err != nil {
+		return fmt.Errorf("ship order %s: %w", id, err)
+	}
+	return s.orders.Save(ctx, order)
+}`,
+        caption: {
+          it: 'Tre passaggi, due `if err != nil`',
+          en: 'Three steps, two `if err != nil`',
+        },
+      },
+      {
+        text: {
+          it: 'Un punto di partenza per ridurre il rumore è [Errors are values](https://go.dev/blog/errors-are-values), sul blog di Go.',
+          en: 'A good start to cut the noise is [Errors are values](https://go.dev/blog/errors-are-values), on the Go blog.',
+        },
+      },
+      {
+        heading: {
+          it: 'Quando lo userei ancora',
+          en: 'When I would use it again',
+        },
+        items: [
+          same('CLI'),
+          {
+            it: 'service di edge molto puntuali',
+            en: 'very focused edge services',
+          },
+          same('tooling'),
+        ],
+      },
+      {
+        text: {
+          it: 'Per il core di prodotto preferisco linguaggi con tipi più espressivi.',
+          en: 'For the product core I prefer languages with more expressive types.',
+        },
       },
     ],
   },
@@ -224,15 +383,30 @@ export const POSTS: readonly Post[] = [
     art: 'stars',
     body: [
       {
-        text: 'Cinque anni dopo la prima lettura, ho rimesso le mani su *Designing Data-Intensive Applications*. Cosa rileggerei prima oggi, e cosa salterei.',
+        text: {
+          it: 'Cinque anni dopo la prima lettura, ho rimesso le mani su *Designing Data-Intensive Applications*. Cosa rileggerei prima oggi, e cosa salterei.',
+          en: 'Five years after my first read, I went back to *Designing Data-Intensive Applications*. What I would reread first today, and what I would skip.',
+        },
       },
       {
-        heading: 'Capitoli che invecchiano benissimo',
-        text: 'Tutto il blocco su replication e consistency. Il capitolo sui log come astrazione fondamentale. La parte su batch vs stream processing è ancora il modo migliore di spiegarli a un junior.',
+        heading: {
+          it: 'Capitoli che invecchiano benissimo',
+          en: 'Chapters that age very well',
+        },
+        text: {
+          it: 'Tutto il blocco su replication e consistency. Il capitolo sui log come astrazione fondamentale. La parte su batch vs stream processing è ancora il modo migliore di spiegarli a un junior.',
+          en: 'The whole block on replication and consistency. The chapter on logs as a fundamental abstraction. The part on batch vs stream processing is still the best way to explain them to a junior.',
+        },
       },
       {
-        heading: 'Capitoli che oggi salterei',
-        text: 'Le panoramiche su prodotti specifici. Cinque anni dopo le versioni sono cambiate, alcune scelte sono invecchiate diversamente. Il libro funziona meglio come palestra concettuale che come guida ai prodotti.',
+        heading: {
+          it: 'Capitoli che oggi salterei',
+          en: 'Chapters I would skip today',
+        },
+        text: {
+          it: 'Le panoramiche su prodotti specifici. Cinque anni dopo le versioni sono cambiate, alcune scelte sono invecchiate diversamente. Il libro funziona meglio come palestra concettuale che come guida ai prodotti.',
+          en: 'The overviews of specific products. Five years later the versions have changed, and some choices have aged differently. The book works better as a conceptual gym than as a product guide.',
+        },
       },
     ],
   },
@@ -253,15 +427,30 @@ export const POSTS: readonly Post[] = [
     art: 'wave',
     body: [
       {
-        text: 'Faccio mentoring da abbastanza tempo da aver fatto tutti gli errori comuni. Quello che dico ai nuovi mentor — e che vorrei aver sentito io a 28 anni.',
+        text: {
+          it: 'Faccio mentoring da abbastanza tempo da aver fatto tutti gli errori comuni. Quello che dico ai nuovi mentor — e che vorrei aver sentito io a 28 anni.',
+          en: 'I have been mentoring long enough to have made all the common mistakes. This is what I tell new mentors, and what I wish I had heard at 28.',
+        },
       },
       {
-        heading: 'Le domande valgono più dei consigli',
-        text: 'Un consiglio dato troppo presto chiude la conversazione. Una buona domanda la apre. La migliore che conosco è "cosa hai già provato?".',
+        heading: {
+          it: 'Le domande valgono più dei consigli',
+          en: 'Questions are worth more than advice',
+        },
+        text: {
+          it: 'Un consiglio dato troppo presto chiude la conversazione. Una buona domanda la apre. La migliore che conosco è "cosa hai già provato?".',
+          en: 'Advice given too early closes the conversation. A good question opens it. The best one I know is "what have you already tried?".',
+        },
       },
       {
-        heading: 'Non sei lì per risolvere',
-        text: 'Stai lì per restituire a chi hai davanti la sua stessa intelligenza, ma con un po’ più di tempo per pensare. Risolvere il problema è un effetto collaterale.',
+        heading: {
+          it: 'Non sei lì per risolvere',
+          en: 'You are not there to solve it',
+        },
+        text: {
+          it: 'Stai lì per restituire a chi hai davanti la sua stessa intelligenza, ma con un po’ più di tempo per pensare. Risolvere il problema è un effetto collaterale.',
+          en: 'You are there to give people back their own intelligence, just with a little more time to think. Solving the problem is a side effect.',
+        },
       },
     ],
   },
@@ -282,15 +471,24 @@ export const POSTS: readonly Post[] = [
     art: 'desk',
     body: [
       {
-        text: 'Edge runtime, in tre progetti veri: dove ha brillato, dove ha scottato, e cosa farei diverso.',
+        text: {
+          it: 'Edge runtime, in tre progetti veri: dove ha brillato, dove ha scottato, e cosa farei diverso.',
+          en: 'Edge runtimes, in three real projects: where they shone, where they burned, and what I would do differently.',
+        },
       },
       {
-        heading: 'Dove brilla',
-        text: 'Perceived latency su asset dinamici personalizzati: A/B testing, geo-routing, autenticazione leggera. Tutto ciò che è "decisione veloce, payload piccolo".',
+        heading: { it: 'Dove brilla', en: 'Where they shine' },
+        text: {
+          it: 'Perceived latency su asset dinamici personalizzati: A/B testing, geo-routing, autenticazione leggera. Tutto ciò che è "decisione veloce, payload piccolo".',
+          en: 'Perceived latency on personalized dynamic assets: A/B testing, geo-routing, lightweight authentication. Anything that is "fast decision, small payload".',
+        },
       },
       {
-        heading: 'Dove scotta',
-        text: 'Tutto ciò che richiede stato. La storia con i database è ancora dolorosa, e ogni caso non banale finisce a ridisegnare l’architettura attorno a vincoli del runtime.',
+        heading: { it: 'Dove scotta', en: 'Where they burn' },
+        text: {
+          it: 'Tutto ciò che richiede stato. La storia con i database è ancora dolorosa, e ogni caso non banale finisce a ridisegnare l’architettura attorno a vincoli del runtime.',
+          en: 'Anything that needs state. The database story is still painful, and every non-trivial case ends up redrawing the architecture around the constraints of the runtime.',
+        },
       },
     ],
   },
@@ -308,15 +506,30 @@ export const POSTS: readonly Post[] = [
     art: 'cypress',
     body: [
       {
-        text: 'Faccio legno nei weekend. La cosa che mi ha sorpreso è quanto la pialla mi abbia insegnato sulle review.',
+        text: {
+          it: 'Faccio legno nei weekend. La cosa che mi ha sorpreso è quanto la pialla mi abbia insegnato sulle review.',
+          en: 'I work with wood on weekends. What surprised me is how much the hand plane has taught me about reviews.',
+        },
       },
       {
-        heading: 'Si toglie, non si aggiunge',
-        text: 'Il legno bello è quello a cui hai tolto la cosa giusta. Le review migliori che ho dato sono quelle in cui ho commentato "togli questo", non "aggiungi quello".',
+        heading: {
+          it: 'Si toglie, non si aggiunge',
+          en: 'You take away, you do not add',
+        },
+        text: {
+          it: 'Il legno bello è quello a cui hai tolto la cosa giusta. Le review migliori che ho dato sono quelle in cui ho commentato "togli questo", non "aggiungi quello".',
+          en: 'Beautiful wood is wood from which you removed the right thing. The best reviews I have given are the ones where I wrote "remove this", not "add that".',
+        },
       },
       {
-        heading: 'Si lavora nella direzione del legno',
-        text: 'Se piallaggi controvena, strappi le fibre. Se commenti contro la sensibilità di chi ha scritto il codice, strappi le persone. Direzione e tono contano quanto il contenuto.',
+        heading: {
+          it: 'Si lavora nella direzione del legno',
+          en: 'You work with the grain',
+        },
+        text: {
+          it: 'Se piallaggi controvena, strappi le fibre. Se commenti contro la sensibilità di chi ha scritto il codice, strappi le persone. Direzione e tono contano quanto il contenuto.',
+          en: 'If you plane against the grain, you tear the fibres. If you comment against the sensitivity of whoever wrote the code, you tear people. Direction and tone matter as much as content.',
+        },
       },
     ],
   },
