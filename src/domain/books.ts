@@ -14,7 +14,7 @@ export interface BookEntry {
   author: Text;
   /** Sets how thick the spine is. */
   pages?: number;
-  /** Defaults to 0. A book being read has a bookmark. */
+  /** Defaults to 0. 1 adds a bookmark, 2 a grey dot. */
   read?: ReadingStatus;
   /** Nothing is shown when missing. */
   format?: BookFormat;
@@ -46,7 +46,7 @@ export interface Book {
   goodreads?: string;
 }
 
-const STATUS_LABELS: Record<ReadingStatus, Localized> = {
+export const STATUS_LABELS: Record<ReadingStatus, Localized> = {
   0: { it: 'completo', en: 'finished' },
   1: { it: 'sto leggendo', en: 'reading' },
   2: { it: 'lo leggerò', en: 'to read' },
@@ -56,8 +56,6 @@ export const FORMAT_LABELS: Record<BookFormat, Localized> = {
   paper: { it: 'cartaceo', en: 'paper book' },
   audiobook: { it: 'audiolibro', en: 'audiobook' },
 };
-
-export const READING_LABEL = STATUS_LABELS[1];
 
 function tagOf({ tag, read = 0 }: BookEntry): Localized {
   const status = STATUS_LABELS[read];

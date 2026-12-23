@@ -217,11 +217,47 @@
   padding: 0;
 }
 /* The title starts below the ribbon. */
-[data-reading] .spine {
+[data-read='1'] .spine {
   padding-top: 54px;
 }
-[data-reading] .spine-title {
+[data-read='1'] .spine-title {
   max-height: 160px;
+}
+
+/* ---- To read ---- */
+.to-read-dot {
+  display: inline-block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  margin-left: 8px;
+  border-radius: 50%;
+  background: #a9abb0;
+}
+.spine .to-read-dot,
+:is(.face, .book-figure) > .to-read-dot {
+  position: absolute;
+  top: 14px;
+  margin: 0;
+  /* Keeps the grey apart from any cover. */
+  border: 2px solid #fff;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.45);
+}
+.spine .to-read-dot {
+  right: calc(50% - 8px);
+  width: 16px;
+  height: 16px;
+}
+:is(.face, .book-figure) > .to-read-dot {
+  right: 14px;
+  width: 24px;
+  height: 24px;
+}
+[data-read='2'] .spine {
+  padding-top: 40px;
+}
+[data-read='2'] .spine-title {
+  max-height: 172px;
 }
 
 /* ---- Format ---- */

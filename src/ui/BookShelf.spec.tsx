@@ -51,12 +51,27 @@ describe('BookShelf', () => {
       screen.getAllByRole('link', { name: /professionale/ })[0]!,
     );
 
-    const reading = document.querySelectorAll('[data-reading]');
+    const reading = document.querySelectorAll('[data-read="1"]');
     expect(reading).toHaveLength(1);
     expect(reading[0]!.querySelector('.spine .bookmark')).toBeTruthy();
     expect(reading[0]!.querySelector('.face .bookmark')!.textContent).toBe(
       'sto leggendo',
     );
+  });
+
+  it('puts a dot on both sides of the books to read', async () => {
+    expect(document.querySelector('.to-read-dot')).toBeNull();
+    await userEvent.click(
+      screen.getAllByRole('link', { name: /professionale/ })[0]!,
+    );
+
+    const toRead = document.querySelectorAll('[data-read="2"]');
+    expect(toRead).toHaveLength(1);
+    expect(toRead[0]!.querySelector('.spine .to-read-dot')).toBeTruthy();
+    expect(toRead[0]!.querySelector('.face .to-read-dot')).toBeTruthy();
+    expect(
+      screen.getByRole('button', { name: /Staff.*lo leggerò/ }),
+    ).toBeTruthy();
   });
 
   it('takes the keys once focused, and gives them back with Escape', async () => {

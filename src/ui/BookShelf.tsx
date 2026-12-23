@@ -10,7 +10,7 @@ import { Link } from 'react-router';
 import { BOOKS } from '../content/books';
 import {
   FORMAT_LABELS,
-  READING_LABEL,
+  STATUS_LABELS,
   type Book,
   type Shelf,
 } from '../domain/books';
@@ -19,7 +19,7 @@ import { usePreferences, useText } from '../preferences/preferences';
 import { sizeOf } from './book-size';
 import { BookCover } from './BookCover';
 import { AudiobookBadge, BookFormat } from './BookFormat';
-import { Bookmark } from './Bookmark';
+import { ReadingMark } from './ReadingMark';
 import { Stepper } from './Stepper';
 
 /** Same values as `.shelf-row` in books.css. */
@@ -114,6 +114,7 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
         </h3>
         <p className="byline">
           {text(book.author)}, {text(book.tag)}
+          {book.read === 2 && <span className="to-read-dot" />}
           <BookFormat book={book} />
         </p>
         {book.note && <p className="note">{text(book.note)}</p>}
@@ -132,10 +133,9 @@ interface ShelfBookProps {
 function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
   const text = useText();
   const { height, width, thickness } = sizeOf(book);
-  const reading = book.read === 1;
   const name = [
     book.title,
-    reading && READING_LABEL,
+    book.read !== 0 && STATUS_LABELS[book.read],
     book.format === 'audiobook' && FORMAT_LABELS.audiobook,
   ]
     .filter((part) => part !== false)
@@ -153,7 +153,7 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
       className="shelf-book"
       style={style}
       data-open={open || undefined}
-      data-reading={reading || undefined}
+      data-read={book.read}
     >
       <div className="volume">
         <button
@@ -164,7 +164,7 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
           aria-hidden={open}
           aria-label={name}
         >
-          <Bookmark book={book} />
+          <ReadingMark book={book} />
           <span className="spine-title">{text(book.title)}</span>
           <span className="spine-author">
             {text(book.author).split(' ').at(-1)}
@@ -180,7 +180,7 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
         >
           <BookCover book={book} active={open} />
           <AudiobookBadge book={book} />
-          <Bookmark book={book} labelled />
+          <ReadingMark book={book} labelled />
         </Link>
       </div>
     </li>

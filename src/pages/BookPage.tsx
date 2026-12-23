@@ -5,8 +5,8 @@ import { SECTIONS } from '../domain/sections';
 import { useText } from '../preferences/preferences';
 import { BookCover } from '../ui/BookCover';
 import { AudiobookBadge, BookFormat } from '../ui/BookFormat';
-import { Bookmark } from '../ui/Bookmark';
 import { Page } from '../ui/Page';
+import { ReadingMark } from '../ui/ReadingMark';
 import { NotFoundPage } from './NotFoundPage';
 
 export function BookPage() {
@@ -27,7 +27,7 @@ export function BookPage() {
         <div className="book-figure">
           <BookCover book={book} large />
           <AudiobookBadge book={book} />
-          <Bookmark book={book} labelled />
+          <ReadingMark book={book} labelled />
         </div>
         <div>
           <span className="tag">
