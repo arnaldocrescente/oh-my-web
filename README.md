@@ -26,9 +26,11 @@ yarn build
 | What  | Where                                                                  |
 | ----- | ---------------------------------------------------------------------- |
 | CV    | `src/content/cv.ts` (`siteOnly: true` keeps an entry out of the PDF)   |
-| Books | `src/content/books.ts`                                                 |
+| Books | `src/content/books.ts`, then `yarn books:sync`                         |
 | Posts | `src/content/posts.ts` (`draft: true` shows a post in `yarn dev` only) |
 | Stack | `src/content/stack.ts`                                                 |
+
+A new book only needs its ISBN and shelf: `yarn books:sync` fetches title, author and cover from Open Library into `src/content/books.generated.json`, to be committed. Status, tag, note and review are optional, and a title or author written by hand wins over the fetched one. The build never calls the API.
 
 Every text has an `it` and an `en` version; the compiler flags a missing one.
 

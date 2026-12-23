@@ -1,13 +1,18 @@
-import type { Book } from '../domain/books';
+import type { BookEntry } from '../domain/books';
 import { same } from '../domain/localized';
 
-export const BOOKS: readonly Book[] = [
+/**
+ * The reading list. An entry only needs `isbn` and `shelf`: `yarn books:sync`
+ * fetches title, author and cover from Open Library. Everything else is
+ * optional and wins over the fetched data.
+ */
+export const BOOK_ENTRIES: readonly BookEntry[] = [
   {
     id: 'hp',
+    isbn: '9788877827029',
     shelf: 'personale',
     title: same('Harry Potter'),
-    author: same('J. K. Rowling'),
-    cover: '#7a3a3a',
+    color: '#7a3a3a',
     tag: same('saga'),
     note: {
       it: 'Riletta più volte. Cresci con i personaggi, e ogni rilettura rivela qualcosa di diverso.',
@@ -20,10 +25,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'maze',
+    isbn: '9788834728987',
     shelf: 'personale',
     title: same('The Maze Runner'),
-    author: same('James Dashner'),
-    cover: '#4a5a3a',
+    color: '#4a5a3a',
     tag: { it: 'trilogia', en: 'trilogy' },
     note: {
       it: 'Distopia adolescenziale, ritmo serrato.',
@@ -36,10 +41,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'oceano',
+    isbn: '9788817106108',
     shelf: 'personale',
     title: { it: 'Oceano mare', en: 'Ocean Sea' },
-    author: same('Alessandro Baricco'),
-    cover: '#2c6b8f',
+    color: '#2c6b8f',
     tag: { it: 'romanzo', en: 'novel' },
     note: {
       it: 'La scrittura di Baricco al suo meglio.',
@@ -52,10 +57,9 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'novecento',
+    isbn: '9788807880889',
     shelf: 'personale',
-    title: same('Novecento'),
-    author: same('Alessandro Baricco'),
-    cover: '#1f3a5a',
+    color: '#1f3a5a',
     tag: { it: 'monologo', en: 'monologue' },
     note: {
       it: 'Si legge in un’ora, resta dentro per anni.',
@@ -68,10 +72,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'gwyn',
+    isbn: '9788807018626',
     shelf: 'personale',
-    title: same('Mr Gwyn'),
     author: same('Alessandro Baricco'),
-    cover: '#a84a2f',
+    color: '#a84a2f',
     tag: { it: 'romanzo', en: 'novel' },
     note: {
       it: 'Sull’arte dello sparire e tornare diversi.',
@@ -84,10 +88,11 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'nebbia',
+    isbn: '9788804627289',
     shelf: 'personale',
     title: { it: 'Il principe della nebbia', en: 'The Prince of Mist' },
     author: same('Carlos Ruiz Zafón'),
-    cover: '#3a2b19',
+    color: '#3a2b19',
     tag: { it: 'gotico', en: 'gothic' },
     note: { it: 'Atmosfera prima della trama.', en: 'Atmosphere before plot.' },
     review: {
@@ -97,13 +102,13 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'autostop',
+    isbn: '9788804464631',
     shelf: 'personale',
     title: {
       it: 'Guida galattica per autostoppisti',
       en: 'The Hitchhiker’s Guide to the Galaxy',
     },
-    author: same('Douglas Adams'),
-    cover: '#c79428',
+    color: '#c79428',
     tag: same('sci-fi'),
     note: same('42.'),
     review: {
@@ -113,13 +118,14 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'ristorante',
+    isbn: '9788804507949',
     shelf: 'personale',
     title: {
       it: 'Ristorante al termine dell’universo',
       en: 'The Restaurant at the End of the Universe',
     },
     author: same('Douglas Adams'),
-    cover: '#9a6a1a',
+    color: '#9a6a1a',
     tag: same('sci-fi'),
     note: {
       it: 'Seguito all’altezza.',
@@ -132,10 +138,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'witcher',
+    isbn: '9788842932413',
     shelf: 'personale',
     title: same('The Witcher — saga'),
-    author: same('Andrzej Sapkowski'),
-    cover: '#1a3a2a',
+    color: '#1a3a2a',
     tag: { it: 'saga fantasy', en: 'fantasy saga' },
     note: {
       it: 'Geralt di Rivia: morale grigia, dialoghi taglienti.',
@@ -148,10 +154,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'isola',
+    isbn: '9788811587354',
     shelf: 'personale',
     title: { it: 'L’isola del tesoro', en: 'Treasure Island' },
-    author: same('R. L. Stevenson'),
-    cover: '#6a4a1a',
+    color: '#6a4a1a',
     tag: { it: 'avventura', en: 'adventure' },
     note: {
       it: 'Il classico che funziona ancora.',
@@ -164,10 +170,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'silver',
+    isbn: '9788870910759',
     shelf: 'personale',
     title: { it: 'La vera storia di Long John Silver', en: 'Long John Silver' },
-    author: same('Björn Larsson'),
-    cover: '#3a2010',
+    color: '#3a2010',
     tag: { it: 'avventura', en: 'adventure' },
     note: {
       it: 'Riscrittura adulta del classico.',
@@ -180,11 +186,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'aieng',
+    isbn: '9781098166304',
     shelf: 'professionale',
-    title: same('AI Engineering'),
-    author: same('Chip Huyen'),
-    cover: '#1f3a8a',
-    tag: { it: 'in lettura', en: 'reading' },
+    color: '#1f3a8a',
+    status: 'reading',
     note: {
       it: 'Sistemi LLM in produzione: evaluation, costi, guardrails.',
       en: 'LLM systems in production: evaluation, costs, guardrails.',
@@ -196,11 +201,11 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'staff',
+    isbn: '9781098118730',
     shelf: 'professionale',
     title: same('The Staff Engineer’s Path'),
-    author: same('Tanya Reilly'),
-    cover: '#2c6b8f',
-    tag: { it: 'prossimo', en: 'up next' },
+    color: '#2c6b8f',
+    status: 'next',
     note: {
       it: 'Da senior a staff: ambito tecnico e politico.',
       en: 'From senior to staff: technical and political scope.',
@@ -212,11 +217,9 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'lddd',
+    isbn: '9781098100131',
     shelf: 'professionale',
-    title: same('Learning Domain-Driven Design'),
-    author: same('Vlad Khononov'),
-    cover: '#a84a2f',
-    tag: { it: 'letto', en: 'read' },
+    color: '#a84a2f',
     note: {
       it: 'DDD moderno, asciutto, applicabile.',
       en: 'Modern DDD, lean and applicable.',
@@ -228,11 +231,9 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'cleancode',
+    isbn: '9780132350884',
     shelf: 'professionale',
-    title: same('Clean Code'),
-    author: same('Robert C. Martin'),
-    cover: '#1a1a1a',
-    tag: { it: 'letto', en: 'read' },
+    color: '#1a1a1a',
     note: {
       it: 'Discusso, citato, comunque utile come prima palestra.',
       en: 'Debated, quoted, still useful as a first training ground.',
@@ -244,15 +245,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'cleanarch',
+    isbn: '9780134494326',
     shelf: 'professionale',
-    title: same('Clean Architecture'),
-    author: same('Robert C. Martin'),
-    cover: '#3a3a3a',
-    tag: { it: 'letto', en: 'read' },
-    note: {
-      it: 'Boundaries, dependencies, layers.',
-      en: 'Boundaries, dependencies, layers.',
-    },
+    color: '#3a3a3a',
+    note: same('Boundaries, dependencies, layers.'),
     review: {
       it: 'Mi è piaciuto più di Clean Code. La parte sulle dependencies mi è tornata utile in mille refactoring.',
       en: 'I liked it more than Clean Code. The part on dependencies has helped me in countless refactorings.',
@@ -260,11 +256,10 @@ export const BOOKS: readonly Book[] = [
   },
   {
     id: 'ddia',
+    isbn: '9781449373320',
     shelf: 'professionale',
     title: same('Designing Data-Intensive Applications'),
-    author: same('Martin Kleppmann'),
-    cover: '#5a3a1a',
-    tag: { it: 'letto', en: 'read' },
+    color: '#5a3a1a',
     note: { it: 'Indispensabile.', en: 'Indispensable.' },
     review: {
       it: 'Il libro che cito più spesso. Storage, replication e consistency spiegati con un livello di chiarezza raro.',
@@ -276,7 +271,7 @@ export const BOOKS: readonly Book[] = [
     shelf: 'professionale',
     title: same('AWS Certified Developer · Associate'),
     author: { it: 'certificazione', en: 'certification' },
-    cover: '#c79428',
+    color: '#c79428',
     tag: { it: 'certificazione', en: 'certification' },
     note: { it: 'Conseguito.', en: 'Achieved.' },
     review: {

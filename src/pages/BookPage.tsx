@@ -1,8 +1,9 @@
 import { useParams } from 'react-router';
 
-import { BOOKS } from '../content/books';
+import { BOOKS } from '../content/library';
 import { SECTIONS } from '../domain/sections';
 import { useText } from '../preferences/preferences';
+import { BookCover } from '../ui/BookCover';
 import { Page } from '../ui/Page';
 import { NotFoundPage } from './NotFoundPage';
 
@@ -21,15 +22,26 @@ export function BookPage() {
       subtitle={text(book.author)}
     >
       <div className="book-detail">
-        <div className="big-cover" style={{ background: book.cover }}>
-          <div className="t">{text(book.title)}</div>
-          <div className="a">{text(book.author)}</div>
-        </div>
+        <BookCover book={book} large />
         <div>
           <span className="tag">{text(book.tag)}</span>
-          <p className="note">{text(book.note)}</p>
-          <h3>{text({ it: 'Recensione', en: 'Review' })}</h3>
-          <p>{text(book.review)}</p>
+          {book.note && <p className="note">{text(book.note)}</p>}
+          {book.review && (
+            <>
+              <h3>{text({ it: 'La mia recensione', en: 'My review' })}</h3>
+              <p>{text(book.review)}</p>
+            </>
+          )}
+          {book.reviewsUrl && (
+            <p>
+              <a href={book.reviewsUrl}>
+                {text({
+                  it: 'Altre recensioni su Goodreads',
+                  en: 'More reviews on Goodreads',
+                })}
+              </a>
+            </p>
+          )}
         </div>
       </div>
     </Page>

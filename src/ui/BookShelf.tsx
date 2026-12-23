@@ -1,9 +1,10 @@
-import { useRef, type CSSProperties } from 'react';
+import { useRef } from 'react';
 import { Link } from 'react-router';
 
-import { BOOKS } from '../content/books';
+import { BOOKS } from '../content/library';
 import type { Shelf } from '../domain/books';
 import { useText } from '../preferences/preferences';
+import { BookCover } from './BookCover';
 
 const CARDS_PER_STEP = 3;
 const CARD_STRIDE = 222;
@@ -51,18 +52,19 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
       <div className="bc-viewport" ref={viewport} data-own-keys>
         {books.map((book) => (
           <Link className="book-card" key={book.id} to={`/libri/${book.id}`}>
-            <span
-              className="book-cover"
-              style={{ '--cover': book.cover } as CSSProperties}
-            >
-              <span className="book-title">{text(book.title)}</span>
-              <span className="book-author">{text(book.author)}</span>
-            </span>
+            <BookCover book={book} />
             <span className="book-tag">{text(book.tag)}</span>
-            <span className="book-note">{text(book.note)}</span>
+            {book.note && <span className="book-note">{text(book.note)}</span>}
           </Link>
         ))}
       </div>
+      <p className="credits">
+        {text({
+          it: 'Dati e copertine da ',
+          en: 'Data and covers from ',
+        })}
+        <a href="https://openlibrary.org">Open Library</a>.
+      </p>
     </div>
   );
 }

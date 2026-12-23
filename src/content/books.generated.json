@@ -1,0 +1,87 @@
+{
+  "9788877827029": {
+    "title": "Harry Potter e la Pietra Filosofale",
+    "authors": ["J. K. Rowling"],
+    "coverId": 12726690
+  },
+  "9788834728987": {
+    "title": "Maze runner",
+    "authors": ["James Dashner"],
+    "coverId": 13000105
+  },
+  "9788817106108": {
+    "title": "Oceano Mare",
+    "authors": ["Alessandro Baricco"],
+    "coverId": 12993292
+  },
+  "9788807880889": {
+    "title": "Novecento",
+    "authors": ["Alessandro Baricco"],
+    "coverId": 12774147
+  },
+  "9788807018626": {
+    "title": "Mr Gwyn",
+    "authors": ["Alessandro Baricco", "Xavier González Rovira"],
+    "coverId": 12728829
+  },
+  "9788804627289": {
+    "title": "Il principe della nebbia",
+    "authors": [],
+    "coverId": null
+  },
+  "9788804464631": {
+    "title": "Guida galattica per gli autostoppisti",
+    "authors": ["Douglas Adams"],
+    "coverId": 14405794
+  },
+  "9788804507949": {
+    "title": "Ristorante al termine dell'Universo",
+    "authors": [],
+    "coverId": 13803864
+  },
+  "9788842932413": {
+    "title": "Il guardiano degli innocenti",
+    "authors": ["Andrzej Sapkowski"],
+    "coverId": 12649101
+  },
+  "9788811587354": {
+    "title": "L'isola del tesoro",
+    "authors": ["Robert Louis Stevenson"],
+    "coverId": 12472954
+  },
+  "9788870910759": {
+    "title": "La vera storia del pirata Long John Silver",
+    "authors": ["Björn Larsson"],
+    "coverId": 15088072
+  },
+  "9781098166304": {
+    "title": "AI Engineering",
+    "authors": ["Chip Huyen"],
+    "coverId": 15091156
+  },
+  "9781098118730": {
+    "title": "Staff Engineer's Path",
+    "authors": ["Tanya Reilly"],
+    "coverId": 14706343
+  },
+  "9781098100131": {
+    "title": "Learning Domain-Driven Design",
+    "authors": ["Vladik Khononov"],
+    "coverId": 12422655
+  },
+  "9780132350884": {
+    "title": "Clean Code",
+    "authors": ["Robert C. Martin"],
+    "coverId": 15126503
+  },
+  "9780134494326": {
+    "title": "Clean Architecture",
+    "authors": ["Robert Martin"],
+    "coverId": 15093860
+  },
+  "9781449373320": {
+    "title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+    "authors": ["Martin Kleppmann"],
+    "coverId": 8434671
+  }
+}

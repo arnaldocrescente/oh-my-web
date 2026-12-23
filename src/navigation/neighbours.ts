@@ -1,4 +1,4 @@
-import { BOOKS } from '../content/books';
+import { BOOKS } from '../content/library';
 import type { Localized } from '../domain/localized';
 import { SECTIONS } from '../domain/sections';
 import { visiblePosts } from './visible-posts';
