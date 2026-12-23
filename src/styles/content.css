@@ -219,6 +219,10 @@
   grid-template-columns: 1fr 1fr;
   gap: 32px 48px;
 }
+/* An odd one out takes the whole row. */
+.stack-cat:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
 .stack-cat h3 {
   margin: 0;
   padding-bottom: 8px;

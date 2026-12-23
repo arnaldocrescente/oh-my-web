@@ -1,7 +1,8 @@
 export interface StackItem {
   name: string;
   detail: string;
-  years: number;
+  /** Left out where counting years says little. */
+  years?: number;
   /** Inner markup of a 28×28 stroked SVG. */
   glyph: string;
 }
@@ -160,6 +161,29 @@ export const STACK: readonly StackCategory[] = [
         years: 5,
         glyph:
           '<path d="M3 20l5-7 4 3 6-9 4 6"/> <circle cx="20" cy="20" r="3"/> <path d="M22 22l3 3"/>',
+      },
+    ],
+  },
+  {
+    label: 'AI, Agents & Coding Agents',
+    items: [
+      {
+        name: 'Coding agents',
+        detail: 'Claude Code, project rules, code review',
+        glyph:
+          '<rect x="3" y="5" width="22" height="18" rx="2"/> <path d="M8 11l4 3-4 3"/> <path d="M14 18h6"/>',
+      },
+      {
+        name: 'AI agents',
+        detail: 'tool use, context engineering, workflows',
+        glyph:
+          '<rect x="6" y="10" width="16" height="12" rx="3"/> <path d="M14 10V6"/> <circle cx="14" cy="4.5" r="1.5"/> <circle cx="11" cy="16" r="1" fill="currentColor"/> <circle cx="17" cy="16" r="1" fill="currentColor"/> <path d="M3 15v3"/><path d="M25 15v3"/>',
+      },
+      {
+        name: 'LLM systems',
+        detail: 'evaluation, guardrails, costs',
+        glyph:
+          '<path d="M12 4l2.2 6.8L21 13l-6.8 2.2L12 22l-2.2-6.8L3 13l6.8-2.2z"/> <path d="M22 4v5"/><path d="M19.5 6.5h5"/> <path d="M22 20v4"/><path d="M20 22h4"/>',
       },
     ],
   },

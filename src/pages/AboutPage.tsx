@@ -99,9 +99,11 @@ export function AboutPage() {
                     {item.name}
                     <span className="sub">{item.detail}</span>
                   </span>
-                  <span className="stack-yrs">
-                    {item.years} {text({ it: 'anni', en: 'years' })}
-                  </span>
+                  {item.years && (
+                    <span className="stack-yrs">
+                      {item.years} {text({ it: 'anni', en: 'years' })}
+                    </span>
+                  )}
                 </div>
               ))}
             </section>
