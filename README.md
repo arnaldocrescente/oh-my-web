@@ -34,8 +34,8 @@ yarn build
 A book needs `id`, `shelf` (`personale` or `professionale`), `title` and `author`. The rest is optional:
 
 - `pages`: sets how thick the spine is
-- `cover`: an https link, or a path such as `/covers/hp.jpg`; without it the cover is drawn
-- `note`, `review`: the one-liner on the shelf and the text on the book page
+- `cover`: an https link, or a path such as `/covers/my-book.jpg`; without it the cover is drawn
+- `review`: the text on the book page; `note`: a shorter line for the shelf, which shows the review without it
 - `goodreads`: link shown on the book page
 - `read`: `0` finished, `1` being read (adds a bookmark), `2` not started (adds a grey dot)
 - `format`: `paper` or `audiobook` (adds headphones to spine and cover)

@@ -315,6 +315,9 @@
     4px 4px 0 var(--rule),
     8px 10px 26px rgb(0 0 0 / 0.12);
 }
+.book-cover.large[data-format='audiobook'] {
+  aspect-ratio: 1;
+}
 .large .book-title {
   position: relative;
   font-size: 27px;

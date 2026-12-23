@@ -21,11 +21,11 @@ const pageTitle = () => screen.getByRole('heading', { level: 1 }).textContent;
 
 describe('BookShelf', () => {
   it('opens one book at a time', async () => {
-    expect(openBook()).toBe('/libri/hp');
+    expect(openBook()).toBe('/libri/hp1');
     await userEvent.click(
       screen.getByRole('button', { name: 'Libro successivo' }),
     );
-    expect(openBook()).toBe('/libri/maze');
+    expect(openBook()).toBe('/libri/hp2');
     expect(document.querySelectorAll('[data-open]')).toHaveLength(1);
   });
 

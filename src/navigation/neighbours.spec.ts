@@ -19,10 +19,10 @@ describe('neighboursOf', () => {
   });
 
   it('stays on the shelf when browsing books', () => {
-    expect(paths('/libri/maze')).toEqual([
-      '/libri/hp',
+    expect(paths('/libri/hp2')).toEqual([
+      '/libri/hp1',
       '/personale',
-      '/libri/oceano',
+      '/libri/hp3',
     ]);
     expect(paths('/libri/aieng')).toEqual([
       undefined,

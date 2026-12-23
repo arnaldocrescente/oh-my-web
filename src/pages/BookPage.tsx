@@ -32,7 +32,9 @@ export function BookPage() {
         <div>
           <span className="tag">
             {text(book.tag)}
+            {/* An audiobook has no pages: they only set the spine. */}
             {book.pages &&
+              book.format !== 'audiobook' &&
               ` · ${book.pages} ${text({ it: 'pagine', en: 'pages' })}`}
           </span>
           <BookFormat book={book} />

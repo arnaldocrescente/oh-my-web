@@ -34,6 +34,7 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
   const [current, setCurrent] = useState(0);
   const books = BOOKS.filter((book) => book.shelf === shelf);
   const book = books[current]!;
+  const blurb = book.note ?? book.review;
 
   const select = (index: number, moveFocus: boolean) => {
     if (index < 0 || index >= books.length || index === current) return;
@@ -117,7 +118,7 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
           {book.read === 2 && <span className="to-read-dot" />}
           <BookFormat book={book} />
         </p>
-        {book.note && <p className="note">{text(book.note)}</p>}
+        {blurb && <p className="note">{text(blurb)}</p>}
       </div>
     </div>
   );

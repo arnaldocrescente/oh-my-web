@@ -22,6 +22,7 @@ export function BookCover({ book, active = true, large }: Props) {
   return (
     <span
       className={`book-cover ${large ? 'large' : ''}`}
+      data-format={book.format}
       style={{ '--cover': book.color } as CSSProperties}
     >
       {!status?.ok && (
@@ -34,6 +35,7 @@ export function BookCover({ book, active = true, large }: Props) {
         <img
           src={url}
           alt=""
+          referrerPolicy="no-referrer"
           data-loaded={status?.ok}
           onLoad={() => setSettled({ url, ok: true })}
           onError={() => {
