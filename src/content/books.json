@@ -2099,6 +2099,7 @@
     "author": "Ray Kurzweil",
     "pages": 304,
     "read": 0,
+    "format": "paper",
     "tag": "AI",
     "review": {
       "it": "La neocorteccia come una gerarchia di pattern recognizer: un’idea semplice, spinta fino in fondo. Non tutto convince, ma cambia il modo di guardare una rete neurale.",
@@ -2116,6 +2117,7 @@
     },
     "author": "Ray Kurzweil",
     "read": 0,
+    "format": "paper",
     "tag": "AI",
     "review": {
       "it": "Curve esponenziali ovunque e un ottimismo quasi testardo. Sulle date si può discutere, sulla direzione molto meno.",
@@ -2134,6 +2136,7 @@
     "author": "John von Neumann",
     "pages": 144,
     "read": 0,
+    "format": "paper",
     "tag": {
       "it": "informatica",
       "en": "computer science"
