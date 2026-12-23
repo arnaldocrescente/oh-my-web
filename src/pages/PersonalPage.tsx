@@ -4,6 +4,7 @@ import { BookShelf } from '../ui/BookShelf';
 import { Illustration } from '../ui/Illustration';
 import { Page } from '../ui/Page';
 import { ProjectGrid } from '../ui/ProjectGrid';
+import { SectionPosts } from '../ui/SectionPosts';
 
 export function PersonalPage() {
   const text = useText();
@@ -36,6 +37,8 @@ export function PersonalPage() {
 
       <h2>{text({ it: 'Progetti personali', en: 'Personal projects' })}</h2>
       <ProjectGrid section="personale" />
+
+      <SectionPosts tag="personal" />
     </Page>
   );
 }

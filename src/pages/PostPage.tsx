@@ -1,5 +1,7 @@
 import { useParams } from 'react-router';
 
+import { homeOf } from '../domain/posts';
+import { SECTIONS } from '../domain/sections';
 import { visiblePosts } from '../navigation/visible-posts';
 import { usePreferences, useText } from '../preferences/preferences';
 import { ArticleView } from '../ui/ArticleView';
@@ -14,11 +16,14 @@ export function PostPage() {
   const post = visiblePosts.find((p) => p.id === id);
   if (!post) return <NotFoundPage />;
 
+  const home = homeOf(post);
+  const section = SECTIONS.find((s) => s.id === home.section)!;
+
   return (
     <>
       <ArticleView
         article={post}
-        crumbs={['blog']}
+        crumbs={[text(section.label)]}
         meta={[
           formatDay(post.date, lang),
           text(post.tag),
@@ -27,7 +32,7 @@ export function PostPage() {
         ]}
         lang="it"
       />
-      <RandomPostButton currentId={post.id} />
+      {home.tag === 'blog' && <RandomPostButton currentId={post.id} />}
     </>
   );
 }

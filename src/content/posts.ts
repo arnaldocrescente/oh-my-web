@@ -4,6 +4,57 @@ import type { Post } from '../domain/posts';
 /** Newest first. */
 export const POSTS: readonly Post[] = [
   {
+    id: 'fretboard-sistema-operativo',
+    date: '2026-12-23',
+    draft: false,
+    tags: ['blog', 'personal'],
+    title: {
+      it: 'La fretboard è un sistema operativo',
+      en: 'The fretboard is an operating system',
+    },
+    excerpt: {
+      it: 'Accordatura, pattern e canzoni, lette con gli occhi di un developer.',
+      en: 'Tuning, patterns and songs, through the eyes of a developer.',
+    },
+    tag: { it: 'chitarra', en: 'guitar' },
+    minutes: 3,
+    art: 'wave',
+    body: [
+      {
+        text: 'Chi inizia a suonare la chitarra impara quasi sempre nello stesso modo: un accordo, poi un altro, poi una scala, tutto a memoria. È come imparare a programmare copiando snippet. Funziona, finché non devi scrivere qualcosa di tuo.',
+      },
+      {
+        text: '*Fretboard Logic SE* di Bill Edwards parte da un’altra domanda: perché la chitarra è accordata proprio così? La risposta mi ha fatto vedere lo strumento come qualcosa che conosco bene. La fretboard è un *sistema operativo*, i pattern sono i pezzi riutilizzabili che ci girano sopra, le canzoni sono il software.',
+      },
+      {
+        heading: 'L’accordatura è il sistema operativo',
+        text: 'Legno e corde sono l’hardware. Da soli non dicono dove stanno le note: lo decide l’accordatura. Mi, La, Re, Sol, Si, Mi: tutti intervalli di quarta, tranne uno, la terza maggiore tra Sol e Si. Sembra un’eccezione fastidiosa, invece è la scelta di design che rende comodi gli accordi sotto le dita. E, come un sistema operativo, sta sotto a tutto: non la vedi mentre suoni, ma decide cosa è facile e cosa no.',
+      },
+      {
+        heading: 'Cinque forme, una sola API',
+        text: 'Da quell’accordatura escono cinque forme di accordo maggiore: Do, La, Sol, Mi, Re, in inglese *CAGED*. Si incastrano una nell’altra, sempre nello stesso ordine, e coprono tutta la fretboard. Poi il giro ricomincia. È un’interfaccia piccola e stabile: cinque chiamate, valide ovunque.',
+      },
+      {
+        text: 'Un accordo aperto è un valore hardcoded: vale solo lì, in fondo al manico. La stessa forma con il barré diventa una funzione, e il tasto è il parametro. Cambiare tonalità non vuol dire imparare accordi nuovi, vuol dire *passare un argomento diverso*.',
+      },
+      {
+        heading: 'I pattern sono la libreria',
+        text: 'Sopra le forme si appoggiano scale e arpeggi. Non sono altre cose da memorizzare: condividono la stessa struttura, vista con più o meno note. L’accordo sono le note suonate insieme, l’arpeggio le stesse note una alla volta, la scala riempie gli spazi in mezzo. Sono moduli piccoli, con una responsabilità chiara, che si compongono bene. Clean Code, ma con sei corde.',
+      },
+      {
+        heading: 'Le canzoni sono il software',
+        text: 'Una canzone, a quel punto, è un’applicazione: prende i pattern dalla libreria, li mette in ordine e ci aggiunge la sua logica. Per questo tante canzoni diverse usano gli stessi giri, come tanti prodotti diversi usano gli stessi design pattern. Il valore non sta nel pezzo riutilizzato, sta in *come lo metti insieme*.',
+      },
+      {
+        text: 'Funziona anche al contrario. Se cambi accordatura, per esempio in *open G*, hai installato un altro sistema operativo: le vecchie forme non girano più, ma diventano semplici cose che prima erano scomode. È un trade-off, come sempre.',
+      },
+      {
+        heading: 'Dove l’analogia si ferma',
+        text: 'Il software, se è corretto, fa sempre la stessa cosa. Una canzone no. Puoi avere tutti i pattern giusti e suonare qualcosa che compila ma non dice niente: tempo, dinamica e intenzione non stanno in nessuna libreria. Conoscere il sistema serve a questo: a smettere di pensare a dove mettere le dita e iniziare a pensare a cosa vuoi dire.',
+      },
+    ],
+  },
+  {
     id: 'sa-pratica',
     date: '2026-04-15',
     draft: true,

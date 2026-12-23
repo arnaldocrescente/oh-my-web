@@ -43,6 +43,8 @@ A book needs `id`, `shelf` (`personale` or `professionale`), `title` and `author
 
 A cover is downloaded when its book opens, then `public/sw.js` keeps it for 30 days. To replace one earlier, change its file name.
 
+A post's `tags` say which sections list it: `blog`, `personal`, `professional`, in any combination. Without tags it is in the blog only; with tags but no `blog`, it stays out of the blog.
+
 Posts, projects and roles are all articles, with a title, an excerpt and a `body`. `images` is optional: one shows as a picture, more as a carousel, none leaves the drawn cover. Files go in `public/images`. A project with an empty `body` shows its card but has no page.
 
 Every text has an `it` and an `en` version; the compiler flags a missing one, or the tests for `books.json`. There, and in the text of an article, a plain string stands for both.

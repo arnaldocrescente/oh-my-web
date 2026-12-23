@@ -2021,6 +2021,85 @@
     "color": "#9a6a1a"
   },
   {
+    "id": "mente",
+    "shelf": "personale",
+    "title": {
+      "it": "Come creare una mente",
+      "en": "How to Create a Mind"
+    },
+    "author": "Ray Kurzweil",
+    "pages": 304,
+    "read": 0,
+    "tag": "AI",
+    "review": {
+      "it": "La neocorteccia come una gerarchia di pattern recognizer: un’idea semplice, spinta fino in fondo. Non tutto convince, ma cambia il modo di guardare una rete neurale.",
+      "en": "The neocortex as a hierarchy of pattern recognizers: a simple idea, pushed all the way. Not all of it convinces, but it changes how you look at a neural network."
+    },
+    "cover": "https://m.media-amazon.com/images/P/883878857X.01._SCLZZZZZZZ_.jpg",
+    "color": "#b5321f"
+  },
+  {
+    "id": "singolarita",
+    "shelf": "personale",
+    "title": {
+      "it": "La singolarità è vicina",
+      "en": "The Singularity Is Near"
+    },
+    "author": "Ray Kurzweil",
+    "read": 0,
+    "tag": "AI",
+    "review": {
+      "it": "Curve esponenziali ovunque e un ottimismo quasi testardo. Sulle date si può discutere, sulla direzione molto meno.",
+      "en": "Exponential curves everywhere and an almost stubborn optimism. The dates are debatable, the direction much less so."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8850337426.01._SCLZZZZZZZ_.jpg",
+    "color": "#0f6b4f"
+  },
+  {
+    "id": "computer-cervello",
+    "shelf": "personale",
+    "title": {
+      "it": "Computer e cervello",
+      "en": "The Computer and the Brain"
+    },
+    "author": "John von Neumann",
+    "pages": 144,
+    "read": 0,
+    "tag": {
+      "it": "informatica",
+      "en": "computer science"
+    },
+    "review": {
+      "it": "Poche pagine, rimaste incompiute, e dentro c’è già il confronto giusto: precisione contro parallelismo, digitale contro analogico. Impressionante pensare che è degli anni Cinquanta.",
+      "en": "A short, unfinished book that already draws the right comparison: precision against parallelism, digital against analog. Striking to think it dates from the 1950s."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8842830585.01._SCLZZZZZZZ_.jpg",
+    "color": "#8e2a2a"
+  },
+  {
+    "id": "fretboard-logic",
+    "shelf": "personale",
+    "title": "Fretboard Logic SE",
+    "author": "Bill Edwards",
+    "pages": 120,
+    "read": 0,
+    "format": "paper",
+    "tag": {
+      "it": "chitarra",
+      "en": "guitar"
+    },
+    "note": {
+      "it": "La fretboard è un sistema operativo, le canzoni sono il software.",
+      "en": "The fretboard is an operating system, songs are the software."
+    },
+    "review": {
+      "it": "Il libro che mi ha fatto vedere la chitarra da developer. L’accordatura è il sistema operativo: decide come sono organizzate le note e mette a disposizione cinque forme, sempre le stesse, che si ripetono lungo tutta la fretboard. Accordi, scale e arpeggi sono i pattern costruiti sopra, pezzi riutilizzabili con cui si scrive il software, cioè le canzoni. Da lì smetti di imparare a memoria posizioni e inizi a comporre.",
+      "en": "The book that made me see the guitar as a developer. The tuning is the operating system: it decides how notes are laid out and exposes five shapes, always the same ones, repeating along the whole fretboard. Chords, scales and arpeggios are the patterns built on top, reusable parts for writing the software, meaning the songs. From there you stop memorising positions and start composing."
+    },
+    "cover": "/covers/fretboard-logic.jpg",
+    "color": "#1d2a55"
+  },
+  {
     "id": "aieng",
     "shelf": "professionale",
     "title": "AI Engineering",

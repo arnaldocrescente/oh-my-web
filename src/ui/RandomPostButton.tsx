@@ -1,7 +1,7 @@
 import { useState, type CSSProperties } from 'react';
 import { useNavigate } from 'react-router';
 
-import { visiblePosts } from '../navigation/visible-posts';
+import { visiblePostsIn } from '../navigation/visible-posts';
 import { useText } from '../preferences/preferences';
 
 const SPARKS = 14;
@@ -22,7 +22,9 @@ export function RandomPostButton({ currentId }: { currentId?: string }) {
   const text = useText();
   const navigate = useNavigate();
   const [sparks, setSparks] = useState<CSSProperties[]>([]);
-  const candidates = visiblePosts.filter((post) => post.id !== currentId);
+  const candidates = visiblePostsIn('blog').filter(
+    (post) => post.id !== currentId,
+  );
   if (candidates.length < 2) return null;
 
   const cast = () => {

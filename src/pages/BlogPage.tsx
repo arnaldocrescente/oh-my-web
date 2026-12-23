@@ -1,15 +1,14 @@
-import { visiblePosts } from '../navigation/visible-posts';
-import { usePreferences, useText } from '../preferences/preferences';
+import { visiblePostsIn } from '../navigation/visible-posts';
+import { useText } from '../preferences/preferences';
 import night from '../ui/art/writing-night.svg?raw';
-import { ArticleCard } from '../ui/ArticleCard';
-import { formatDay } from '../ui/dates';
 import { Illustration } from '../ui/Illustration';
 import { Page } from '../ui/Page';
+import { PostGrid } from '../ui/PostGrid';
 import { RandomPostButton } from '../ui/RandomPostButton';
 
 export function BlogPage() {
   const text = useText();
-  const { lang } = usePreferences();
+  const posts = visiblePostsIn('blog');
 
   return (
     <>
@@ -31,7 +30,7 @@ export function BlogPage() {
           svg={night}
           caption={text({ it: 'notte di scrittura', en: 'a night of writing' })}
         />
-        {visiblePosts.length === 0 && (
+        {posts.length === 0 && (
           <p className="lead">
             {text({
               it: 'I primi articoli sono in scrittura.',
@@ -39,21 +38,7 @@ export function BlogPage() {
             })}
           </p>
         )}
-        <div className="article-grid">
-          {visiblePosts.map((post) => (
-            <ArticleCard
-              key={post.id}
-              article={post}
-              meta={[
-                formatDay(post.date, lang),
-                text(post.tag),
-                `${post.minutes} min`,
-              ]}
-              to={`/blog/${post.id}`}
-              heading="h2"
-            />
-          ))}
-        </div>
+        <PostGrid posts={posts} heading="h2" />
       </Page>
       <RandomPostButton />
     </>

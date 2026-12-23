@@ -1,9 +1,10 @@
 import { BOOKS } from '../content/books';
 import { PROJECTS } from '../content/projects';
 import type { Localized } from '../domain/localized';
+import { homeOf } from '../domain/posts';
 import { hasPage } from '../domain/projects';
 import { SECTIONS } from '../domain/sections';
-import { visiblePosts } from './visible-posts';
+import { visiblePosts, visiblePostsIn } from './visible-posts';
 
 export interface Stop {
   path: string;
@@ -57,11 +58,14 @@ export function neighboursOf(rawPath: string): Neighbours {
     return around(stops, path, stopAt(`/${project.section}`));
   }
   if (path.startsWith('/blog/')) {
-    const stops = visiblePosts.map((p) => ({
+    const post = visiblePosts.find((p) => path === `/blog/${p.id}`);
+    if (!post) return { parent: stopAt('/blog') };
+    const home = homeOf(post);
+    const stops = visiblePostsIn(home.tag).map((p) => ({
       path: `/blog/${p.id}`,
       label: p.title,
     }));
-    return around(stops, path, stopAt('/blog'));
+    return around(stops, path, stopAt(`/${home.section}`));
   }
   return around(sectionStops, path);
 }

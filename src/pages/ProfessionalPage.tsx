@@ -4,6 +4,7 @@ import { BookShelf } from '../ui/BookShelf';
 import { Illustration } from '../ui/Illustration';
 import { Page } from '../ui/Page';
 import { ProjectGrid } from '../ui/ProjectGrid';
+import { SectionPosts } from '../ui/SectionPosts';
 import { Stack } from '../ui/Stack';
 
 export function ProfessionalPage() {
@@ -37,6 +38,8 @@ export function ProfessionalPage() {
 
       <h2>{text({ it: 'Progetti e ruoli', en: 'Projects and roles' })}</h2>
       <ProjectGrid section="professionale" />
+
+      <SectionPosts tag="professional" />
 
       <h2>Roadmap</h2>
       <blockquote className="pull">

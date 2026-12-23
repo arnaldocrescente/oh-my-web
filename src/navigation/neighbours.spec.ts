@@ -37,6 +37,10 @@ describe('neighboursOf', () => {
     expect(parentOf('solution-architecture')).toBe('/professionale');
   });
 
+  it('goes back from a post to the blog when the blog lists it', () => {
+    expect(paths('/blog/fretboard-sistema-operativo')[1]).toBe('/blog');
+  });
+
   it('knows nothing about unknown pages', () => {
     expect(paths('/nope')).toEqual([undefined, undefined, undefined]);
   });
