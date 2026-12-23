@@ -11,7 +11,7 @@ export function Stepper({ index, count, onStep, labels }: Props) {
   return (
     <div className="stepper">
       <span>
-        {index + 1} / {count}
+        {count && index + 1} / {count}
       </span>
       <div>
         <button
@@ -27,7 +27,7 @@ export function Stepper({ index, count, onStep, labels }: Props) {
         <button
           type="button"
           onClick={() => onStep(1)}
-          aria-disabled={index === count - 1}
+          aria-disabled={index >= count - 1}
           aria-label={labels.next}
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">

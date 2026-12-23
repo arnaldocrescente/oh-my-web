@@ -1,5 +1,6 @@
 import {
   useEffect,
+  useMemo,
   useRef,
   useState,
   type CSSProperties,
@@ -14,12 +15,20 @@ import {
   type Book,
   type Shelf,
 } from '../domain/books';
+import {
+  searchBooks,
+  shuffleBooks,
+  sortBooks,
+  surnameOf,
+  type ShelfOrder,
+} from '../domain/shelf-order';
 import { stepOf } from '../navigation/key-intent';
 import { usePreferences, useText } from '../preferences/preferences';
 import { sizeOf } from './book-size';
 import { BookCover } from './BookCover';
 import { AudiobookBadge, BookFormat } from './BookFormat';
 import { ReadingMark } from './ReadingMark';
+import { ShelfControls } from './ShelfControls';
 import { Stepper } from './Stepper';
 
 /** Same values as `.shelf-row` in books.css. */
@@ -28,13 +37,39 @@ const PADDING = 12;
 
 export function BookShelf({ shelf }: { shelf: Shelf }) {
   const text = useText();
-  const { keys } = usePreferences();
+  const { keys, lang } = usePreferences();
   const viewport = useRef<HTMLUListElement>(null);
   const focusCover = useRef(false);
   const [current, setCurrent] = useState(0);
-  const books = BOOKS.filter((book) => book.shelf === shelf);
-  const book = books[current]!;
-  const blurb = book.note ?? book.review;
+  const [order, setOrder] = useState<ShelfOrder>('shelf');
+  const [shuffled, setShuffled] = useState<readonly Book[]>([]);
+  const [query, setQuery] = useState('');
+
+  const books = useMemo(() => {
+    const own = BOOKS.filter((book) => book.shelf === shelf);
+    const ordered = {
+      shelf: () => own,
+      title: () => sortBooks(own, 'title', lang),
+      author: () => sortBooks(own, 'author', lang),
+      random: () => shuffled,
+    }[order]();
+    return searchBooks(ordered, query);
+  }, [shelf, order, shuffled, query, lang]);
+  const book = books[current];
+  const blurb = book?.note ?? book?.review;
+
+  const arrange = (next: ShelfOrder) => {
+    if (next === 'random') {
+      setShuffled(shuffleBooks(BOOKS.filter((b) => b.shelf === shelf)));
+    }
+    setOrder(next);
+    setCurrent(0);
+  };
+
+  const search = (next: string) => {
+    setQuery(next);
+    setCurrent(0);
+  };
 
   const select = (index: number, moveFocus: boolean) => {
     if (index < 0 || index >= books.length || index === current) return;
@@ -44,7 +79,7 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
 
   const centerCurrent = () => {
     const row = viewport.current;
-    if (!row) return;
+    if (!row || !book) return;
     // Every book before the open one is closed, so its place is known upfront.
     const left = books
       .slice(0, current)
@@ -61,7 +96,7 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
       ?.querySelector<HTMLElement>('[data-open] a')
       ?.focus({ preventScroll: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only on selection
-  }, [current]);
+  }, [current, books]);
 
   const onKeyDown = (event: KeyboardEvent) => {
     if (event.key === 'Escape') {
@@ -77,6 +112,12 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
 
   return (
     <div className="bookshelf">
+      <ShelfControls
+        order={order}
+        onOrder={arrange}
+        query={query}
+        onQuery={search}
+      />
       <Stepper
         index={current}
         count={books.length}
@@ -108,17 +149,25 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
       </ul>
 
       <div className="shelf-caption" aria-live="polite">
-        <h3>
-          <Link to={`/libri/${book.id}`} tabIndex={-1}>
-            {text(book.title)}
-          </Link>
-        </h3>
-        <p className="byline">
-          {text(book.author)}, {text(book.tag)}
-          {book.read === 2 && <span className="to-read-dot" />}
-          <BookFormat book={book} />
-        </p>
-        {blurb && <p className="note">{text(blurb)}</p>}
+        {book ? (
+          <>
+            <h3>
+              <Link to={`/libri/${book.id}`} tabIndex={-1}>
+                {text(book.title)}
+              </Link>
+            </h3>
+            <p className="byline">
+              {text(book.author)}, {text(book.tag)}
+              {book.read === 2 && <span className="to-read-dot" />}
+              <BookFormat book={book} />
+            </p>
+            {blurb && <p className="note">{text(blurb)}</p>}
+          </>
+        ) : (
+          <p className="note">
+            {text({ it: 'Nessun libro trovato.', en: 'No books found.' })}
+          </p>
+        )}
       </div>
     </div>
   );
@@ -167,9 +216,7 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
         >
           <ReadingMark book={book} />
           <span className="spine-title">{text(book.title)}</span>
-          <span className="spine-author">
-            {text(book.author).split(' ').at(-1)}
-          </span>
+          <span className="spine-author">{surnameOf(text(book.author))}</span>
           <AudiobookBadge book={book} />
         </button>
         <Link

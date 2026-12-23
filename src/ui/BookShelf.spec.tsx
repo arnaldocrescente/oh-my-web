@@ -74,6 +74,32 @@ describe('BookShelf', () => {
     ).toBeTruthy();
   });
 
+  it('starts again from the first book when the order changes', async () => {
+    await userEvent.click(
+      screen.getByRole('button', { name: 'Libro successivo' }),
+    );
+    await userEvent.click(screen.getByRole('button', { name: 'titolo' }));
+    const spines = [...document.querySelectorAll('.spine-title')];
+    const titles = spines.map((spine) => spine.textContent!);
+    expect(titles).toEqual(titles.toSorted(new Intl.Collator('it').compare));
+    expect(spines[0]!.closest('[data-open]')).toBeTruthy();
+  });
+
+  it('narrows the shelf to what is searched, and Escape clears it', async () => {
+    const all = document.querySelectorAll('.shelf-book').length;
+    const field = screen.getByRole('searchbox');
+    await userEvent.type(field, 'galattica adams');
+    expect(document.querySelectorAll('.shelf-book')).toHaveLength(1);
+    expect(openBook()).toBe('/libri/autostop');
+
+    await userEvent.type(field, ' zzz');
+    expect(screen.getByText('Nessun libro trovato.')).toBeTruthy();
+
+    await userEvent.type(field, '{Escape}');
+    expect(document.querySelectorAll('.shelf-book')).toHaveLength(all);
+    expect(pageTitle()).toBe('Fuori dal lavoro.');
+  });
+
   it('takes the keys once focused, and gives them back with Escape', async () => {
     await userEvent.click(screen.getByRole('button', { name: 'Oceano mare' }));
     expect(openBook()).toBe('/libri/oceano');
