@@ -2331,6 +2331,20 @@
     "color": "#5b2a7a"
   },
   {
+    "id": "microservices-up-and-running",
+    "shelf": "professionale",
+    "title": "Microservices: Up and Running",
+    "author": "Ronnie Mitra, Irakli Nadareishvili",
+    "pages": 316,
+    "read": 0,
+    "note": {
+      "it": "Una guida passo per passo alla prima architettura a microservices: operating model, service design, infrastruttura e deploy su AWS.",
+      "en": "A step-by-step guide to a first microservices architecture: operating model, service design, infrastructure and deployment on AWS."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1492075450.01._SCLZZZZZZZ_.jpg",
+    "color": "#1c6f8c"
+  },
+  {
     "id": "pragmatic-programmer",
     "shelf": "professionale",
     "title": "The Pragmatic Programmer",
