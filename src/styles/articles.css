@@ -156,8 +156,9 @@ a.article-card:hover {
 }
 
 /* ---- Lists and code ---- */
-/* Shows != and => as they are typed. */
+/* Upright in captions too, with != and => as they are typed. */
 .article code {
+  font-style: normal;
   font-variant-ligatures: none;
 }
 .article :is(ul, ol) {
