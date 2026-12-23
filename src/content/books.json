@@ -747,6 +747,50 @@
     "color": "#a8662f"
   },
   {
+    "id": "lotr1",
+    "shelf": "personale",
+    "title": {
+      "it": "La Compagnia dell’Anello",
+      "en": "The Fellowship of the Ring"
+    },
+    "author": "J. R. R. Tolkien",
+    "pages": 492,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Il Signore degli Anelli 1",
+      "en": "The Lord of the Rings 1"
+    },
+    "review": {
+      "it": "Parte piano, dalla Contea, e fa bene: quando il viaggio si fa serio sai già cosa c’è da perdere. Un team messo insieme in fretta, con obiettivi diversi e una sola missione.",
+      "en": "It starts slowly, in the Shire, and rightly so: when the journey turns serious you already know what is at stake. A team put together in a hurry, with different goals and a single mission."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41YekueEMoL._SL500_.jpg",
+    "color": "#3a4a5a"
+  },
+  {
+    "id": "lotr2",
+    "shelf": "personale",
+    "title": {
+      "it": "Le due torri",
+      "en": "The Two Towers"
+    },
+    "author": "J. R. R. Tolkien",
+    "pages": 435,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Il Signore degli Anelli 2",
+      "en": "The Lord of the Rings 2"
+    },
+    "review": {
+      "it": "La Compagnia si divide e la storia diventa più grande. Il Fosso di Helm resta impresso, ma il personaggio che non ti lascia è Gollum.",
+      "en": "The Fellowship splits and the story grows larger. Helm’s Deep stays with you, but the character who never leaves is Gollum."
+    },
+    "cover": "https://m.media-amazon.com/images/I/415ranuzpNL._SL500_.jpg",
+    "color": "#3a4a5a"
+  },
+  {
     "id": "lotr3",
     "shelf": "personale",
     "title": {
