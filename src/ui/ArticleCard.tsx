@@ -1,9 +1,8 @@
 import { Link } from 'react-router';
 
-import type { Article } from '../domain/article';
+import { hasCover, type Article } from '../domain/article';
 import { useText } from '../preferences/preferences';
-import { Art } from './Art';
-import { COVERS } from './article-art';
+import { ArticleCover } from './ArticleCover';
 
 interface Props {
   article: Article;
@@ -15,14 +14,12 @@ interface Props {
 
 export function ArticleCard({ article, meta, to, heading: Heading }: Props) {
   const text = useText();
-  const cover = article.images?.[0];
+  const className = hasCover(article)
+    ? 'article-card'
+    : 'article-card text-only';
   const content = (
     <>
-      {cover ? (
-        <img className="cover" src={cover.src} alt="" loading="lazy" />
-      ) : (
-        <Art className="cover" svg={COVERS[article.art]} />
-      )}
+      <ArticleCover article={article} />
       <span className="meta">
         {meta.map((item) => (
           <span key={item}>{item}</span>
@@ -33,10 +30,10 @@ export function ArticleCard({ article, meta, to, heading: Heading }: Props) {
     </>
   );
   return to ? (
-    <Link className="article-card" to={to}>
+    <Link className={className} to={to}>
       {content}
     </Link>
   ) : (
-    <div className="article-card">{content}</div>
+    <div className={className}>{content}</div>
   );
 }

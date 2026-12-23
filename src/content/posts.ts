@@ -133,7 +133,6 @@ export const POSTS: readonly Post[] = [
     },
     tag: { it: 'metodo', en: 'method' },
     minutes: 7,
-    art: 'wave',
     body: [
       {
         text: 'Tutti dicono di "fare DDD". Pochi mi sanno spiegare cosa intendono. Dopo qualche anno passato a tradurre il Blue Book in codice vero, ho capito che il valore di DDD non è nella tassonomia (entity, value object, aggregate root) ma in *una sola idea politica*: il bounded context.',

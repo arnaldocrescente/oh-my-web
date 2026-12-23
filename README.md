@@ -45,7 +45,14 @@ A cover is downloaded when its book opens, then `public/sw.js` keeps it for 30 d
 
 A post's `tags` say which sections list it: `blog`, `personal`, `professional`, in any combination. Without tags it is in the blog only; with tags but no `blog`, it stays out of the blog.
 
-Posts, projects and roles are all articles, with a title, an excerpt and a `body`. `images` is optional: one shows as a picture, more as a carousel, none leaves the drawn cover. Files go in `public/images`. A project with an empty `body` shows its card but has no page.
+Posts, projects and roles are all articles, with a title, an excerpt and a `body`. The cover is optional too:
+
+- `images` with one entry: that picture, in the list and on the page
+- `images` with more: a pile with their number in the list, a carousel on the page
+- `art` without `images`: a drawn cover
+- neither: text only, with a larger title in the list and a large first letter on the page
+
+Image files go in `public/images`. A project with an empty `body` shows its card but has no page.
 
 Every text has an `it` and an `en` version; the compiler flags a missing one, or the tests for `books.json`. There, and in the text of an article, a plain string stands for both.
 

@@ -1,4 +1,4 @@
-import type { Article } from '../domain/article';
+import { hasCover, type Article } from '../domain/article';
 import { localized, type Lang } from '../domain/localized';
 import { useText } from '../preferences/preferences';
 import { Art } from './Art';
@@ -30,14 +30,19 @@ export function ArticleView({ article, crumbs, meta, lang }: Props) {
       {article.images?.length ? (
         <Gallery key={article.id} images={article.images} />
       ) : (
-        <Art className="article-hero" svg={HEROES[article.art]} />
+        article.art && (
+          <Art className="article-hero" svg={HEROES[article.art]} />
+        )
       )}
       <div className="article-meta">
         {meta.map((item) => (
           <span key={item}>{item}</span>
         ))}
       </div>
-      <article className="article" lang={lang}>
+      <article
+        className={hasCover(article) ? 'article' : 'article text-only'}
+        lang={lang}
+      >
         {article.body.map((block, index) => (
           <section key={index}>
             {block.heading && <h2>{text(localized(block.heading))}</h2>}

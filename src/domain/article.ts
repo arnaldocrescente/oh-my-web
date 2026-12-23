@@ -23,9 +23,12 @@ export interface Article {
   title: Localized;
   excerpt: Localized;
   tag: Localized;
-  /** Drawn cover, for articles without images. */
-  art: CoverArt;
+  /** Drawn cover, for articles without images. Without either, text only. */
+  art?: CoverArt;
   /** One is shown as a picture, more as a carousel. The first is the cover. */
   images?: readonly ArticleImage[];
   body: readonly ArticleBlock[];
 }
+
+export const hasCover = ({ images, art }: Article) =>
+  Boolean(images?.length || art);

@@ -22,6 +22,44 @@ a.article-card:hover {
   overflow: hidden;
   border: 1px solid var(--rule);
 }
+/* More images: a pile of prints, with their number. */
+.cover-stack {
+  position: relative;
+  display: block;
+  margin: 0 8px 8px 0;
+}
+.cover-stack .cover {
+  display: block;
+  box-shadow:
+    3px 3px 0 var(--paper),
+    4px 4px 0 var(--rule),
+    7px 7px 0 var(--paper),
+    8px 8px 0 var(--rule);
+}
+.cover-count {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 4px 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 12px/1.4 var(--mono);
+}
+/* No image: the words take its place, on a sheet as tall as the other cards. */
+.article-card.text-only {
+  padding: 22px 20px;
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent);
+}
+.article-card.text-only :is(h2, h3) {
+  margin-top: 12px;
+  font-size: 30px;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.article-card.text-only p {
+  font-size: 19px;
+}
 .article-card svg,
 .article-hero svg {
   display: block;
@@ -56,6 +94,17 @@ a.article-card:hover {
   max-width: 660px;
   margin-top: 28px;
   line-height: 1.75;
+}
+/* No image: a rule and a large first letter open the page. */
+.article.text-only {
+  padding-top: 24px;
+  border-top: 3px solid var(--accent);
+}
+.article.text-only > section:first-child > p:first-child::first-letter {
+  float: left;
+  margin: 0.06em 0.1em 0 0;
+  color: var(--accent);
+  font: 600 3.9em/0.8 var(--display);
 }
 .article h2 {
   margin-top: 36px;
