@@ -45,6 +45,20 @@ describe('BookShelf', () => {
     expect(screen.queryByRole('status')).toBeNull();
   });
 
+  it('puts a bookmark on both sides of the books being read', async () => {
+    expect(document.querySelector('.bookmark')).toBeNull();
+    await userEvent.click(
+      screen.getAllByRole('link', { name: /professionale/ })[0]!,
+    );
+
+    const reading = document.querySelectorAll('[data-reading]');
+    expect(reading).toHaveLength(1);
+    expect(reading[0]!.querySelector('.spine .bookmark')).toBeTruthy();
+    expect(reading[0]!.querySelector('.face .bookmark')!.textContent).toBe(
+      'in lettura',
+    );
+  });
+
   it('takes the keys once focused, and gives them back with Escape', async () => {
     await userEvent.click(screen.getByRole('button', { name: 'Oceano mare' }));
     expect(openBook()).toBe('/libri/oceano');

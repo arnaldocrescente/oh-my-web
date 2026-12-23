@@ -8,11 +8,12 @@ import {
 import { Link } from 'react-router';
 
 import { BOOKS } from '../content/books';
-import type { Book, Shelf } from '../domain/books';
+import { READING_LABEL, type Book, type Shelf } from '../domain/books';
 import { directionOf } from '../navigation/key-intent';
 import { usePreferences, useText } from '../preferences/preferences';
 import { sizeOf } from './book-size';
 import { BookCover } from './BookCover';
+import { Bookmark } from './Bookmark';
 
 /** Same values as `.shelf-row` in books.css. */
 const GAP = 3;
@@ -141,6 +142,10 @@ interface ShelfBookProps {
 function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
   const text = useText();
   const { height, width, thickness } = sizeOf(book);
+  const reading = book.status === 'reading';
+  const name = reading
+    ? `${text(book.title)}, ${text(READING_LABEL)}`
+    : text(book.title);
   const style = {
     '--height': `${height}px`,
     '--width': `${width}px`,
@@ -149,7 +154,12 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
   } as CSSProperties;
 
   return (
-    <li className="shelf-book" style={style} data-open={open || undefined}>
+    <li
+      className="shelf-book"
+      style={style}
+      data-open={open || undefined}
+      data-reading={reading || undefined}
+    >
       <div className="volume">
         <button
           type="button"
@@ -157,8 +167,9 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
           onClick={onOpen}
           tabIndex={-1}
           aria-hidden={open}
-          aria-label={text(book.title)}
+          aria-label={name}
         >
+          <Bookmark book={book} />
           <span className="spine-title">{text(book.title)}</span>
           <span className="spine-author">
             {text(book.author).split(' ').at(-1)}
@@ -169,9 +180,10 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
           className="face"
           tabIndex={open ? 0 : -1}
           aria-hidden={!open}
-          aria-label={text(book.title)}
+          aria-label={name}
         >
           <BookCover book={book} active={open} />
+          <Bookmark book={book} labelled />
         </Link>
       </div>
     </li>

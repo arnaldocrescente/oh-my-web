@@ -15,7 +15,7 @@ export interface BookEntry {
   author: Text;
   /** Sets how thick the spine is. */
   pages?: number;
-  /** Defaults to `read`. */
+  /** Defaults to `read`. `reading` puts a bookmark in the book. */
   status?: ReadingStatus;
   /** Shown in place of the status, for example the genre. */
   tag?: Text;
@@ -33,6 +33,7 @@ export interface Book {
   shelf: Shelf;
   title: Localized;
   author: Localized;
+  status: ReadingStatus;
   tag: Localized;
   color: string;
   pages?: number;
@@ -48,6 +49,8 @@ const STATUS_LABELS: Record<ReadingStatus, Localized> = {
   next: { it: 'prossimo', en: 'up next' },
 };
 
+export const READING_LABEL = STATUS_LABELS.reading;
+
 const COLORS = ['#2c6b8f', '#a84a2f', '#4a5a3a', '#1f3a5a', '#7a3a3a'];
 
 const colorFor = (id: string) => {
@@ -61,6 +64,7 @@ const localized = (text: Text) =>
 export function toBook({ status = 'read', ...entry }: BookEntry): Book {
   return {
     ...entry,
+    status,
     title: localized(entry.title),
     author: localized(entry.author),
     tag: entry.tag ? localized(entry.tag) : STATUS_LABELS[status],

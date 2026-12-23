@@ -4,6 +4,7 @@ import { BOOKS } from '../content/books';
 import { SECTIONS } from '../domain/sections';
 import { useText } from '../preferences/preferences';
 import { BookCover } from '../ui/BookCover';
+import { Bookmark } from '../ui/Bookmark';
 import { Page } from '../ui/Page';
 import { NotFoundPage } from './NotFoundPage';
 
@@ -22,7 +23,10 @@ export function BookPage() {
       subtitle={text(book.author)}
     >
       <div className="book-detail">
-        <BookCover book={book} large />
+        <div className="book-figure">
+          <BookCover book={book} large />
+          <Bookmark book={book} labelled />
+        </div>
         <div>
           <span className="tag">
             {text(book.tag)}

@@ -30,5 +30,6 @@ describe('toBook', () => {
   it('shows the tag in place of the status', () => {
     const book = toBook({ ...entry, status: 'next', tag: 'saga' });
     expect(book.tag).toEqual(same('saga'));
+    expect(book.status).toBe('next');
   });
 });

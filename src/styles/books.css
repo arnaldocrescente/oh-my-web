@@ -105,6 +105,11 @@
   text-orientation: sideways;
   cursor: pointer;
 }
+/* Seen edge-on once turned: anything sticking out would still show. */
+[data-open] .spine {
+  visibility: hidden;
+  transition: visibility 0s 0.7s;
+}
 .shelf-book:not([data-open]):hover .spine {
   filter: brightness(1.15);
 }
@@ -206,7 +211,7 @@
 .loader {
   position: absolute;
   top: 14px;
-  right: 14px;
+  left: 20px;
   width: 22px;
   height: 22px;
   border: 2px solid rgb(255 255 255 / 0.35);
@@ -220,7 +225,46 @@
   }
 }
 
+/* ---- Bookmark ---- */
+.bookmark {
+  position: absolute;
+  top: -10px;
+  right: 14px;
+  width: 28px;
+  padding: 20px 0 24px;
+  background: linear-gradient(
+    to right,
+    #f3ead6 0 2px,
+    #a3201a 2px calc(100% - 2px),
+    #f3ead6 calc(100% - 2px)
+  );
+  /* Swallowtail end */
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 11px), 0 100%);
+  color: #fff;
+  font: 12px/28px var(--mono);
+  text-shadow: none;
+  white-space: nowrap;
+  writing-mode: vertical-rl;
+  pointer-events: none;
+}
+.spine .bookmark {
+  right: calc(50% - 9px);
+  width: 18px;
+  height: 54px;
+  padding: 0;
+}
+/* The title starts below the ribbon. */
+[data-reading] .spine {
+  padding-top: 54px;
+}
+[data-reading] .spine-title {
+  max-height: 160px;
+}
+
 /* ---- Book page ---- */
+.book-figure {
+  position: relative;
+}
 .book-detail {
   display: grid;
   grid-template-columns: 240px 1fr;
@@ -259,7 +303,7 @@
     grid-template-columns: 1fr;
     gap: 28px;
   }
-  .book-cover.large {
+  .book-figure {
     width: 220px;
   }
 }

@@ -36,7 +36,8 @@ A book needs `id`, `shelf` (`personale` or `professionale`), `title` and `author
 - `cover`: an https link, or a path such as `/covers/hp.jpg`; without it the cover is drawn
 - `note`, `review`: the one-liner on the shelf and the text on the book page
 - `goodreads`: link shown on the book page
-- `status` (`read`, `reading`, `next`), `tag`, `color`
+- `status`: `read`, `reading` (adds a bookmark) or `next`
+- `tag`, `color`
 
 A cover is downloaded when its book opens, then `public/sw.js` keeps it for 30 days. To replace one earlier, change its file name.
 
