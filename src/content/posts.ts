@@ -4,6 +4,166 @@ import type { Post } from '../domain/posts';
 /** Newest first. */
 export const POSTS: readonly Post[] = [
   {
+    id: 'mentoring-secondo-flop',
+    date: '2026-12-23',
+    draft: true,
+    title: {
+      it: 'Il mentoring secondo Flop',
+      en: 'Mentoring, the Flop way',
+    },
+    excerpt: {
+      it: 'Un cartone per bambini applica quasi tutto quello che i libri di coaching provano a insegnare.',
+      en: 'A cartoon for toddlers applies almost everything coaching books try to teach.',
+    },
+    tag: same('mentorship'),
+    minutes: 5,
+    images: [
+      {
+        src: '/images/mentoring-secondo-flop/riunione.webp',
+        alt: {
+          it: 'Un team tecnico seduto al tavolo di una sala riunioni, davanti a una lavagna piena di post-it. Tutti guardano un piccolo gufo di lana blu, con occhiali e sciarpa, in piedi sul tavolo.',
+          en: 'A tech team around a meeting room table, in front of a board full of sticky notes. Everyone is looking at a small blue woollen owl with glasses and a scarf, standing on the table.',
+        },
+        caption: {
+          it: 'Il più piccolo della stanza, e nessuno che guardi il laptop',
+          en: 'The smallest one in the room, and nobody is looking at a laptop',
+        },
+      },
+    ],
+    body: [
+      {
+        text: {
+          it: 'Con mio figlio ormai guardo cartoni di qualsiasi tipo. Di solito è il momento in cui il cervello va in idle: colori, pupazzi, una sigla che ti segue fino al daily del giorno dopo.',
+          en: 'These days I watch every kind of cartoon with my son. It is usually when the brain goes idle: colours, puppets, a theme tune that follows you into the next day’s daily.',
+        },
+      },
+      {
+        text: {
+          it: 'Poi è arrivato *Bing* e mi si è accesa una lampadina. Bing è un coniglietto che ogni giorno combina qualcosa. Flop è il pupazzo che si prende cura di lui, ed è più piccolo di lui. Guardandolo mi è tornato in mente quasi tutto quello che avevo studiato nei libri di coaching e mentorship. Flop quelle regole le applica praticamente tutte, in pochi minuti a puntata e senza una sola slide.',
+          en: 'Then *Bing* came along and a light bulb went on. Bing is a little rabbit who gets something wrong every day. Flop is the puppet who looks after him, and he is the smaller of the two. Watching him brought back almost everything I had studied in books on coaching and mentorship. Flop applies practically all of those rules, in a few minutes per episode and without a single slide.',
+        },
+      },
+      {
+        heading: {
+          it: 'Parti da quello che funziona ancora',
+          en: 'Start from what still works',
+        },
+        text: {
+          it: 'In una puntata Bing rompe il telefono di Flop. Ci resta male, come chiunque abbia rotto qualcosa di non suo. Flop non lo sgrida: gli mostra che il telefono funziona ancora, anche con lo schermo crepato.',
+          en: 'In one episode Bing breaks Flop’s phone. He feels awful, like anyone who has broken something that was not theirs. Flop does not tell him off: he shows him that the phone still works, cracked screen and all.',
+        },
+      },
+      {
+        text: {
+          it: 'Adesso pensa a una migration andata storta il venerdì pomeriggio. Chi l’ha lanciata lo sa già, e di solito è la persona più silenziosa della call. Chiedere “chi è stato?” serve solo a trovare qualcuno che la prossima volta ti avviserà più tardi. Chiedi cosa è ancora in piedi, rimettete in sicurezza il resto, poi fate un post-mortem blameless. Il nome dell’autore è già nel `git log`, non serve leggerlo ad alta voce.',
+          en: 'Now think of a migration gone wrong on a Friday afternoon. Whoever launched it already knows, and is usually the quietest person on the call. Asking “who did this?” only gets you someone who will tell you later next time. Ask what is still standing, make the rest safe together, then run a blameless post-mortem. The author’s name is already in the `git log`, there is no need to read it out loud.',
+        },
+      },
+      {
+        heading: { it: 'Lascia la tastiera', en: 'Let go of the keyboard' },
+        text: {
+          it: 'Un’altra volta Bing ha un cerotto fatto con il nastro adesivo, e toglierlo fa male. Flop potrebbe strapparlo e chiudere il ticket in un secondo. Invece si inventa un gioco, così Bing riesce a toglierselo da solo.',
+          en: 'Another time Bing has a plaster made of sticky tape, and taking it off hurts. Flop could rip it off and close the ticket in a second. Instead he makes up a game, so that Bing can take it off himself.',
+        },
+      },
+      {
+        text: {
+          it: 'In pair programming quel cerotto è il bug che tu hai già visto e chi è accanto a te ancora no. Le mani partono da sole verso la tastiera. Tienile ferme e usa una domanda:',
+          en: 'In pair programming, that plaster is the bug you have already spotted and the person next to you has not. Your hands drift towards the keyboard on their own. Keep them still and use a question:',
+        },
+      },
+      {
+        items: [
+          {
+            it: 'Cosa ti aspettavi che succedesse?',
+            en: 'What did you expect to happen?',
+          },
+          { it: 'Cosa hai già provato?', en: 'What have you tried so far?' },
+          {
+            it: 'Qual è il passo più piccolo che puoi fare adesso?',
+            en: 'What is the smallest step you can take now?',
+          },
+        ],
+      },
+      {
+        text: {
+          it: 'Poi aspetta. Dieci secondi di silenzio sembrano un timeout, invece è l’altra persona che sta pensando.',
+          en: 'Then wait. Ten seconds of silence feel like a timeout, but it is just the other person thinking.',
+        },
+      },
+      {
+        heading: {
+          it: 'Chiedi di cosa ha bisogno la rana',
+          en: 'Ask what the frog needs',
+        },
+        text: {
+          it: 'Bing e la sua amica Sula preparano una casa per una rana, dentro un secchio. La rana salta fuori. Flop non dice “ve l’avevo detto”: li aiuta a capire che non avevano pensato abbastanza a cosa serve a una rana.',
+          en: 'Bing and his friend Sula make a home for a frog, inside a bucket. The frog hops out. Flop does not say “I told you so”: he helps them see that they had not thought enough about what a frog needs.',
+        },
+      },
+      {
+        text: {
+          it: 'Tutti abbiamo visto un secchio del genere andare in produzione. Architettura pulita, test verdi, e l’utente che salta fuori al primo click. In quel momento un mentor può correggere la soluzione, oppure riportare il team alla domanda che mancava. La correzione sistema quel secchio. La domanda serve anche per il prossimo.',
+          en: 'We have all seen a bucket like that go to production. Clean architecture, green tests, and a user who hops out at the first click. At that point a mentor can fix the solution, or take the team back to the question nobody asked. The fix repairs that bucket. The question helps with the next one too.',
+        },
+      },
+      {
+        heading: {
+          it: 'Rendi visibile il prossimo passo',
+          en: 'Make the next step visible',
+        },
+        text: {
+          it: 'All’ora di dormire Flop usa un orologio diviso a spicchi: ogni spicchio è una cosa da fare, una dopo l’altra. Bing guarda e sa a che punto è. È una Kanban board con il WIP limit a uno, e la rispettano pure.',
+          en: 'At bedtime Flop uses a clock divided into slices: each slice is one thing to do, one after the other. Bing looks at it and knows where he is. It is a Kanban board with a WIP limit of one, and they even stick to it.',
+        },
+      },
+      {
+        text: {
+          it: 'A chi è appena entrato nel team non serve sentirsi dire “tranquillo, è tutto su Confluence”. Servono un primo passo chiaro, uno successivo già in vista e qualcuno di calmo a cui chiedere. Dividi il lavoro in pezzi che si possono finire, mettili sulla board e lascia che sia l’altra persona a spostarli in Done.',
+          en: 'Someone who has just joined the team does not need to hear “don’t worry, it’s all on Confluence”. They need a clear first step, the next one already in sight and someone calm to ask. Split the work into pieces that can be finished, put them on the board, and let the other person be the one who moves them to Done.',
+        },
+      },
+      {
+        heading: { it: 'Restituisci il merito', en: 'Give the credit back' },
+        text: {
+          it: 'Ogni puntata si chiude con la stessa frase, che riprende quello che Bing ha imparato: “è una cosa da Bing”. Di Bing, anche se senza Flop sarebbe finita diversamente.',
+          en: 'Every episode ends with the same line, about whatever Bing has just learned: “it’s a Bing thing”. It is Bing’s, even if without Flop it would have ended differently.',
+        },
+      },
+      {
+        text: {
+          it: 'Alla prossima demo fai presentare chi ha fatto il lavoro. Se ti chiedono qualcosa a cui quella persona sa rispondere, passa la parola. Il tuo contributo non comparirà nelle note della riunione, e per un mentor è una buona metrica.',
+          en: 'At the next demo, let the person who did the work present it. If you get a question they can answer, pass it on. Your contribution will not make it into the meeting notes, and for a mentor that is a good metric.',
+        },
+      },
+      {
+        heading: { it: 'Dove Flop bara', en: 'Where Flop cheats' },
+        text: {
+          it: 'Flop ha un solo Bing, nessuna roadmap e nessuno che gli chieda una stima. Tu hai una release, tre persone da seguire e un calendario che sembra Tetris. Con la produzione ferma la tastiera la prendi, ed è giusto così. Però il giorno dopo torna su quel problema insieme a chi era con te, altrimenti hai risolto un incident e perso una lezione.',
+          en: 'Flop has only one Bing, no roadmap and nobody asking him for an estimate. You have a release, three people to look after and a calendar that looks like Tetris. When production is down you take the keyboard, and rightly so. But the day after, go back to that problem with whoever was there with you, or you have solved an incident and lost a lesson.',
+        },
+      },
+      {
+        text: {
+          it: 'E i colleghi non sono bambini. Quello che vale anche per loro è il modo: calma, fiducia e un passo indietro al momento giusto. I libri lo spiegano in trecento pagine. Un pupazzo lo fa tutti i giorni, prima di cena.',
+          en: 'And colleagues are not children. What does carry over is the manner: calm, trust, and a step back at the right moment. Books explain it in three hundred pages. A puppet does it every day, before dinner.',
+        },
+      },
+      {
+        text: {
+          it: 'Aiutare qualcuno a farcela, e poi farsi da parte. È una cosa da Flop. Ma potrebbe diventare la tua.',
+          en: 'Helping someone make it, then stepping aside. It’s a Flop thing. But it could become yours.',
+        },
+      },
+      {
+        text: {
+          it: 'Le puntate citate sono nell’[elenco degli episodi di Bing](https://en.wikipedia.org/wiki/List_of_Bing_episodes) (“Mobile Phone”, “Plasters”, “Frog”). L’orologio a spicchi e il senso della frase finale sono raccontati nel [commento di Chiara Falco per AIPPI](https://www.aippiweb.it/visti-e-rivisti/e-una-cosa-da-bing-commento-di-chiara-falco).',
+          en: 'The episodes mentioned are in the [list of Bing episodes](https://en.wikipedia.org/wiki/List_of_Bing_episodes) (“Mobile Phone”, “Plasters”, “Frog”). The clock with slices and the meaning of the closing line come from [Chiara Falco’s commentary for AIPPI](https://www.aippiweb.it/visti-e-rivisti/e-una-cosa-da-bing-commento-di-chiara-falco), in Italian.',
+        },
+      },
+    ],
+  },
+  {
     id: 'fretboard-sistema-operativo',
     date: '2026-12-23',
     draft: false,
