@@ -4,6 +4,7 @@ import { BOOKS } from '../content/books';
 import { SECTIONS } from '../domain/sections';
 import { useText } from '../preferences/preferences';
 import { BookCover } from '../ui/BookCover';
+import { AudiobookBadge, BookFormat } from '../ui/BookFormat';
 import { Bookmark } from '../ui/Bookmark';
 import { Page } from '../ui/Page';
 import { NotFoundPage } from './NotFoundPage';
@@ -25,6 +26,7 @@ export function BookPage() {
       <div className="book-detail">
         <div className="book-figure">
           <BookCover book={book} large />
+          <AudiobookBadge book={book} />
           <Bookmark book={book} labelled />
         </div>
         <div>
@@ -33,6 +35,7 @@ export function BookPage() {
             {book.pages &&
               ` · ${book.pages} ${text({ it: 'pagine', en: 'pages' })}`}
           </span>
+          <BookFormat book={book} />
           {book.note && <p className="note">{text(book.note)}</p>}
           {book.review && (
             <>

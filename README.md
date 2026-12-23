@@ -38,6 +38,7 @@ A book needs `id`, `shelf` (`personale` or `professionale`), `title` and `author
 - `note`, `review`: the one-liner on the shelf and the text on the book page
 - `goodreads`: link shown on the book page
 - `status`: `read`, `reading` (adds a bookmark) or `next`
+- `format`: `paper` or `audiobook` (adds headphones to spine and cover)
 - `tag`, `color`
 
 A cover is downloaded when its book opens, then `public/sw.js` keeps it for 30 days. To replace one earlier, change its file name.

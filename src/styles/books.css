@@ -173,10 +173,10 @@
 }
 .loader {
   position: absolute;
-  top: 14px;
-  left: 20px;
-  width: 22px;
-  height: 22px;
+  top: calc(50% - 13px);
+  left: calc(50% - 13px);
+  width: 26px;
+  height: 26px;
   border: 2px solid rgb(255 255 255 / 0.35);
   border-top-color: #fff;
   border-radius: 50%;
@@ -222,6 +222,43 @@
 }
 [data-reading] .spine-title {
   max-height: 160px;
+}
+
+/* ---- Format ---- */
+.format-glyph {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.book-format {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 14px;
+  color: var(--muted);
+  font: 13px/1 var(--mono);
+  vertical-align: -3px;
+}
+.audiobook-badge {
+  display: grid;
+  flex: none;
+  place-items: center;
+}
+:is(.face, .book-figure) > .audiobook-badge {
+  position: absolute;
+  top: 12px;
+  left: 18px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.72);
+  color: #fff;
+  pointer-events: none;
 }
 
 /* ---- Book page ---- */

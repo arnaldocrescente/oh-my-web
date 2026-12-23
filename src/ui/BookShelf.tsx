@@ -8,11 +8,17 @@ import {
 import { Link } from 'react-router';
 
 import { BOOKS } from '../content/books';
-import { READING_LABEL, type Book, type Shelf } from '../domain/books';
+import {
+  FORMAT_LABELS,
+  READING_LABEL,
+  type Book,
+  type Shelf,
+} from '../domain/books';
 import { stepOf } from '../navigation/key-intent';
 import { usePreferences, useText } from '../preferences/preferences';
 import { sizeOf } from './book-size';
 import { BookCover } from './BookCover';
+import { AudiobookBadge, BookFormat } from './BookFormat';
 import { Bookmark } from './Bookmark';
 import { Stepper } from './Stepper';
 
@@ -108,6 +114,7 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
         </h3>
         <p className="byline">
           {text(book.author)}, {text(book.tag)}
+          <BookFormat book={book} />
         </p>
         {book.note && <p className="note">{text(book.note)}</p>}
       </div>
@@ -126,9 +133,14 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
   const text = useText();
   const { height, width, thickness } = sizeOf(book);
   const reading = book.status === 'reading';
-  const name = reading
-    ? `${text(book.title)}, ${text(READING_LABEL)}`
-    : text(book.title);
+  const name = [
+    book.title,
+    reading && READING_LABEL,
+    book.format === 'audiobook' && FORMAT_LABELS.audiobook,
+  ]
+    .filter((part) => part !== false)
+    .map(text)
+    .join(', ');
   const style = {
     '--height': `${height}px`,
     '--width': `${width}px`,
@@ -157,6 +169,7 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
           <span className="spine-author">
             {text(book.author).split(' ').at(-1)}
           </span>
+          <AudiobookBadge book={book} />
         </button>
         <Link
           to={`/libri/${book.id}`}
@@ -166,6 +179,7 @@ function ShelfBook({ book, open, onOpen }: ShelfBookProps) {
           aria-label={name}
         >
           <BookCover book={book} active={open} />
+          <AudiobookBadge book={book} />
           <Bookmark book={book} labelled />
         </Link>
       </div>

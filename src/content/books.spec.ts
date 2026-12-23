@@ -20,6 +20,8 @@ describe('books.json', () => {
       for (const text of [book.note, book.review]) {
         if (text) expect(text.it && text.en).toBeTruthy();
       }
+      expect(['paper', 'audiobook', undefined]).toContain(book.format);
+      expect(['read', 'reading', 'next']).toContain(book.status);
       if (book.pages !== undefined) expect(book.pages).toBeGreaterThan(0);
       if (book.goodreads) expect(book.goodreads).toMatch(/^https:\/\//);
       if (book.cover && !book.cover.startsWith('https://')) {

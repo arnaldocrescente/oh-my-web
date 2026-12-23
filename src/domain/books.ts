@@ -2,6 +2,7 @@ import { localized, type Localized, type Text } from './localized';
 
 export type Shelf = 'personale' | 'professionale';
 export type ReadingStatus = 'read' | 'reading' | 'next';
+export type BookFormat = 'paper' | 'audiobook';
 
 /** A book as written in `src/content/books.json`. */
 export interface BookEntry {
@@ -14,6 +15,8 @@ export interface BookEntry {
   pages?: number;
   /** Defaults to `read`. `reading` puts a bookmark in the book. */
   status?: ReadingStatus;
+  /** Nothing is shown when missing. */
+  format?: BookFormat;
   /** Shown in place of the status, for example the genre. */
   tag?: Text;
   note?: Text;
@@ -31,6 +34,7 @@ export interface Book {
   title: Localized;
   author: Localized;
   status: ReadingStatus;
+  format?: BookFormat;
   tag: Localized;
   color: string;
   pages?: number;
@@ -44,6 +48,11 @@ const STATUS_LABELS: Record<ReadingStatus, Localized> = {
   read: { it: 'letto', en: 'read' },
   reading: { it: 'in lettura', en: 'reading' },
   next: { it: 'prossimo', en: 'up next' },
+};
+
+export const FORMAT_LABELS: Record<BookFormat, Localized> = {
+  paper: { it: 'cartaceo', en: 'paper book' },
+  audiobook: { it: 'audiolibro', en: 'audiobook' },
 };
 
 export const READING_LABEL = STATUS_LABELS.reading;
