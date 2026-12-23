@@ -834,6 +834,7 @@
       "it": "Capitoli che sembrano onde. Lo riapro a caso e funziona sempre.",
       "en": "Chapters that feel like waves. I open it at random and it always works."
     },
+    "cover": "https://m.media-amazon.com/images/P/8807883023.01._SCLZZZZZZZ_.jpg",
     "color": "#2c6b8f"
   },
   {
@@ -855,6 +856,7 @@
       "it": "Il limite è una scelta, non una condanna. Lo penso spesso.",
       "en": "A limit is a choice, not a sentence. I think about it often."
     },
+    "cover": "https://m.media-amazon.com/images/P/8807880881.01._SCLZZZZZZZ_.jpg",
     "color": "#1f3a5a"
   },
   {
@@ -876,6 +878,7 @@
       "it": "Una specie di manuale poetico per chi si fa domande sul mestiere.",
       "en": "A sort of poetic handbook for anyone questioning their craft."
     },
+    "cover": "https://m.media-amazon.com/images/P/8807880016.01._SCLZZZZZZZ_.jpg",
     "color": "#a84a2f"
   },
   {
@@ -943,6 +946,7 @@
       "it": "Romanzo d’iniziazione gotico. Funziona bene da rileggere d’estate.",
       "en": "A gothic coming-of-age novel. A good one to reread in summer."
     },
+    "cover": "https://m.media-amazon.com/images/P/8804676523.01._SCLZZZZZZZ_.jpg",
     "color": "#3a2b19"
   },
   {
@@ -1471,6 +1475,27 @@
     },
     "cover": "https://m.media-amazon.com/images/I/413tOTKANlL._SL500_.jpg",
     "color": "#3a3a3a"
+  },
+  {
+    "id": "dorian",
+    "shelf": "personale",
+    "title": {
+      "it": "Il ritratto di Dorian Gray",
+      "en": "The Picture of Dorian Gray"
+    },
+    "author": "Oscar Wilde",
+    "pages": 246,
+    "read": 0,
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Uno dei classici che mi sono piaciuti di più. Le battute di Lord Henry sono brillanti e velenose, e il quadro in soffitta resta l’immagine migliore di un conto che prima o poi arriva.",
+      "en": "One of the classics I have enjoyed the most. Lord Henry’s lines are brilliant and poisonous, and the picture in the attic is still the best image of a bill that comes due sooner or later."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8807900580.01._SCLZZZZZZZ_.jpg",
+    "color": "#6b3f1d"
   },
   {
     "id": "notredame",
