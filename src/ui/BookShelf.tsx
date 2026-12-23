@@ -7,25 +7,16 @@ import {
 } from 'react';
 import { Link } from 'react-router';
 
-import { BOOKS } from '../content/library';
+import { BOOKS } from '../content/books';
 import type { Book, Shelf } from '../domain/books';
 import { directionOf } from '../navigation/key-intent';
 import { usePreferences, useText } from '../preferences/preferences';
+import { sizeOf } from './book-size';
 import { BookCover } from './BookCover';
 
 /** Same values as `.shelf-row` in books.css. */
 const GAP = 3;
 const PADDING = 12;
-
-/** Real shelves are uneven: sizes vary by book, but never between visits. */
-function sizeOf({ id }: Book) {
-  const seed = [...id].reduce(
-    (hash, char) => (hash * 31 + char.charCodeAt(0)) % 997,
-    7,
-  );
-  const height = 270 + (seed % 5) * 8;
-  return { height, width: (height * 2) / 3, thickness: 44 + (seed % 4) * 4 };
-}
 
 export function BookShelf({ shelf }: { shelf: Shelf }) {
   const text = useText();
@@ -136,10 +127,6 @@ export function BookShelf({ shelf }: { shelf: Shelf }) {
         </p>
         {book.note && <p className="note">{text(book.note)}</p>}
       </div>
-      <p className="credits">
-        {text({ it: 'Dati e copertine da ', en: 'Data and covers from ' })}
-        <a href="https://openlibrary.org">Open Library</a>.
-      </p>
     </div>
   );
 }

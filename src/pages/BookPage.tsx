@@ -1,6 +1,6 @@
 import { useParams } from 'react-router';
 
-import { BOOKS } from '../content/library';
+import { BOOKS } from '../content/books';
 import { SECTIONS } from '../domain/sections';
 import { useText } from '../preferences/preferences';
 import { BookCover } from '../ui/BookCover';
@@ -24,7 +24,11 @@ export function BookPage() {
       <div className="book-detail">
         <BookCover book={book} large />
         <div>
-          <span className="tag">{text(book.tag)}</span>
+          <span className="tag">
+            {text(book.tag)}
+            {book.pages &&
+              ` · ${book.pages} ${text({ it: 'pagine', en: 'pages' })}`}
+          </span>
           {book.note && <p className="note">{text(book.note)}</p>}
           {book.review && (
             <>
@@ -32,9 +36,9 @@ export function BookPage() {
               <p>{text(book.review)}</p>
             </>
           )}
-          {book.reviewsUrl && (
+          {book.goodreads && (
             <p>
-              <a href={book.reviewsUrl}>
+              <a href={book.goodreads}>
                 {text({
                   it: 'Altre recensioni su Goodreads',
                   en: 'More reviews on Goodreads',

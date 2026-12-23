@@ -35,11 +35,13 @@ describe('BookShelf', () => {
 
     fireEvent.load(pictures()[0]!);
     expect(screen.queryByRole('status')).toBeNull();
+    expect(document.querySelector('[data-open] .book-title')).toBeNull();
   });
 
   it('keeps the drawn cover when the picture fails', () => {
     fireEvent.error(pictures()[0]!);
     expect(pictures()).toHaveLength(0);
+    expect(document.querySelector('[data-open] .book-title')).toBeTruthy();
     expect(screen.queryByRole('status')).toBeNull();
   });
 

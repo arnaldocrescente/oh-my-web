@@ -3,7 +3,7 @@ import { join } from 'node:path';
 
 import type { Plugin } from 'vite';
 
-import { BOOKS } from '../src/content/library';
+import { BOOKS } from '../src/content/books';
 import { POSTS } from '../src/content/posts';
 import { SECTIONS } from '../src/domain/sections';
 

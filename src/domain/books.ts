@@ -3,32 +3,29 @@ import { same, type Localized } from './localized';
 export type Shelf = 'personale' | 'professionale';
 export type ReadingStatus = 'read' | 'reading' | 'next';
 
-interface BookOptions {
+/** A plain string reads the same in every language. */
+type Text = string | Localized;
+
+/** A book as written in `src/content/books.json`. */
+export interface BookEntry {
+  /** Used in the page address. */
+  id: string;
   shelf: Shelf;
-  /** Used in the page address. Defaults to the ISBN. */
-  id?: string;
+  title: Text;
+  author: Text;
+  /** Sets how thick the spine is. */
+  pages?: number;
   /** Defaults to `read`. */
   status?: ReadingStatus;
   /** Shown in place of the status, for example the genre. */
-  tag?: Localized;
-  /** Drawn cover, for books whose picture is missing. */
+  tag?: Text;
+  note?: Text;
+  review?: Text;
+  /** An https link, or a path to a file in `public`. */
+  cover?: string;
+  goodreads?: string;
+  /** Spine and drawn cover. */
   color?: string;
-  note?: Localized;
-  review?: Localized;
-}
-
-/** What is written by hand in the reading list. */
-export type BookEntry = BookOptions &
-  (
-    | { isbn: string; title?: Localized; author?: Localized }
-    | { isbn?: undefined; id: string; title: Localized; author: Localized }
-  );
-
-/** What Open Library knows about an ISBN. */
-export interface BookRecord {
-  title: string;
-  authors: readonly string[];
-  coverId: number | null;
 }
 
 export interface Book {
@@ -38,10 +35,11 @@ export interface Book {
   author: Localized;
   tag: Localized;
   color: string;
-  coverUrl?: string;
-  reviewsUrl?: string;
+  pages?: number;
   note?: Localized;
   review?: Localized;
+  cover?: string;
+  goodreads?: string;
 }
 
 const STATUS_LABELS: Record<ReadingStatus, Localized> = {
@@ -57,32 +55,17 @@ const colorFor = (id: string) => {
   return COLORS[sum % COLORS.length]!;
 };
 
-export function toBook(entry: BookEntry, record?: BookRecord): Book {
-  const title = entry.title ?? (record && same(record.title));
-  const author =
-    entry.author ??
-    (record?.authors.length ? same(record.authors.join(', ')) : undefined);
-  if (!title || !author) {
-    throw new Error(
-      `No title or author for ISBN ${entry.isbn}: run "yarn books:sync" or add them by hand`,
-    );
-  }
-  const id = entry.isbn === undefined ? entry.id : (entry.id ?? entry.isbn);
+const localized = (text: Text) =>
+  typeof text === 'string' ? same(text) : text;
+
+export function toBook({ status = 'read', ...entry }: BookEntry): Book {
   return {
-    id,
-    shelf: entry.shelf,
-    title,
-    author,
-    tag: entry.tag ?? STATUS_LABELS[entry.status ?? 'read'],
-    color: entry.color ?? colorFor(id),
-    note: entry.note,
-    review: entry.review,
-    ...(record?.coverId && {
-      // Open Library asks sites to load covers from its own server.
-      coverUrl: `https://covers.openlibrary.org/b/id/${record.coverId}-L.jpg?default=false`,
-    }),
-    ...(entry.isbn && {
-      reviewsUrl: `https://www.goodreads.com/search?q=${entry.isbn}`,
-    }),
+    ...entry,
+    title: localized(entry.title),
+    author: localized(entry.author),
+    tag: entry.tag ? localized(entry.tag) : STATUS_LABELS[status],
+    note: entry.note ? localized(entry.note) : undefined,
+    review: entry.review ? localized(entry.review) : undefined,
+    color: entry.color ?? colorFor(entry.id),
   };
 }

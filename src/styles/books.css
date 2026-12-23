@@ -151,11 +151,6 @@
   color: var(--ink-med);
   font: italic 19px/1.4 var(--display);
 }
-.credits {
-  margin-top: 12px;
-  color: var(--muted);
-  font-size: 15px;
-}
 
 /* ---- Cover ---- */
 .book-cover {

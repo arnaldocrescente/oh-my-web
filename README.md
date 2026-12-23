@@ -26,13 +26,21 @@ yarn build
 | What  | Where                                                                  |
 | ----- | ---------------------------------------------------------------------- |
 | CV    | `src/content/cv.ts` (`siteOnly: true` keeps an entry out of the PDF)   |
-| Books | `src/content/books.ts`, then `yarn books:sync`                         |
+| Books | `src/content/books.json`, covers in `public/covers`                    |
 | Posts | `src/content/posts.ts` (`draft: true` shows a post in `yarn dev` only) |
 | Stack | `src/content/stack.ts`                                                 |
 
-A new book only needs its ISBN and shelf: `yarn books:sync` fetches title, author and cover from Open Library into `src/content/books.generated.json`, to be committed. Status, tag, note and review are optional, and a title or author written by hand wins over the fetched one. The build never calls the API.
+A book needs `id`, `shelf` (`personale` or `professionale`), `title` and `author`. The rest is optional:
 
-Every text has an `it` and an `en` version; the compiler flags a missing one.
+- `pages`: sets how thick the spine is
+- `cover`: an https link, or a path such as `/covers/hp.jpg`; without it the cover is drawn
+- `note`, `review`: the one-liner on the shelf and the text on the book page
+- `goodreads`: link shown on the book page
+- `status` (`read`, `reading`, `next`), `tag`, `color`
+
+A cover is downloaded when its book opens, then `public/sw.js` keeps it for 30 days. To replace one earlier, change its file name.
+
+Every text has an `it` and an `en` version; the compiler flags a missing one, or the tests for `books.json`. There a plain string stands for both.
 
 ## Structure
 

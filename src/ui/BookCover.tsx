@@ -2,6 +2,7 @@ import { useState, type CSSProperties } from 'react';
 
 import type { Book } from '../domain/books';
 import { useText } from '../preferences/preferences';
+import { forgetCover } from './cover-cache';
 
 interface Props {
   book: Book;
@@ -14,7 +15,7 @@ interface Props {
 export function BookCover({ book, active = true, large }: Props) {
   const text = useText();
   const [settled, setSettled] = useState<{ url: string; ok: boolean }>();
-  const url = book.coverUrl;
+  const url = book.cover;
   const status = settled?.url === url ? settled : undefined;
   const loading = active && url !== undefined && !status;
 
@@ -23,15 +24,22 @@ export function BookCover({ book, active = true, large }: Props) {
       className={`book-cover ${large ? 'large' : ''}`}
       style={{ '--cover': book.color } as CSSProperties}
     >
-      <span className="book-title">{text(book.title)}</span>
-      <span className="book-author">{text(book.author)}</span>
+      {!status?.ok && (
+        <>
+          <span className="book-title">{text(book.title)}</span>
+          <span className="book-author">{text(book.author)}</span>
+        </>
+      )}
       {url && (loading || status?.ok) && (
         <img
           src={url}
           alt=""
           data-loaded={status?.ok}
           onLoad={() => setSettled({ url, ok: true })}
-          onError={() => setSettled({ url, ok: false })}
+          onError={() => {
+            setSettled({ url, ok: false });
+            void forgetCover(url);
+          }}
         />
       )}
       {loading && (
