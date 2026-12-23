@@ -1,4 +1,5 @@
 import { render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -37,11 +38,21 @@ describe('a post tagged blog and personal', () => {
 });
 
 describe('the picture of the personal section', () => {
-  it('comes with its museum label', () => {
+  it('opens its museum label with a click, and Escape closes it', async () => {
     open('/personale');
-    const picture = screen.getByRole('img', { name: /Hokusai in pixel art/ });
-    const label = picture.closest('figure')!.querySelector('figcaption')!;
+    const plate = screen.getByRole('button', { name: /La grande onda/ });
+    const label = document.querySelector('.museum-piece figcaption')!;
+    expect(label.hasAttribute('hidden')).toBe(true);
+
+    await userEvent.click(plate);
+    expect(label.hasAttribute('hidden')).toBe(false);
     expect(label.textContent).toContain('Katsushika Hokusai (1760–1849)');
-    expect(label.textContent).toContain('Metropolitan Museum');
+
+    await userEvent.keyboard('{Escape}');
+    expect(label.hasAttribute('hidden')).toBe(true);
+
+    await userEvent.click(plate);
+    await userEvent.click(screen.getByRole('heading', { level: 1 }));
+    expect(label.hasAttribute('hidden')).toBe(true);
   });
 });

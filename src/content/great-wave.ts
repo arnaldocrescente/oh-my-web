@@ -9,6 +9,7 @@ export const GREAT_WAVE: MuseumLabel = {
     en: 'Under the Wave off Kanagawa',
   },
   year: { it: '1830–32 circa', en: 'ca. 1830–32' },
+  summary: { it: 'Hokusai, in pixel art', en: 'Hokusai, in pixel art' },
   facts: [
     {
       it: 'Dalla serie Trentasei vedute del Monte Fuji',

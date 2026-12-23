@@ -338,6 +338,7 @@
 
 /* ---- Museum piece ---- */
 .museum-piece {
+  position: relative;
   margin: 0 0 40px;
 }
 .museum-piece img {
@@ -346,16 +347,60 @@
   height: auto;
   border: 1px solid var(--rule);
 }
+/* The whole picture can be clicked. */
+.museum-piece button {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 12px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.museum-piece .plate {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 12px;
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  font: 16px/1.25 var(--serif);
+}
+.museum-piece small {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+}
+.museum-piece svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+}
+.museum-piece button:is(:hover, [aria-expanded='true']) svg {
+  stroke: var(--accent);
+}
 .museum-piece figcaption {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px 32px;
-  margin-top: 14px;
+  position: absolute;
+  z-index: 2;
+  top: calc(100% + 8px);
+  left: 0;
+  width: min(420px, 100%);
   padding: 18px 20px;
   border: 1px solid var(--rule);
-  background: var(--paper);
+  background: var(--bg);
+  box-shadow: 0 12px 30px rgb(0 0 0 / 0.22);
   font-size: 16px;
   line-height: 1.5;
+}
+.museum-piece figcaption[hidden] {
+  display: none;
 }
 .museum-piece p {
   margin: 0;
@@ -369,15 +414,18 @@
 .museum-piece .work {
   margin-bottom: 8px;
 }
+.museum-piece .story {
+  margin: 12px 0;
+}
 .museum-piece .fact {
   color: var(--muted);
   font-size: 14px;
 }
-.museum-piece p + .fact {
-  margin-top: 4px;
-}
-@media (max-width: 640px) {
+/* Wide enough for the label to open on the picture, over its title. */
+@media (min-width: 641px) {
   .museum-piece figcaption {
-    grid-template-columns: 1fr;
+    top: auto;
+    bottom: 12px;
+    left: 12px;
   }
 }
