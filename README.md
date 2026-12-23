@@ -37,7 +37,7 @@ A book needs `id`, `shelf` (`personale` or `professionale`), `title` and `author
 - `cover`: an https link, or a path such as `/covers/hp.jpg`; without it the cover is drawn
 - `note`, `review`: the one-liner on the shelf and the text on the book page
 - `goodreads`: link shown on the book page
-- `read`: `0` finished, `1` being read (adds a bookmark), `2` to read (adds a grey dot)
+- `read`: `0` finished, `1` being read (adds a bookmark), `2` not started (adds a grey dot)
 - `format`: `paper` or `audiobook` (adds headphones to spine and cover)
 - `tag`, `color`
 

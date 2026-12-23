@@ -61,7 +61,7 @@ export function HomePage() {
           />
           <ListItem
             to="/libri/staff"
-            meta={text({ it: 'lo leggerò', en: 'to read' })}
+            meta={text({ it: 'non iniziato', en: 'not started' })}
             title="The Staff Engineer’s Path"
             detail={text({
               it: 'Tanya Reilly, la traiettoria IC senior',

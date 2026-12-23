@@ -1,7 +1,7 @@
 import { localized, type Localized, type Text } from './localized';
 
 export type Shelf = 'personale' | 'professionale';
-/** 0: finished, 1: being read, 2: to read. */
+/** 0: finished, 1: being read, 2: not started. */
 export type ReadingStatus = 0 | 1 | 2;
 export type BookFormat = 'paper' | 'audiobook';
 
@@ -49,7 +49,7 @@ export interface Book {
 export const STATUS_LABELS: Record<ReadingStatus, Localized> = {
   0: { it: 'completo', en: 'finished' },
   1: { it: 'in corso', en: 'in progress' },
-  2: { it: 'lo leggerò', en: 'to read' },
+  2: { it: 'non iniziato', en: 'not started' },
 };
 
 export const FORMAT_LABELS: Record<BookFormat, Localized> = {
