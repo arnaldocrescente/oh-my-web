@@ -1,7 +1,6 @@
 import { useState } from 'react';
 
 import { CV } from '../content/cv';
-import { ALSO_TOUCHED, STACK } from '../content/stack';
 import { ExportDialog } from '../cv-export/ExportDialog';
 import { useText } from '../preferences/preferences';
 import stars from '../ui/art/stars-about.svg?raw';
@@ -24,8 +23,8 @@ export function AboutPage() {
           </>
         }
         subtitle={text({
-          it: 'Chi sono, dove trovarmi, con cosa lavoro.',
-          en: 'Who I am, where to find me, what I work with.',
+          it: 'Chi sono e dove trovarmi.',
+          en: 'Who I am and where to find me.',
         })}
       >
         <p className="lead">
@@ -76,43 +75,6 @@ export function AboutPage() {
             </dd>
           </div>
         </dl>
-
-        <h2>{text({ it: 'Stack e strumenti', en: 'Stack and tools' })}</h2>
-        <div className="stack">
-          {STACK.map((category) => (
-            <section className="stack-cat" key={category.label}>
-              <h3>{category.label}</h3>
-              {category.items.map((item) => (
-                <div className="stack-row" key={item.name}>
-                  <svg
-                    className="stack-glyph"
-                    viewBox="0 0 28 28"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                    dangerouslySetInnerHTML={{ __html: item.glyph }}
-                  />
-                  <span className="stack-name">
-                    {item.name}
-                    <span className="sub">{item.detail}</span>
-                  </span>
-                  {item.years && (
-                    <span className="stack-yrs">
-                      {item.years} {text({ it: 'anni', en: 'years' })}
-                    </span>
-                  )}
-                </div>
-              ))}
-            </section>
-          ))}
-        </div>
-        <p className="also">
-          {text({ it: 'Usati anche: ', en: 'Also used: ' })}
-          {ALSO_TOUCHED.join(', ')}.
-        </p>
 
         <h2>Colophon</h2>
         <p>

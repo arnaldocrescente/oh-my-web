@@ -4,6 +4,7 @@ import { BookShelf } from '../ui/BookShelf';
 import { Illustration } from '../ui/Illustration';
 import { Page } from '../ui/Page';
 import { ProjectGrid } from '../ui/ProjectGrid';
+import { Stack } from '../ui/Stack';
 
 export function ProfessionalPage() {
   const text = useText();
@@ -44,6 +45,8 @@ export function ProfessionalPage() {
           en: 'In progress: AI Engineering. Planned: the Staff Engineer path, applied distributed systems, probabilistic algorithms.',
         })}
       </blockquote>
+
+      <Stack />
     </Page>
   );
 }
