@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice">
+<rect width="1200" height="400" fill="var(--ink)"/>
+<g stroke="#ffd35a" fill="none" stroke-linecap="round" opacity=".7">
+<path d="M 200 180 q -22 -50 24 -50 t 50 50 t -50 50 t -50 -50 t 50 -100 t 100 100" stroke-width="1.4"/>
+<path d="M 720 140 q -16 -36 18 -36 t 36 36 t -36 36 t -36 -36 t 36 -72 t 72 72" stroke-width="1.2"/>
+<path d="M 1020 220 q -10 -22 12 -22 t 22 22 t -22 22 t -22 -22" stroke-width="1"/>
+</g>
+<g fill="#ffd35a">
+<circle cx="200" cy="180" r="4"/>
+<circle cx="720" cy="140" r="3"/>
+<circle cx="1020" cy="220" r="2.5"/>
+<circle cx="500" cy="80" r="2"/>
+<circle cx="900" cy="60" r="1.6"/>
+</g>
+<path d="M 0 400 L 0 320 C 150 290 280 320 420 310 C 540 302 660 320 820 312 C 950 305 1080 322 1200 310 L 1200 400 Z"
+    fill="#1a2542" opacity=".75"/>
+</svg>

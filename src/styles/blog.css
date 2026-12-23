@@ -1,0 +1,139 @@
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 36px 28px;
+  margin-top: 36px;
+}
+.post-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: none;
+  transition: transform 0.25s ease;
+}
+.post-card:hover {
+  transform: translateY(-3px);
+}
+.post-card .cover {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+}
+.post-card svg,
+.article-hero svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.post-card .meta,
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  color: var(--muted);
+  font: 12px/1.4 var(--mono);
+}
+.post-card h2 {
+  margin: 0;
+  font-size: 22px;
+}
+.post-card p {
+  margin: 0;
+  color: var(--ink-med);
+  font: italic 17px/1.4 var(--display);
+}
+
+.article-hero {
+  aspect-ratio: 21 / 9;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+}
+.article {
+  max-width: 660px;
+  margin-top: 28px;
+  line-height: 1.75;
+}
+.article h2 {
+  margin-top: 36px;
+  font-size: 26px;
+}
+.article em {
+  font-style: normal;
+  font-weight: 600;
+}
+
+.fab-random {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 32% 28%,
+    #fff7d6 0%,
+    #d9a93a 40%,
+    #b07a1e 100%
+  );
+  box-shadow:
+    0 0 22px rgb(255 200 80 / 0.5),
+    0 12px 24px rgb(0 0 0 / 0.22);
+  color: #2a1a05;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+.fab-random:hover {
+  transform: scale(1.08) rotate(-4deg);
+}
+.fab-random svg {
+  width: 30px;
+  height: 30px;
+  fill: currentColor;
+}
+.fab-random .label {
+  position: absolute;
+  right: 72px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 13px/1.2 var(--mono);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.fab-random:is(:hover, :focus-visible) .label {
+  opacity: 1;
+}
+.sparkle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #fff 0%,
+    var(--gold) 50%,
+    transparent 75%
+  );
+  animation: sparkle 0.9s cubic-bezier(0.2, 0.7, 0.1, 1) forwards;
+  pointer-events: none;
+}
+@keyframes sparkle {
+  from {
+    transform: translate(-50%, -50%) scale(0.4);
+  }
+  to {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) scale(0.1);
+  }
+}

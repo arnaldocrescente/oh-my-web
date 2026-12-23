@@ -1,0 +1,20 @@
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="300" fill="var(--bg-soft)"/>
+<g stroke="var(--accent)" fill="none" stroke-linecap="round" opacity=".55">
+  <path d="M 0 150 Q 80 110 160 150 T 320 150 T 480 150" stroke-width="2"/>
+  <path d="M 0 180 Q 80 145 160 180 T 320 180 T 480 180" stroke-width="1.4" opacity=".6"/>
+</g>
+<g transform="translate(60,180)" opacity=".88">
+  <rect x="0" y="0" width="240" height="80" fill="var(--paper)" stroke="var(--ink-med)" stroke-width="1.2"/>
+  <line x1="0" y1="20" x2="240" y2="20" stroke="var(--ink-med)" stroke-width=".7" opacity=".4"/>
+  <g stroke="var(--ink-med)" stroke-width=".7" opacity=".55">
+    <line x1="14" y1="35" x2="180" y2="35"/>
+    <line x1="14" y1="46" x2="200" y2="46"/>
+    <line x1="14" y1="57" x2="160" y2="57"/>
+    <line x1="14" y1="68" x2="190" y2="68"/>
+  </g>
+  <rect x="190" y="44" width="36" height="22" fill="var(--terra)" opacity=".6"/>
+</g>
+<circle cx="320" cy="70" r="22" fill="var(--gold)" opacity=".75"/>
+<circle cx="320" cy="70" r="3" fill="var(--gold)"/>
+</svg>

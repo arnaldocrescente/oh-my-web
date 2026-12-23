@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="300" fill="var(--bg-soft)"/>
+<g fill="none" stroke-linecap="round">
+  <path d="M 0 200 C 60 130 140 130 200 180 C 240 215 290 215 320 180 C 350 145 380 145 400 170 L 400 300 L 0 300 Z"
+        fill="#bdd6e6"/>
+  <path d="M 0 220 C 60 150 140 150 200 200 C 240 235 290 235 320 200 C 350 165 380 165 400 190 L 400 300 L 0 300 Z"
+        fill="#7fa8c4" opacity=".85"/>
+  <path d="M 0 240 C 60 175 140 175 200 220 C 240 250 290 250 320 220 C 350 188 380 188 400 210 L 400 300 L 0 300 Z"
+        fill="#345877" opacity=".9"/>
+  <path d="M 60 180 Q 70 168 86 174 Q 96 165 110 174 Q 122 168 138 178 Q 150 170 162 178"
+        stroke="#fff" stroke-width="1.6" opacity=".85"/>
+  <path d="M 240 180 Q 252 170 268 178 Q 280 170 296 180" stroke="#fff" stroke-width="1.4" opacity=".75"/>
+</g>
+<circle cx="320" cy="60" r="34" fill="#e7c75a" opacity=".9"/>
+</svg>
