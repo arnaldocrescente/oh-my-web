@@ -1,7 +1,8 @@
+import meltingTime from '../assets/melting-time.webp';
+import { MELTING_TIME } from '../content/melting-time';
 import { visiblePostsIn } from '../navigation/visible-posts';
 import { useText } from '../preferences/preferences';
-import night from '../ui/art/writing-night.svg?raw';
-import { Illustration } from '../ui/Illustration';
+import { MuseumPiece } from '../ui/MuseumPiece';
 import { Page } from '../ui/Page';
 import { PostCard } from '../ui/PostCard';
 import { RandomPostButton } from '../ui/RandomPostButton';
@@ -26,9 +27,15 @@ export function BlogPage() {
           en: 'Field notes, annotated readings, notes on software architecture.',
         })}
       >
-        <Illustration
-          svg={night}
-          caption={text({ it: 'notte di scrittura', en: 'a night of writing' })}
+        <MuseumPiece
+          src={meltingTime}
+          width={1600}
+          height={900}
+          alt={{
+            it: 'Una scrivania con tastiera e mouse molli che colano dal bordo, un monitor intatto con quattro AI agents, un orologio molle al muro e una persona molle abbandonata sulla sedia',
+            en: 'A desk with a limp keyboard and mouse dripping off its edge, an intact monitor with four AI agents, a limp clock on the wall and a limp person slumped over the chair',
+          }}
+          label={MELTING_TIME}
         />
         {posts.length === 0 && (
           <p className="lead">

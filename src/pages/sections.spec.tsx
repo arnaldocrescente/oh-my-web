@@ -60,6 +60,7 @@ describe('the picture of the personal section', () => {
 describe('the pictures without a known artist', () => {
   it.each([
     ['/', /Ritratto di Arnaldo/, 'Ritratto low-poly, studio'],
+    ['/blog', /Il tempo si scioglie/, 'AI agents'],
     ['/professionale', /La scrivania sotto le stelle/, 'versione precedente'],
   ])('on %s open their label too', async (path, title, fact) => {
     open(path);
