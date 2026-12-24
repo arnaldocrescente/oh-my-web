@@ -11,20 +11,20 @@ export const PROJECTS: readonly Project[] = [
       it: 'Distributed platforms, ownership end-to-end, mentoring.',
       en: 'Distributed platforms, end-to-end ownership, mentoring.',
     },
-    tag: { it: 'dal 2024', en: 'since 2024' },
+    tag: same('2024'),
     art: 'desk',
     body: [
       {
         text: {
-          it: 'Da febbraio 2024 sono Solution Architect nell’unità “Product and Platform” di Kineton. Sono responsabile del design e dello sviluppo di soluzioni SaaS e basate su microservices nel cloud.',
-          en: 'Since February 2024 I have been a Solution Architect in Kineton’s “Product and Platform” unit. I am responsible for designing and developing SaaS and microservices solutions in the cloud.',
+          it: 'Da febbraio a novembre 2024 sono stato Solution Architect nell’unità “Product and Platform” di Kineton. Ero responsabile del design e dello sviluppo di soluzioni SaaS e basate su microservices nel cloud.',
+          en: 'From February to November 2024 I was a Solution Architect in Kineton’s “Product and Platform” unit. I was responsible for designing and developing SaaS and microservices solutions in the cloud.',
         },
       },
       {
-        heading: { it: 'Come lavoriamo', en: 'How we work' },
+        heading: { it: 'Come lavoravamo', en: 'How we worked' },
         text: {
-          it: 'Usiamo una vasta gamma di servizi AWS e pratiche di Infrastructure as Code, per garantire la scalabilità e l’affidabilità delle infrastrutture.',
-          en: 'We use a wide range of AWS services and Infrastructure as Code practices, to keep our infrastructures scalable and reliable.',
+          it: 'Usavamo una vasta gamma di servizi AWS e pratiche di Infrastructure as Code, per garantire la scalabilità e l’affidabilità delle infrastrutture.',
+          en: 'We used a wide range of AWS services and Infrastructure as Code practices, to keep our infrastructures scalable and reliable.',
         },
       },
       {

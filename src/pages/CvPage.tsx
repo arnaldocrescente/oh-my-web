@@ -23,7 +23,11 @@ export function CvPage() {
         }
         subtitle={CV.headline}
       >
-        <p className="lead">{text(CV.profile)}</p>
+        {CV.profile.map((paragraph, index) => (
+          <p key={index} className={index === 0 ? 'lead' : undefined}>
+            {text(paragraph)}
+          </p>
+        ))}
         <div className="btn-row">
           <button
             className="btn primary"

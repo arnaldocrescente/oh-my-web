@@ -23,7 +23,13 @@ describe('formatPeriod', () => {
 describe('CV content', () => {
   it('keeps site-only employments out of the PDF', () => {
     const companies = pdfEmployments(CV).map((e) => e.company.it);
-    expect(companies).toEqual(['Kineton srl', 'Bit4id srl', 'Bitaly sas']);
+    expect(companies).toEqual([
+      'AgileLab',
+      'BHBlasted',
+      'Kineton srl',
+      'Bit4id srl',
+      'Bitaly sas',
+    ]);
   });
 
   it('lists the roles of each company from the most recent', () => {

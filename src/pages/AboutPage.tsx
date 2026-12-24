@@ -29,14 +29,14 @@ export function AboutPage() {
       >
         <p className="lead">
           {text({
-            it: 'Sono Arnaldo Crescente, Senior Full Stack Engineer e Solution Architect. Amo il mio lavoro e mi impegno a migliorare le mie competenze, per offrire soluzioni sempre più efficienti e innovative.',
-            en: 'I am Arnaldo Crescente, Senior Full Stack Engineer and Solution Architect. I love my work and keep improving my skills, to deliver increasingly efficient and innovative solutions.',
+            it: 'Sono Arnaldo Crescente, Full Stack Software Engineer e Technical Leader. Amo il mio lavoro e mi impegno a migliorare le mie competenze, per offrire soluzioni sempre più efficienti e innovative.',
+            en: 'I am Arnaldo Crescente, Full Stack Software Engineer and Technical Leader. I love my work and keep improving my skills, to deliver increasingly efficient and innovative solutions.',
           })}
         </p>
         <p>
           {text({
-            it: 'Al lavoro mi occupo del design di distributed platforms, di ownership end-to-end del sistema e di mentoring del team tecnico.',
-            en: 'At work I design distributed platforms, own the system end to end and mentor the technical team.',
+            it: 'Al lavoro seguo il sistema end-to-end, tra backend, frontend, cloud e dati, e realizzo agenti AI. Oggi il mio percorso va verso il Data Engineering.',
+            en: 'At work I follow the system end to end, across backend, frontend, cloud and data, and I build AI agents. My career is now heading towards Data Engineering.',
           })}
         </p>
         <p>

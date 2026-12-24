@@ -25,12 +25,12 @@ const RULE = '#d9d0bc';
 
 const styles = StyleSheet.create({
   page: {
-    paddingTop: 42,
-    paddingBottom: 48,
-    paddingHorizontal: 48,
+    paddingTop: 34,
+    paddingBottom: 38,
+    paddingHorizontal: 44,
     fontFamily: 'Fraunces',
-    fontSize: 9.5,
-    lineHeight: 1.45,
+    fontSize: 9,
+    lineHeight: 1.4,
     color: INK,
   },
   header: {
@@ -49,21 +49,22 @@ const styles = StyleSheet.create({
   },
   contacts: { alignItems: 'flex-end' },
   link: { color: ACCENT, textDecoration: 'none' },
-  heading: { fontSize: 14, color: TERRA, marginTop: 15, marginBottom: 6 },
+  heading: { fontSize: 14, color: TERRA, marginTop: 11, marginBottom: 5 },
   profile: { marginTop: 13 },
+  paragraph: { marginBottom: 4 },
   skill: { flexDirection: 'row', marginBottom: 2 },
   skillLabel: { width: 130, fontWeight: 600 },
   skillItems: { flex: 1 },
-  role: { marginBottom: 10 },
+  role: { marginBottom: 8 },
   roleHead: { flexDirection: 'row', justifyContent: 'space-between' },
   roleTitle: { fontSize: 11, fontWeight: 600 },
   company: { color: ACCENT },
   soft: { color: SOFT },
-  tech: { color: SOFT, fontSize: 8.5, marginTop: 2 },
+  tech: { color: SOFT, fontSize: 8, marginTop: 1 },
   pageNumber: {
     position: 'absolute',
-    bottom: 24,
-    right: 48,
+    bottom: 18,
+    right: 44,
     fontSize: 8,
     color: SOFT,
   },
@@ -121,7 +122,13 @@ export function CvDocument({ cv, lang, contacts }: Props) {
           </View>
         </View>
 
-        <Text style={styles.profile}>{cv.profile[lang]}</Text>
+        <View style={styles.profile}>
+          {cv.profile.map((paragraph) => (
+            <Text style={styles.paragraph} key={paragraph.it}>
+              {paragraph[lang]}
+            </Text>
+          ))}
+        </View>
 
         <Heading>{labels.skills}</Heading>
         {cv.skills.map((skill) => (

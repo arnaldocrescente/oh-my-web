@@ -42,7 +42,8 @@ export interface CvLink {
 export interface Cv {
   name: string;
   headline: string;
-  profile: Localized;
+  /** One entry per paragraph. */
+  profile: readonly Localized[];
   links: readonly CvLink[];
   skills: readonly SkillGroup[];
   employments: readonly Employment[];
