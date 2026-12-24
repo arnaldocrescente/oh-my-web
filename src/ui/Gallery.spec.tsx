@@ -28,6 +28,33 @@ describe('Gallery', () => {
     expect(screen.queryByRole('button')).toBeNull();
   });
 
+  it('puts the title on a labelled image and opens its text on click', async () => {
+    render(
+      <PreferencesProvider>
+        <Gallery
+          images={[
+            {
+              src: '/a.webp',
+              alt: 'A',
+              label: {
+                title: 'Titolo',
+                summary: 'S',
+                facts: [],
+                text: 'Storia',
+              },
+            },
+          ]}
+        />
+      </PreferencesProvider>,
+    );
+    const plate = screen.getByRole('button', { name: /Titolo/ });
+    expect(screen.getByText('Storia').closest('figcaption')!.hidden).toBe(true);
+    await userEvent.click(plate);
+    expect(screen.getByText('Storia').closest('figcaption')!.hidden).toBe(
+      false,
+    );
+  });
+
   it('browses more images with the buttons, then with the keys', async () => {
     open('/progetti/arnaldo-link');
     expect(screen.getByText('1 / 3')).toBeTruthy();

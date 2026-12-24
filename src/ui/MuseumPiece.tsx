@@ -6,8 +6,8 @@ import { useText } from '../preferences/preferences';
 
 interface Props {
   src: string;
-  width: number;
-  height: number;
+  width?: number;
+  height?: number;
   alt: Text;
   label: MuseumLabel;
 }

@@ -155,6 +155,17 @@ a.article-card:hover {
   font: italic 16px/1.4 var(--display);
 }
 
+/* The label opens under its slide: the track would cut it. */
+.gallery .museum-piece {
+  margin-bottom: 0;
+}
+.gallery-track .museum-piece figcaption {
+  position: static;
+  width: 100%;
+  margin-top: 8px;
+  box-shadow: none;
+}
+
 /* ---- Lists and code ---- */
 /* Upright in captions too, with != and => as they are typed. */
 .article code {

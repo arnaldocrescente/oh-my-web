@@ -24,9 +24,25 @@ export const POSTS: readonly Post[] = [
           it: 'Un team tecnico seduto al tavolo di una sala riunioni, davanti a una lavagna piena di post-it. Tutti guardano un piccolo gufo di lana blu, con occhiali e sciarpa, in piedi sul tavolo.',
           en: 'A tech team around a meeting room table, in front of a board full of sticky notes. Everyone is looking at a small blue woollen owl with glasses and a scarf, standing on the table.',
         },
-        caption: {
-          it: 'Il più piccolo della stanza, e nessuno che guardi il laptop',
-          en: 'The smallest one in the room, and nobody is looking at a laptop',
+        label: {
+          title: {
+            it: 'Il più piccolo della stanza',
+            en: 'The smallest one in the room',
+          },
+          summary: {
+            it: 'E nessuno sta guardando il laptop',
+            en: 'And nobody is looking at a laptop',
+          },
+          facts: [
+            {
+              it: 'Scena in grafica 3D, dipinta come un olio su tela',
+              en: 'Scene in 3D graphics, painted like an oil on canvas',
+            },
+          ],
+          text: {
+            it: 'Sprint 12, sala riunioni. La lavagna è piena di post-it, i laptop sono chiusi e tutti si sono girati verso il mentor, che è un gufo di lana con occhiali e sciarpa. Non sta a capotavola per grado: è salito sul tavolo perché altrimenti non lo vedeva nessuno. Con un’ala tiene un solo post-it, con l’altra indica la board. La luce cade su di lui, ma il lavoro lo spostano in Done gli altri.',
+            en: 'Sprint 12, meeting room. The board is full of sticky notes, the laptops are closed and everyone has turned to the mentor, a woollen owl with glasses and a scarf. He is not at the head of the table by rank: he climbed on it because nobody could see him otherwise. One wing holds a single sticky note, the other points at the board. The light falls on him, but it is the others who move the work to Done.',
+          },
         },
       },
     ],

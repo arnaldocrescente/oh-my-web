@@ -4,6 +4,7 @@ import type { ArticleImage } from '../domain/article';
 import { localized } from '../domain/localized';
 import { stepOf } from '../navigation/key-intent';
 import { usePreferences, useText } from '../preferences/preferences';
+import { MuseumPiece } from './MuseumPiece';
 import { Stepper } from './Stepper';
 
 /** One image is a plain picture, more are a carousel. */
@@ -77,6 +78,9 @@ function Carousel({ images }: { images: readonly ArticleImage[] }) {
 
 function Picture({ image }: { image: ArticleImage }) {
   const text = useText();
+  if (image.label) {
+    return <MuseumPiece src={image.src} alt={image.alt} label={image.label} />;
+  }
   return (
     <figure>
       <img src={image.src} alt={text(localized(image.alt))} loading="lazy" />
