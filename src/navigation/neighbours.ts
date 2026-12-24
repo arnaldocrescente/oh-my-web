@@ -2,7 +2,6 @@ import { BOOKS } from '../content/books';
 import { PROJECTS } from '../content/projects';
 import type { Localized } from '../domain/localized';
 import { homeOf } from '../domain/posts';
-import { hasPage } from '../domain/projects';
 import { SECTIONS } from '../domain/sections';
 import { visiblePosts, visiblePostsIn } from './visible-posts';
 
@@ -49,12 +48,11 @@ export function neighboursOf(rawPath: string): Neighbours {
     return around(stops, path, stopAt(`/${book.shelf}`));
   }
   if (path.startsWith('/progetti/')) {
-    const readable = PROJECTS.filter(hasPage);
-    const project = readable.find((p) => path === `/progetti/${p.id}`);
+    const project = PROJECTS.find((p) => path === `/progetti/${p.id}`);
     if (!project) return {};
-    const stops = readable
-      .filter((p) => p.section === project.section)
-      .map((p) => ({ path: `/progetti/${p.id}`, label: p.title }));
+    const stops = PROJECTS.filter((p) => p.section === project.section).map(
+      (p) => ({ path: `/progetti/${p.id}`, label: p.title }),
+    );
     return around(stops, path, stopAt(`/${project.section}`));
   }
   if (path.startsWith('/blog/')) {

@@ -24,7 +24,7 @@ const show = (fields: Partial<Article>) => {
   const { container } = render(
     <PreferencesProvider>
       <MemoryRouter>
-        <ArticleCard article={shown} meta={[]} heading="h2" />
+        <ArticleCard article={shown} meta={[]} to="/a" heading="h2" />
         <ArticleView article={shown} crumbs={[]} meta={[]} />
       </MemoryRouter>
     </PreferencesProvider>,

@@ -1,6 +1,6 @@
 import { PROJECTS } from '../content/projects';
 import type { PostTag } from '../domain/posts';
-import { hasPage, type ProjectSection } from '../domain/projects';
+import type { ProjectSection } from '../domain/projects';
 import { visiblePostsIn } from '../navigation/visible-posts';
 import { useText } from '../preferences/preferences';
 import { ArticleCard } from './ArticleCard';
@@ -21,7 +21,7 @@ export function SectionArticles({ section }: { section: ProjectSection }) {
           key={project.id}
           article={project}
           meta={[text(project.tag)]}
-          to={hasPage(project) ? `/progetti/${project.id}` : undefined}
+          to={`/progetti/${project.id}`}
           heading="h3"
         />
       ))}

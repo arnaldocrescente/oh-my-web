@@ -7,8 +7,7 @@ import { ArticleCover } from './ArticleCover';
 interface Props {
   article: Article;
   meta: readonly string[];
-  /** Missing while the article has no page. */
-  to?: string;
+  to: string;
   heading: 'h2' | 'h3';
 }
 
@@ -17,8 +16,8 @@ export function ArticleCard({ article, meta, to, heading: Heading }: Props) {
   const className = hasCover(article)
     ? 'article-card'
     : 'article-card text-only';
-  const content = (
-    <>
+  return (
+    <Link className={className} to={to}>
       <ArticleCover article={article} />
       <span className="meta">
         {meta.map((item) => (
@@ -27,13 +26,6 @@ export function ArticleCard({ article, meta, to, heading: Heading }: Props) {
       </span>
       <Heading>{text(article.title)}</Heading>
       <p>{text(article.excerpt)}</p>
-    </>
-  );
-  return to ? (
-    <Link className={className} to={to}>
-      {content}
     </Link>
-  ) : (
-    <div className={className}>{content}</div>
   );
 }

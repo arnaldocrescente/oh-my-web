@@ -33,7 +33,7 @@ describe('neighboursOf', () => {
 
   it('goes back from a project to its section', () => {
     const parentOf = (id: string) => paths(`/progetti/${id}`)[1];
-    expect(parentOf('arnaldo-link')).toBe('/personale');
+    expect(parentOf('arnaldo-link')).toBe('/professionale');
     expect(parentOf('solution-architecture')).toBe('/professionale');
   });
 

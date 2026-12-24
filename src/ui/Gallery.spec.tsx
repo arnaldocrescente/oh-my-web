@@ -71,16 +71,10 @@ describe('Gallery', () => {
 
 describe('projects', () => {
   it('open like a post, and Escape goes back to the section', async () => {
-    open('/personale');
+    open('/professionale');
     await userEvent.click(screen.getByRole('link', { name: /Redesign/ }));
     expect(title()).toBe('arnaldo.link');
     fireEvent.keyDown(document.body, { key: 'Escape', code: 'Escape' });
-    expect(title()).toBe('Fuori dal lavoro.');
-  });
-
-  it('have no link until their text is written', () => {
-    open('/personale');
-    expect(screen.getByRole('heading', { name: 'Trekking' })).toBeTruthy();
-    expect(screen.queryByRole('link', { name: /Trekking/ })).toBeNull();
+    expect(title()).toBe('Dentro il lavoro.');
   });
 });
