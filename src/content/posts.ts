@@ -5,8 +5,8 @@ import type { Post } from '../domain/posts';
 export const POSTS: readonly Post[] = [
   {
     id: 'mentoring-secondo-flop',
-    date: '2026-12-23',
-    draft: true,
+    date: '2026-12-24',
+    draft: false,
     title: {
       it: 'Il mentoring secondo Flop',
       en: 'Mentoring, the Flop way',
