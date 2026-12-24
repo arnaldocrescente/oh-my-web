@@ -7,6 +7,3 @@ export type ProjectSection = Extract<SectionId, 'personale' | 'professionale'>;
 export interface Project extends Article {
   section: ProjectSection;
 }
-
-/** Without a text there is nothing to open: only the card is shown. */
-export const hasPage = (project: Project) => project.body.length > 0;

@@ -11,7 +11,7 @@
   background: none;
   transition: transform 0.25s ease;
 }
-a.article-card:hover {
+.article-card:hover {
   transform: translateY(-3px);
 }
 .article-card .cover {

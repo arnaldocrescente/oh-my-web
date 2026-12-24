@@ -12,6 +12,12 @@ describe('articles', () => {
     }
   });
 
+  it('have a text to open', () => {
+    for (const { id, body } of [...PROJECTS, ...POSTS]) {
+      expect(body, id).not.toHaveLength(0);
+    }
+  });
+
   it('point to images that exist', () => {
     const own = [...PROJECTS, ...POSTS]
       .flatMap((article) => article.images ?? [])

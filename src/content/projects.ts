@@ -1,11 +1,43 @@
 import { same } from '../domain/localized';
 import type { Project } from '../domain/projects';
 
-/** Shown in this order. A project with an empty `body` has no page yet. */
+/** Shown in this order. */
 export const PROJECTS: readonly Project[] = [
   {
+    id: 'solution-architecture',
+    section: 'professionale',
+    title: same('Solution Architecture'),
+    excerpt: {
+      it: 'Distributed platforms, ownership end-to-end, mentoring.',
+      en: 'Distributed platforms, end-to-end ownership, mentoring.',
+    },
+    tag: { it: 'dal 2024', en: 'since 2024' },
+    art: 'desk',
+    body: [
+      {
+        text: {
+          it: 'Da febbraio 2024 sono Solution Architect nell’unità “Product and Platform” di Kineton. Sono responsabile del design e dello sviluppo di soluzioni SaaS e basate su microservices nel cloud.',
+          en: 'Since February 2024 I have been a Solution Architect in Kineton’s “Product and Platform” unit. I am responsible for designing and developing SaaS and microservices solutions in the cloud.',
+        },
+      },
+      {
+        heading: { it: 'Come lavoriamo', en: 'How we work' },
+        text: {
+          it: 'Usiamo una vasta gamma di servizi AWS e pratiche di Infrastructure as Code, per garantire la scalabilità e l’affidabilità delle infrastrutture.',
+          en: 'We use a wide range of AWS services and Infrastructure as Code practices, to keep our infrastructures scalable and reliable.',
+        },
+      },
+      {
+        heading: { it: 'Lo stack', en: 'The stack' },
+        text: same(
+          'TypeScript, NestJS, Python, FastAPI, AWS, IaC, React, React Native.',
+        ),
+      },
+    ],
+  },
+  {
     id: 'arnaldo-link',
-    section: 'personale',
+    section: 'professionale',
     title: same('arnaldo.link'),
     excerpt: {
       it: 'Redesign e riscrittura del sito personale.',
@@ -64,106 +96,5 @@ export const PROJECTS: readonly Project[] = [
         },
       },
     ],
-  },
-  {
-    id: 'laboratorio',
-    section: 'personale',
-    title: {
-      it: 'Laboratorio legno e ferro',
-      en: 'Wood and iron workshop',
-    },
-    excerpt: {
-      it: 'Piccoli mobili e oggetti a mano.',
-      en: 'Small furniture and handmade objects.',
-    },
-    tag: { it: 'officina', en: 'workshop' },
-    art: 'desk',
-    body: [],
-  },
-  {
-    id: 'chitarra',
-    section: 'personale',
-    title: { it: 'Chitarra', en: 'Guitar' },
-    excerpt: {
-      it: 'Suonata in casa, ascoltata ai concerti.',
-      en: 'Played at home, heard at concerts.',
-    },
-    tag: { it: 'musica', en: 'music' },
-    art: 'stars',
-    body: [],
-  },
-  {
-    id: 'trekking',
-    section: 'personale',
-    title: same('Trekking'),
-    excerpt: {
-      it: 'Sentieri, per tenersi in forma.',
-      en: 'Trails, to stay fit.',
-    },
-    tag: same('outdoor'),
-    art: 'cypress',
-    body: [],
-  },
-  {
-    id: 'solution-architecture',
-    section: 'professionale',
-    title: same('Solution Architecture'),
-    excerpt: {
-      it: 'Distributed platforms, ownership end-to-end, mentoring.',
-      en: 'Distributed platforms, end-to-end ownership, mentoring.',
-    },
-    tag: { it: 'dal 2024', en: 'since 2024' },
-    art: 'desk',
-    body: [
-      {
-        text: {
-          it: 'Da febbraio 2024 sono Solution Architect nell’unità “Product and Platform” di Kineton. Sono responsabile del design e dello sviluppo di soluzioni SaaS e basate su microservices nel cloud.',
-          en: 'Since February 2024 I have been a Solution Architect in Kineton’s “Product and Platform” unit. I am responsible for designing and developing SaaS and microservices solutions in the cloud.',
-        },
-      },
-      {
-        heading: { it: 'Come lavoriamo', en: 'How we work' },
-        text: {
-          it: 'Usiamo una vasta gamma di servizi AWS e pratiche di Infrastructure as Code, per garantire la scalabilità e l’affidabilità delle infrastrutture.',
-          en: 'We use a wide range of AWS services and Infrastructure as Code practices, to keep our infrastructures scalable and reliable.',
-        },
-      },
-      {
-        heading: { it: 'Lo stack', en: 'The stack' },
-        text: same(
-          'TypeScript, NestJS, Python, FastAPI, AWS, IaC, React, React Native.',
-        ),
-      },
-    ],
-  },
-  {
-    id: 'design-system',
-    section: 'professionale',
-    title: { it: 'Design system interno', en: 'Internal design system' },
-    excerpt: same('Components, tokens, developer experience.'),
-    tag: same('framework'),
-    art: 'wave',
-    body: [],
-  },
-  {
-    id: 'devops-team-culture',
-    section: 'professionale',
-    title: same('DevOps & team culture'),
-    excerpt: {
-      it: 'Talk su engineering practices che scalano.',
-      en: 'Talks on engineering practices that scale.',
-    },
-    tag: same('talk'),
-    art: 'stars',
-    body: [],
-  },
-  {
-    id: 'side-tools',
-    section: 'professionale',
-    title: same('Utility & side tools'),
-    excerpt: same('CLI, edge runtime, TypeScript.'),
-    tag: same('open source'),
-    art: 'cypress',
-    body: [],
   },
 ];

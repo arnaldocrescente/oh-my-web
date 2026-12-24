@@ -54,7 +54,7 @@ Posts, projects and roles are all articles, with a title, an excerpt and a `body
 
 An image's `label` puts its title on the picture and opens the full text on click, like the pictures at the top of the sections. Use it for every illustration; `caption` is for screenshots.
 
-Image files go in `public/images`. A project with an empty `body` shows its card but has no page.
+Image files go in `public/images`.
 
 A `body` is a list of blocks, each with an optional `heading`:
 
