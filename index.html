@@ -4,7 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Arnaldo Crescente · arnaldo.link</title>
-    <meta name="description" content="Arnaldo Crescente, Senior Full Stack Engineer e Solution Architect." />
+    <meta
+      name="description"
+      content="Arnaldo Crescente, Full Stack Software Engineer e Technical Leader."
+    />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
@@ -14,7 +17,8 @@
       // Before first paint, so a stored theme never flashes the default one.
       try {
         var stored = JSON.parse(localStorage.getItem('arnaldo.link:theme'));
-        if (/^(light|dark|read)$/.test(stored)) document.documentElement.dataset.theme = stored;
+        if (/^(light|dark|read)$/.test(stored))
+          document.documentElement.dataset.theme = stored;
       } catch (e) {}
     </script>
   </head>

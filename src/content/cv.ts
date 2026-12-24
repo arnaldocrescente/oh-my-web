@@ -4,11 +4,25 @@ import { same } from '../domain/localized';
 /** Single source for both the CV page and the exported PDF. */
 export const CV: Cv = {
   name: 'Arnaldo Crescente',
-  headline: 'Senior Full Stack Engineer & Solution Architect',
-  profile: {
-    it: 'Progetto e sviluppo piattaforme SaaS e a microservices nel cloud, seguendo il sistema end-to-end. Scrivo il codice secondo le linee guida del “Clean Code” e con approcci che lo rendano manutenibile. Studio attivamente al di fuori dell’orario di lavoro per trovare le migliori soluzioni e rimanere aggiornato, e mi fa piacere prendere parte alla formazione del team.',
-    en: 'I design and build SaaS and microservice platforms in the cloud, owning the system end to end. I write code following “Clean Code” guidelines and approaches that keep it maintainable. I actively study outside of work hours to find the best solutions and stay up to date, and I enjoy being involved in team training.',
-  },
+  headline: 'Full Stack Software Engineer & Technical Leader',
+  profile: [
+    {
+      it: 'Full Stack Software Engineer e Technical Leader con esperienza nell’intero ciclo di sviluppo del software, dalla progettazione di architetture e servizi backend alla realizzazione di interfacce frontend, fino all’integrazione di sistemi, servizi cloud e piattaforme orientate ai dati. Lavoro con linguaggi e tecnologie differenti, scegliendo gli strumenti più adatti al contesto, con una particolare attenzione alla scalabilità, alla manutenibilità e alla rapida validazione di soluzioni SaaS attraverso POC e MVP.',
+      en: 'Full Stack Software Engineer and Technical Leader with experience across the whole software development lifecycle, from designing architectures and backend services to building frontend interfaces, up to integrating systems, cloud services and data-oriented platforms. I work with different languages and technologies, choosing the tools that best fit the context, with particular attention to scalability, maintainability and the rapid validation of SaaS solutions through POCs and MVPs.',
+    },
+    {
+      it: 'Nel corso della mia esperienza ho progettato e mantenuto applicazioni responsabili della raccolta, elaborazione, persistenza e distribuzione dei dati, sviluppando competenze su database relazionali, NoSQL, key-value e graph database. Il modo di sviluppare software sta cambiando rapidamente grazie all’AI: integro GitHub Copilot e Claude nel lavoro quotidiano e utilizzo servizi managed come Microsoft Copilot Studio e Azure AI Foundry per realizzare agenti capaci di supportare e automatizzare flussi applicativi e operativi.',
+      en: 'Over the years I have designed and maintained applications responsible for collecting, processing, persisting and distributing data, building skills in relational, NoSQL, key-value and graph databases. AI is rapidly changing the way software is developed: I use GitHub Copilot and Claude in my daily work, and managed services such as Microsoft Copilot Studio and Azure AI Foundry to build agents that support and automate application and operational workflows.',
+    },
+    {
+      it: 'Implemento rapidamente idee in POC e MVP e le integro nei prodotti lavorando a stretto contatto con gli stakeholder. Opero in contesti Agile, con esperienza sia in Scrum sia in Kanban, bilanciando velocità di consegna e solidità tecnica: quando il contesto lo richiede applico principi di Clean Code, riduco il technical debt e rafforzo l’architettura. Contribuisco alla crescita del team attraverso condivisione delle conoscenze, supporto tecnico e leadership.',
+      en: 'I quickly turn ideas into POCs and MVPs and integrate them into products, working closely with stakeholders. I work in Agile contexts, with experience in both Scrum and Kanban, balancing delivery speed and technical soundness: when the context calls for it, I apply Clean Code principles, reduce technical debt and strengthen the architecture. I help the team grow through knowledge sharing, technical support and leadership.',
+    },
+    {
+      it: 'Attualmente sto orientando il mio percorso verso il Data Engineering, approfondendo piattaforme dati moderne, elaborazione distribuita e pipeline, e verso lo sviluppo di agenti AI. Il mio obiettivo è unire software engineering, dati e intelligenza artificiale per costruire soluzioni affidabili in cui applicazioni, piattaforme dati e agenti lavorino in modo integrato.',
+      en: 'I am currently steering my career towards Data Engineering, going deeper into modern data platforms, distributed processing and pipelines, and towards the development of AI agents. My goal is to bring together software engineering, data and artificial intelligence to build reliable solutions where applications, data platforms and agents work as one.',
+    },
+  ],
   links: [
     {
       label: 'linkedin.com/in/arnaldocrescente',
@@ -34,24 +48,89 @@ export const CV: Cv = {
     {
       label: same('Cloud'),
       items: {
-        it: 'AWS serverless, Infrastructure as Code, multi-tenant SaaS',
-        en: 'AWS serverless, Infrastructure as Code, multi-tenant SaaS',
+        it: 'AWS, Microsoft Azure, servizi serverless e managed, Infrastructure as Code',
+        en: 'AWS, Microsoft Azure, serverless and managed services, Infrastructure as Code',
       },
     },
     {
-      label: same('DevOps'),
-      items: same('CI/CD, Docker, docker-compose, Kubernetes'),
+      label: same('Container'),
+      items: same('Docker, Docker Compose, Kubernetes'),
     },
     {
       label: same('Database'),
-      items: same('PostgreSQL, DynamoDB, MongoDB, Redis'),
+      items: {
+        it: 'PostgreSQL, DynamoDB, MongoDB; relazionali, NoSQL, key-value e graph database',
+        en: 'PostgreSQL, DynamoDB, MongoDB; relational, NoSQL, key-value and graph databases',
+      },
+    },
+    {
+      label: same('Data Engineering'),
+      items: same('Databricks, PySpark, SQL'),
     },
     {
       label: same('Event-driven'),
-      items: same('Kafka, ZeroMQ, Pub/Sub, WebSocket'),
+      items: same('Kafka, RabbitMQ, Pub/Sub, WebSocket'),
+    },
+    {
+      label: same('AI Agents'),
+      items: same(
+        'Microsoft Copilot Studio, Azure AI Foundry, GitHub Copilot, Claude',
+      ),
     },
   ],
   employments: [
+    {
+      company: same('AgileLab'),
+      location: same('Remote'),
+      roles: [
+        {
+          title: same('Software Engineer'),
+          from: '2026-05',
+          description: {
+            it: 'In qualità di Full Stack Software Engineer, offro supporto sull’intero stack di diversi progetti, contribuendo allo sviluppo backend e frontend, all’integrazione tra sistemi, ai servizi cloud e alla gestione dei dati. Progetto e realizzo agenti AI attraverso servizi managed come Microsoft Copilot Studio e Azure AI Foundry, con l’obiettivo di supportare e automatizzare flussi applicativi e operativi. Parallelamente, lavoro su soluzioni orientate ai dati, facendo leva sull’esperienza maturata nella progettazione e manutenzione di sistemi responsabili della raccolta, elaborazione, persistenza e distribuzione dei dati. Queste attività stanno progressivamente ampliando il mio ruolo verso il Data Engineering, mantenendo una visione end-to-end tipica dello sviluppo Full Stack.',
+            en: 'As a Full Stack Software Engineer, I support the entire stack of several projects, contributing to backend and frontend development, system integration, cloud services and data management. I design and build AI agents with managed services such as Microsoft Copilot Studio and Azure AI Foundry, to support and automate application and operational workflows. In parallel, I work on data-oriented solutions, drawing on my experience in designing and maintaining systems responsible for collecting, processing, persisting and distributing data. This work is gradually extending my role towards Data Engineering, while keeping the end-to-end view typical of Full Stack development.',
+          },
+          tech: [
+            'Microsoft Copilot Studio',
+            'Azure AI Foundry',
+            'Databricks',
+            'PySpark',
+            'SQL',
+            'PostgreSQL',
+            'Kafka',
+          ],
+        },
+      ],
+    },
+    {
+      company: same('BHBlasted'),
+      location: same('Caserta'),
+      roles: [
+        {
+          title: same('Lead Developer'),
+          from: '2024-11',
+          to: '2026-04',
+          description: {
+            it: 'Ho guidato l’evoluzione tecnologica e l’architettura dei prodotti all’interno del team tecnico, adottando metodologie Agile, principalmente Scrum e Kanban. Abbiamo lavorato con uno stack moderno basato su microservices orchestrati con Kubernetes, prevalentemente in Node.js e TypeScript, applicando i principi della Clean Architecture per garantire scalabilità e manutenibilità. Abbiamo integrato strumenti AI-driven come GitHub Copilot e Claude per accelerare lo sviluppo e realizzato internamente modelli di intelligenza artificiale da integrare nei prodotti, contribuendo all’innovazione continua dell’azienda.',
+            en: 'I led the technological evolution and the architecture of the products within the technical team, adopting Agile methodologies, mainly Scrum and Kanban. We worked with a modern stack based on microservices orchestrated with Kubernetes, mostly in Node.js and TypeScript, applying Clean Architecture principles to ensure scalability and maintainability. We adopted AI-driven tools such as GitHub Copilot and Claude to speed up development, and built artificial intelligence models in-house to integrate into the products, contributing to the company’s continuous innovation.',
+          },
+          tech: [
+            'Node.js',
+            'TypeScript',
+            'React',
+            'NestJS',
+            'Kubernetes',
+            'Redis',
+            'RabbitMQ',
+            'CI/CD',
+            'Go',
+            'Python',
+            'GitHub Copilot',
+            'Claude',
+          ],
+        },
+      ],
+    },
     {
       company: same('Kineton srl'),
       location: { it: 'Napoli', en: 'Naples' },
@@ -59,9 +138,10 @@ export const CV: Cv = {
         {
           title: same('P&P Solution Architect'),
           from: '2024-02',
+          to: '2024-11',
           description: {
-            it: 'Nell’unità “Product and Platform” sono responsabile del design e dello sviluppo di soluzioni innovative SaaS e basate su microservices nel cloud. Adottiamo una vasta gamma di servizi AWS e pratiche di Infrastructure as Code per garantire la scalabilità e l’affidabilità delle infrastrutture.',
-            en: 'Within the “Product and Platform” unit, I am responsible for designing and developing innovative SaaS and cloud-based microservices solutions. We leverage a wide range of AWS services and Infrastructure as Code practices to ensure the scalability and reliability of our infrastructures.',
+            it: 'Nell’unità “Product and Platform” sono stato responsabile del design e dello sviluppo di soluzioni innovative SaaS e basate su microservices nel cloud. Abbiamo adottato una vasta gamma di servizi AWS e pratiche di Infrastructure as Code per garantire la scalabilità e l’affidabilità delle infrastrutture. Per il frontend abbiamo impiegato React e React Native, con un uso rigoroso di TypeScript per migliorare la manutenibilità e la scalabilità del codice.',
+            en: 'Within the “Product and Platform” unit, I was responsible for designing and developing innovative SaaS and cloud-based microservices solutions. We leveraged a wide range of AWS services and Infrastructure as Code practices to ensure the scalability and reliability of our infrastructures. For the frontend we used React and React Native, with strict TypeScript to improve the maintainability and scalability of the code.',
           },
           tech: [
             'TypeScript',
@@ -88,6 +168,7 @@ export const CV: Cv = {
             'Angular',
             'Docker',
             'CI/CD',
+            'AWS',
             'Amazon ECS',
             'Amazon RDS',
             'Postgres',
@@ -121,6 +202,7 @@ export const CV: Cv = {
             'TypeScript',
             'Node.js',
             'GraphQL',
+            'REST',
             'CI/CD',
             'Sentry',
             'Microsoft Clarity',
@@ -144,6 +226,7 @@ export const CV: Cv = {
             'Angular',
             'Redux',
             'Sass',
+            'Python',
             'Django',
             'FastAPI',
             'Tornado',
@@ -173,6 +256,7 @@ export const CV: Cv = {
             'Sass',
             'Gulp',
             'Postgres',
+            'Python',
             'Django',
             'Tornado',
             'Flask',
@@ -295,7 +379,7 @@ export const CV: Cv = {
     },
   ],
   hobbies: {
-    it: 'Rugby, cucina, trekking, fai da te, chitarra, viaggi, tecnologia',
-    en: 'Rugby, cooking, trekking, DIY, guitar, travel, technology',
+    it: 'Rugby, cucina, trekking, fai da te, chitarra, viaggi, tecnologia, le sfide',
+    en: 'Rugby, cooking, trekking, DIY, guitar, travel, technology, challenges',
   },
 };

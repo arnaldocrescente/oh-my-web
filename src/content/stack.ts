@@ -103,6 +103,18 @@ export const STACK: readonly StackCategory[] = [
           '<path d="M7 14a4 4 0 014-4 5 5 0 019.5 1.5A3.5 3.5 0 0121 18H8a4 4 0 01-1-4z"/> <path d="M5 22q2-1.5 4 0t4 0t4 0t4 0t4 0"/>',
       },
       {
+        name: 'Databricks',
+        detail: 'PySpark, SQL, data pipelines',
+        glyph:
+          '<path d="M4 9l10-5 10 5-10 5z"/> <path d="M4 14l10 5 10-5"/> <path d="M4 19l10 5 10-5"/>',
+      },
+      {
+        name: 'Microsoft Azure',
+        detail: 'managed services, AI Foundry',
+        glyph:
+          '<path d="M12 5h5l7 18h-6z"/> <path d="M12 5L5 21h5l2-5"/> <path d="M12 16l8 7"/>',
+      },
+      {
         name: 'Serverless',
         detail: 'edge runtimes, event-driven',
         years: 5,
@@ -169,13 +181,13 @@ export const STACK: readonly StackCategory[] = [
     items: [
       {
         name: 'Coding agents',
-        detail: 'Claude Code, project rules, code review',
+        detail: 'Claude, GitHub Copilot',
         glyph:
           '<rect x="3" y="5" width="22" height="18" rx="2"/> <path d="M8 11l4 3-4 3"/> <path d="M14 18h6"/>',
       },
       {
         name: 'AI agents',
-        detail: 'tool use, context engineering, workflows',
+        detail: 'Microsoft Copilot Studio, Azure AI Foundry',
         glyph:
           '<rect x="6" y="10" width="16" height="12" rx="3"/> <path d="M14 10V6"/> <circle cx="14" cy="4.5" r="1.5"/> <circle cx="11" cy="16" r="1" fill="currentColor"/> <circle cx="17" cy="16" r="1" fill="currentColor"/> <path d="M3 15v3"/><path d="M25 15v3"/>',
       },
