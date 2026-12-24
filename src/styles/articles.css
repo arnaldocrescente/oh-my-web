@@ -159,6 +159,14 @@ a.article-card:hover {
 .gallery .museum-piece {
   margin-bottom: 0;
 }
+.gallery-track .museum-piece {
+  display: grid;
+  align-content: start;
+}
+.gallery-track .museum-piece :is(img, button) {
+  position: static;
+  grid-area: 1 / 1;
+}
 .gallery-track .museum-piece figcaption {
   position: static;
   width: 100%;
