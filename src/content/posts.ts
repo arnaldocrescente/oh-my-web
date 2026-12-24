@@ -194,80 +194,147 @@ export const POSTS: readonly Post[] = [
     },
     tag: { it: 'chitarra', en: 'guitar' },
     minutes: 3,
-    art: 'wave',
+    images: [
+      {
+        src: '/images/fretboard-sistema-operativo/manico-nel-pc.webp',
+        alt: {
+          it: 'Vecchia fotografia seppia, graffiata e con le pieghe: un PC aperto visto dall’alto, con il manico di una chitarra al posto della scheda video, tra ventola, RAM, hard disk e cavi.',
+          en: 'An old sepia photograph, scratched and creased: an open PC seen from above, with a guitar neck where the graphics card should be, among a fan, RAM, a hard disk and cables.',
+        },
+        label: {
+          title: { it: 'Hardware compatibile', en: 'Compatible hardware' },
+          summary: {
+            it: 'Sei corde, uno slot, nessun driver',
+            en: 'Six strings, one slot, no drivers',
+          },
+          facts: [
+            {
+              it: 'Scena in grafica 3D, stampata come una foto degli anni Sessanta',
+              en: 'Scene in 3D graphics, printed like a photograph from the Sixties',
+            },
+            {
+              it: 'Viraggio seppia, con graffi, pieghe e un angolo perso',
+              en: 'Sepia toned, with scratches, creases and a missing corner',
+            },
+          ],
+          text: {
+            it: 'La foto è di un’epoca in cui un PC così non esisteva ancora, quindi qualcuno ha mentito, o la foto o il PC. Dentro il case, al posto della scheda video, c’è il manico di una chitarra. I cavi arrivano alle meccaniche, le corde finiscono nello slot. È passata di tasca in tasca per anni, e si vede. Nessuno ha mai scritto sul retro se si è acceso.',
+            en: 'The photo comes from a time when a PC like this did not exist, so somebody is lying, either the photo or the PC. Inside the case, where the graphics card should be, there is a guitar neck. The cables reach the tuners, the strings end in the slot. It spent years going from pocket to pocket, and it shows. Nobody ever wrote on the back whether it booted.',
+          },
+        },
+      },
+    ],
     body: [
       {
         text: {
-          it: 'Chi inizia a suonare la chitarra impara quasi sempre nello stesso modo: un accordo, poi un altro, poi una scala, tutto a memoria. È come imparare a programmare copiando snippet. Funziona, finché non devi scrivere qualcosa di tuo.',
-          en: 'Most people learn the guitar the same way: one chord, then another, then a scale, all by heart. It is like learning to program by copying snippets. It works, until you need to write something of your own.',
+          it: 'Quasi tutti iniziano a suonare la chitarra come si inizia a programmare: copiando snippet. Un accordo da un video, una scala da un PDF, il riff che fanno tutti nei negozi di strumenti. Funziona, finché non devi scrivere qualcosa di tuo.',
+          en: 'Almost everyone starts playing the guitar the way you start programming: by copying snippets. A chord from a video, a scale from a PDF, the riff everybody plays in music shops. It works, until you need to write something of your own.',
         },
       },
       {
         text: {
-          it: '*Fretboard Logic SE* di Bill Edwards parte da un’altra domanda: perché la chitarra è accordata proprio così? La risposta mi ha fatto vedere lo strumento come qualcosa che conosco bene. La fretboard è un *sistema operativo*, i pattern sono i pezzi riutilizzabili che ci girano sopra, le canzoni sono il software.',
-          en: '*Fretboard Logic SE* by Bill Edwards starts from a different question: why is the guitar tuned exactly this way? The answer made me see the instrument as something I know well. The fretboard is an *operating system*, the patterns are the reusable pieces that run on it, the songs are the software.',
-        },
-      },
-      {
-        heading: {
-          it: 'L’accordatura è il sistema operativo',
-          en: 'The tuning is the operating system',
-        },
-        text: {
-          it: 'Legno e corde sono l’hardware. Da soli non dicono dove stanno le note: lo decide l’accordatura. Mi, La, Re, Sol, Si, Mi: tutti intervalli di quarta, tranne uno, la terza maggiore tra Sol e Si. Sembra un’eccezione fastidiosa, invece è la scelta di design che rende comodi gli accordi sotto le dita. E, come un sistema operativo, sta sotto a tutto: non la vedi mentre suoni, ma decide cosa è facile e cosa no.',
-          en: 'Wood and strings are the hardware. On their own they do not say where the notes are: the tuning does. E, A, D, G, B, E: all fourths, except one, the major third between G and B. It looks like an annoying exception, but it is the design choice that makes chords comfortable under the fingers. And, like an operating system, it sits beneath everything: you do not see it while you play, but it decides what is easy and what is not.',
+          it: '*Fretboard Logic SE* di Bill Edwards parte da una domanda che di solito nessuno fa: perché la chitarra è accordata proprio così? La risposta mi ha fatto vedere lo strumento come qualcosa che conosco bene. L’accordatura è il *sistema operativo*, i pattern sono la libreria, le canzoni sono il software.',
+          en: '*Fretboard Logic SE* by Bill Edwards starts from a question people rarely ask: why is the guitar tuned exactly this way? The answer made me see the instrument as something I know well. The tuning is the *operating system*, the patterns are the library, the songs are the software.',
         },
       },
       {
         heading: {
-          it: 'Cinque forme, una sola API',
-          en: 'Five shapes, one API',
+          it: 'Leggi la documentazione dell’accordatura',
+          en: 'Read the docs of the tuning',
         },
         text: {
-          it: 'Da quell’accordatura escono cinque forme di accordo maggiore: Do, La, Sol, Mi, Re, in inglese *CAGED*. Si incastrano una nell’altra, sempre nello stesso ordine, e coprono tutta la fretboard. Poi il giro ricomincia. È un’interfaccia piccola e stabile: cinque chiamate, valide ovunque.',
-          en: 'That tuning gives five major chord shapes: C, A, G, E, D, hence *CAGED*. They fit into one another, always in the same order, and cover the whole fretboard. Then the cycle starts again. It is a small, stable interface: five calls that work everywhere.',
+          it: 'Legno e corde sono l’hardware. Da soli non dicono dove stanno le note: lo decide l’accordatura. Mi, La, Re, Sol, Si, Mi: tutti intervalli di quarta, tranne quello tra Sol e Si, che è una terza maggiore.',
+          en: 'Wood and strings are the hardware. On their own they do not say where the notes are: the tuning does. E, A, D, G, B, E: all fourths, except the step between G and B, which is a major third.',
         },
       },
       {
         text: {
-          it: 'Un accordo aperto è un valore hardcoded: vale solo lì, in fondo al manico. La stessa forma con il barré diventa una funzione, e il tasto è il parametro. Cambiare tonalità non vuol dire imparare accordi nuovi, vuol dire *passare un argomento diverso*.',
-          en: 'An open chord is a hardcoded value: it only works there, at the end of the neck. The same shape with a barre becomes a function, and the fret is its parameter. Changing key does not mean learning new chords, it means *passing a different argument*.',
-        },
-      },
-      {
-        heading: {
-          it: 'I pattern sono la libreria',
-          en: 'Patterns are the library',
-        },
-        text: {
-          it: 'Sopra le forme si appoggiano scale e arpeggi. Non sono altre cose da memorizzare: condividono la stessa struttura, vista con più o meno note. L’accordo sono le note suonate insieme, l’arpeggio le stesse note una alla volta, la scala riempie gli spazi in mezzo. Sono moduli piccoli, con una responsabilità chiara, che si compongono bene. Clean Code, ma con sei corde.',
-          en: 'Scales and arpeggios rest on top of the shapes. They are not more things to memorize: they share the same structure, seen with more or fewer notes. A chord is the notes played together, an arpeggio the same notes one at a time, a scale fills the gaps in between. They are small modules, each with a clear responsibility, and they compose well. Clean Code, but with six strings.',
+          it: 'La prima volta sembra il classico workaround lasciato lì da qualcuno che poi ha cambiato azienda. Invece è una scelta di design: è quella terza che tiene gli accordi sotto le dita. Prima di chiamare bug una stranezza, chiediti quale problema risolve. Vale per la chitarra e per il codice che hai ereditato.',
+          en: 'At first it looks like the classic workaround left there by someone who has since changed jobs. It is a design choice instead: that third is what keeps chords under your fingers. Before you call an oddity a bug, ask which problem it solves. That goes for the guitar and for the code you inherited.',
         },
       },
       {
         heading: {
-          it: 'Le canzoni sono il software',
-          en: 'Songs are the software',
+          it: 'Impara cinque forme, non cento accordi',
+          en: 'Learn five shapes, not a hundred chords',
         },
         text: {
-          it: 'Una canzone, a quel punto, è un’applicazione: prende i pattern dalla libreria, li mette in ordine e ci aggiunge la sua logica. Per questo tante canzoni diverse usano gli stessi giri, come tanti prodotti diversi usano gli stessi design pattern. Il valore non sta nel pezzo riutilizzato, sta in *come lo metti insieme*.',
-          en: 'A song, at that point, is an application: it takes patterns from the library, puts them in order and adds its own logic. That is why so many different songs use the same progressions, just as many different products use the same design patterns. The value is not in the reused piece, it is in *how you put it together*.',
+          it: 'Da quell’accordatura escono cinque forme di accordo maggiore: Do, La, Sol, Mi, Re, in inglese *CAGED*. Si incastrano una nell’altra, sempre nello stesso ordine, e coprono tutta la fretboard. Poi il giro ricomincia. È una API con cinque metodi e nessuna breaking change da secoli.',
+          en: 'That tuning gives you five major chord shapes: C, A, G, E, D, hence *CAGED*. They fit into one another, always in the same order, and cover the whole fretboard. Then the cycle starts again. It is an API with five methods and no breaking changes in centuries.',
         },
       },
       {
         text: {
-          it: 'Funziona anche al contrario. Se cambi accordatura, per esempio in *open G*, hai installato un altro sistema operativo: le vecchie forme non girano più, ma diventano semplici cose che prima erano scomode. È un trade-off, come sempre.',
-          en: 'It works the other way round too. If you change the tuning, to *open G* for example, you have installed another operating system: the old shapes no longer run, but things that used to be awkward become simple. It is a trade-off, as always.',
+          it: 'Un accordo aperto è un valore hardcoded: vale solo lì, in fondo al manico. Con il barré la stessa forma diventa una funzione, e il tasto è il parametro:',
+          en: 'An open chord is a hardcoded value: it only works there, at the end of the neck. With a barre the same shape becomes a function, and the fret is its parameter:',
+        },
+      },
+      {
+        language: 'typescript',
+        code: `const NOTES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+const TUNING = [4, 9, 2, 7, 11, 4]; // E A D G B E
+const E_SHAPE = [0, 2, 2, 1, 0, 0]; // frets, from the lowest string
+
+const play = (shape: number[], barre = 0) =>
+  shape.map((fret, string) => NOTES[(TUNING[string] + fret + barre) % 12]);
+
+play(E_SHAPE); // E B E G# B E, E major
+play(E_SHAPE, 1); // F C F A C F, F major
+play(E_SHAPE, 3); // G D G B D G, G major`,
+        caption: {
+          it: 'Una forma sola, tutte le tonalità',
+          en: 'One shape, every key',
+        },
+      },
+      {
+        text: {
+          it: 'Cambiare tonalità vuol dire *passare un argomento diverso*. Il Fa con il barré resta il punto in cui molti aprono una issue contro la propria mano sinistra, ma almeno sai che la logica è giusta.',
+          en: 'Changing key means *passing a different argument*. The F barre chord is still where many people open an issue against their own left hand, but at least you know the logic is right.',
+        },
+      },
+      {
+        heading: { it: 'Riusa i pattern', en: 'Reuse the patterns' },
+        text: {
+          it: 'Sopra le cinque forme si appoggiano arpeggi e scale, e condividono la stessa struttura. L’accordo sono le note suonate insieme, l’arpeggio le stesse note una alla volta, la scala riempie gli spazi in mezzo. Moduli piccoli, una responsabilità ciascuno, facili da comporre. Clean Code, con i calli sulle dita.',
+          en: 'Arpeggios and scales rest on top of the five shapes and share the same structure. A chord is the notes played together, an arpeggio the same notes one at a time, a scale fills the gaps in between. Small modules, one responsibility each, easy to compose. Clean Code, with calluses.',
+        },
+      },
+      {
+        text: {
+          it: 'Quando studi una scala nuova, cerca prima la forma che c’è sotto. Se la trovi, stai estendendo una classe che conosci già. Se non la trovi, stai imparando a memoria un’altra password.',
+          en: 'When you study a new scale, look for the shape underneath first. If you find it, you are extending a class you already know. If you do not, you are memorizing one more password.',
         },
       },
       {
         heading: {
-          it: 'Dove l’analogia si ferma',
-          en: 'Where the analogy ends',
+          it: 'Scrivi software, cioè canzoni',
+          en: 'Write software, meaning songs',
         },
         text: {
-          it: 'Il software, se è corretto, fa sempre la stessa cosa. Una canzone no. Puoi avere tutti i pattern giusti e suonare qualcosa che compila ma non dice niente: tempo, dinamica e intenzione non stanno in nessuna libreria. Conoscere il sistema serve a questo: a smettere di pensare a dove mettere le dita e iniziare a pensare a cosa vuoi dire.',
-          en: 'Software, when it is correct, always does the same thing. A song does not. You can have all the right patterns and play something that compiles but says nothing: timing, dynamics and intention are not in any library. That is what knowing the system is for: to stop thinking about where to put your fingers and start thinking about what you want to say.',
+          it: 'Una canzone è un’applicazione: prende i pattern dalla libreria, li mette in ordine e ci aggiunge la sua logica. Per questo tante canzoni usano gli stessi giri di accordi, come tanti prodotti usano gli stessi design pattern. Nessuno ha mai lasciato un concerto perché il ritornello aveva dipendenze in comune con un altro. Conta *come lo metti insieme*.',
+          en: 'A song is an application: it takes patterns from the library, puts them in order and adds its own logic. That is why so many songs share the same chord progressions, just as many products share the same design patterns. Nobody has ever walked out of a concert because the chorus had dependencies in common with another one. What counts is *how you put it together*.',
+        },
+      },
+      {
+        text: {
+          it: 'Puoi anche cambiare sistema operativo. Con un’accordatura aperta, per esempio in *open G*, le vecchie forme non girano più, però cose che prima erano scomode diventano semplici. È una migration: prima di farla, controlla cosa smette di funzionare.',
+          en: 'You can change the operating system too. With an open tuning, *open G* for example, the old shapes no longer run, but things that used to be awkward become simple. It is a migration: check what stops working before you start.',
+        },
+      },
+      {
+        heading: {
+          it: 'Dove l’analogia va in crash',
+          en: 'Where the analogy crashes',
+        },
+        text: {
+          it: 'Un programma corretto fa sempre la stessa cosa, ed è un pregio. Una canzone suonata sempre uguale è una suoneria. Puoi avere tutti i pattern giusti e suonare qualcosa che compila ma non dice niente: tempo, dinamica e intenzione non stanno in nessuna libreria.',
+          en: 'A correct program always does the same thing, and that is a virtue. A song always played the same way is a ringtone. You can have all the right patterns and play something that compiles but says nothing: timing, dynamics and intention are not in any library.',
+        },
+      },
+      {
+        text: {
+          it: 'Conoscere il sistema serve a questo: a smettere di pensare a dove mettere le dita e iniziare a pensare a cosa vuoi dire. Quella parte non ha documentazione.',
+          en: 'That is what knowing the system is for: you stop thinking about where to put your fingers and start thinking about what you want to say. That part has no documentation.',
         },
       },
     ],
