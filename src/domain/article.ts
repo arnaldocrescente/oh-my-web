@@ -1,4 +1,5 @@
 import type { Localized, Text } from './localized';
+import type { MuseumLabel } from './museum-label';
 
 export type CoverArt = 'desk' | 'stars' | 'wave' | 'cypress';
 
@@ -7,6 +8,9 @@ export interface ArticleImage {
   src: string;
   /** Describes the picture to those who cannot see it. */
   alt: Text;
+  /** The title on the picture, and the text a click opens. */
+  label?: MuseumLabel;
+  /** A line under a picture without a label, such as a screenshot. */
   caption?: Text;
 }
 
