@@ -1,0 +1,2656 @@
+[
+  {
+    "id": "hp1",
+    "shelf": "personale",
+    "title": {
+      "it": "Harry Potter e la pietra filosofale",
+      "en": "Harry Potter and the Philosopher’s Stone"
+    },
+    "author": "J. K. Rowling",
+    "pages": 302,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Harry Potter 1",
+    "note": {
+      "it": "Riletto più volte. Cresci con i personaggi, e ogni rilettura rivela qualcosa di diverso.",
+      "en": "Reread many times. You grow up with the characters, and every reread reveals something different."
+    },
+    "review": {
+      "it": "Più di una saga fantasy: una scuola di etica per ragazzini. Tornano con me ogni volta che parlo di team, di paura e di scelte.",
+      "en": "More than a fantasy saga: a school of ethics for kids. They come back to me whenever I talk about teams, fear and choices."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51vi+hH6LoL._SL500_.jpg",
+    "color": "#7a3a3a"
+  },
+  {
+    "id": "hp2",
+    "shelf": "personale",
+    "title": {
+      "it": "Harry Potter e la camera dei segreti",
+      "en": "Harry Potter and the Chamber of Secrets"
+    },
+    "author": "J. K. Rowling",
+    "pages": 340,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Harry Potter 2",
+    "review": {
+      "it": "Un giallo dentro una scuola di magia. Il diario di Riddle resta una delle idee migliori della saga.",
+      "en": "A whodunit inside a school of magic. Riddle’s diary is still one of the best ideas in the saga."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61VRE-WRp6L._SL500_.jpg",
+    "color": "#7a3a3a"
+  },
+  {
+    "id": "hp3",
+    "shelf": "personale",
+    "title": {
+      "it": "Harry Potter e il prigioniero di Azkaban",
+      "en": "Harry Potter and the Prisoner of Azkaban"
+    },
+    "author": "J. K. Rowling",
+    "pages": 416,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Harry Potter 3",
+    "review": {
+      "it": "Il volume in cui la saga cambia passo: più ombre, meno certezze e un finale che si incastra alla perfezione.",
+      "en": "The volume where the saga changes pace: more shadows, fewer certainties and an ending that clicks into place."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51dLE1n68UL._SL500_.jpg",
+    "color": "#7a3a3a"
+  },
+  {
+    "id": "hp4",
+    "shelf": "personale",
+    "title": {
+      "it": "Harry Potter e il calice di fuoco",
+      "en": "Harry Potter and the Goblet of Fire"
+    },
+    "author": "J. K. Rowling",
+    "pages": 672,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Harry Potter 4",
+    "review": {
+      "it": "Comincia come un torneo e finisce come un’altra storia. Da qui in poi non si scherza più.",
+      "en": "It starts as a tournament and ends as a different story. From here on it gets serious."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61pxbk+Y1aL._SL500_.jpg",
+    "color": "#7a3a3a"
+  },
+  {
+    "id": "hp5",
+    "shelf": "personale",
+    "title": {
+      "it": "Harry Potter e l’Ordine della Fenice",
+      "en": "Harry Potter and the Order of the Phoenix"
+    },
+    "author": "J. K. Rowling",
+    "pages": 870,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Harry Potter 5",
+    "review": {
+      "it": "Il più lungo e il più arrabbiato. La Umbridge fa più paura di Voldemort, perché di persone così ne esistono davvero.",
+      "en": "The longest and the angriest. Umbridge is scarier than Voldemort, because people like her really exist."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51uUROywFJL._SL500_.jpg",
+    "color": "#7a3a3a"
+  },
+  {
+    "id": "hp6",
+    "shelf": "personale",
+    "title": {
+      "it": "Harry Potter e il principe mezzosangue",
+      "en": "Harry Potter and the Half-Blood Prince"
+    },
+    "author": "J. K. Rowling",
+    "pages": 640,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Harry Potter 6",
+    "review": {
+      "it": "Il passato di Voldemort raccontato come un’indagine. Prepara il finale e colpisce duro proprio all’ultimo.",
+      "en": "Voldemort’s past told as an investigation. It sets up the finale and hits hard right at the end."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51w-7O4amGL._SL500_.jpg",
+    "color": "#7a3a3a"
+  },
+  {
+    "id": "hp7",
+    "shelf": "personale",
+    "title": {
+      "it": "Harry Potter e i Doni della Morte",
+      "en": "Harry Potter and the Deathly Hallows"
+    },
+    "author": "J. K. Rowling",
+    "pages": 704,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Harry Potter 7",
+    "review": {
+      "it": "Niente più scuola, solo il viaggio. Chiude i conti con tutti i personaggi, e con Piton nel modo migliore.",
+      "en": "No more school, only the journey. It settles the score with every character, and with Snape in the best way."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61i4vXaDG7L._SL500_.jpg",
+    "color": "#7a3a3a"
+  },
+  {
+    "id": "witcher1",
+    "shelf": "personale",
+    "title": {
+      "it": "Il guardiano degli innocenti",
+      "en": "The Last Wish"
+    },
+    "author": "Andrzej Sapkowski",
+    "pages": 360,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "The Witcher 1",
+    "note": {
+      "it": "Geralt di Rivia: morale grigia, dialoghi taglienti.",
+      "en": "Geralt of Rivia: grey morals, sharp dialogue."
+    },
+    "review": {
+      "it": "Fantasy slavo, scuro, politico. La traduzione italiana regge sorprendentemente bene.",
+      "en": "Slavic fantasy, dark and political. The Italian translation holds up surprisingly well."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61-E6IlyQhL._SL500_.jpg",
+    "color": "#1a3a2a"
+  },
+  {
+    "id": "witcher2",
+    "shelf": "personale",
+    "title": {
+      "it": "La spada del destino",
+      "en": "Sword of Destiny"
+    },
+    "author": "Andrzej Sapkowski",
+    "pages": 460,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "The Witcher 2",
+    "review": {
+      "it": "Ancora racconti, ma qui entra Ciri e il destino smette di essere una parola. Il finale vale tutto il libro.",
+      "en": "Still short stories, but here Ciri arrives and destiny stops being just a word. The ending is worth the whole book."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41fEZOtlH-L._SL500_.jpg",
+    "color": "#1a3a2a"
+  },
+  {
+    "id": "witcher3",
+    "shelf": "personale",
+    "title": {
+      "it": "Il sangue degli elfi",
+      "en": "Blood of Elves"
+    },
+    "author": "Andrzej Sapkowski",
+    "pages": 410,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "The Witcher 3",
+    "review": {
+      "it": "Si passa dai racconti al romanzo: meno mostri, più politica. Kaer Morhen è il posto in cui vorrei restare.",
+      "en": "From short stories to a novel: fewer monsters, more politics. Kaer Morhen is where I would like to stay."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41X9u6iZ9zL._SL500_.jpg",
+    "color": "#1a3a2a"
+  },
+  {
+    "id": "witcher4",
+    "shelf": "personale",
+    "title": {
+      "it": "Il tempo della guerra",
+      "en": "Time of Contempt"
+    },
+    "author": "Andrzej Sapkowski",
+    "pages": 460,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "The Witcher 4",
+    "review": {
+      "it": "Il mondo va a pezzi durante un banchetto. Nessuno può restare neutrale, nemmeno Geralt.",
+      "en": "The world falls apart during a banquet. Nobody can stay neutral, not even Geralt."
+    },
+    "cover": "https://m.media-amazon.com/images/I/5106FtIBVkL._SL500_.jpg",
+    "color": "#1a3a2a"
+  },
+  {
+    "id": "witcher5",
+    "shelf": "personale",
+    "title": {
+      "it": "Il battesimo del fuoco",
+      "en": "Baptism of Fire"
+    },
+    "author": "Andrzej Sapkowski",
+    "read": 0,
+    "format": "audiobook",
+    "tag": "The Witcher 5",
+    "review": {
+      "it": "Un viaggio con la compagnia più sgangherata del fantasy. I dialoghi attorno al fuoco sono la parte migliore.",
+      "en": "A journey with the most ramshackle company in fantasy. The talks around the campfire are the best part."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51NTENt0rNL._SL500_.jpg",
+    "color": "#1a3a2a"
+  },
+  {
+    "id": "witcher6",
+    "shelf": "personale",
+    "title": {
+      "it": "La torre della rondine",
+      "en": "The Tower of the Swallow"
+    },
+    "author": "Andrzej Sapkowski",
+    "pages": 650,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "The Witcher 6",
+    "review": {
+      "it": "Una storia raccontata a pezzi, da più voci. Ciri diventa la vera protagonista, e il tono si fa duro.",
+      "en": "A story told in pieces, by many voices. Ciri becomes the real lead, and the tone turns harsh."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51ecfaObLpL._SL500_.jpg",
+    "color": "#1a3a2a"
+  },
+  {
+    "id": "witcher7",
+    "shelf": "personale",
+    "title": {
+      "it": "La signora del lago",
+      "en": "The Lady of the Lake"
+    },
+    "author": "Andrzej Sapkowski",
+    "pages": 780,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "The Witcher 7",
+    "review": {
+      "it": "Un finale strano e malinconico, che gioca con miti e linee temporali. Non dà tutte le risposte, e va bene così.",
+      "en": "A strange, melancholic ending that plays with myths and timelines. It does not give every answer, and that is fine."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51NQH3RSKYL._SL500_.jpg",
+    "color": "#1a3a2a"
+  },
+  {
+    "id": "percy1",
+    "shelf": "personale",
+    "title": {
+      "it": "Il ladro di fulmini",
+      "en": "The Lightning Thief"
+    },
+    "author": "Rick Riordan",
+    "pages": 384,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Percy Jackson 1",
+    "review": {
+      "it": "La mitologia greca portata nell’America di oggi, con un protagonista che fa ridere. Parte veloce e non rallenta.",
+      "en": "Greek mythology moved to today’s America, with a lead who makes you laugh. It starts fast and does not slow down."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51pvmEwuVgL._SL500_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "percy2",
+    "shelf": "personale",
+    "title": {
+      "it": "Il mare dei mostri",
+      "en": "The Sea of Monsters"
+    },
+    "author": "Rick Riordan",
+    "pages": 282,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Percy Jackson 2",
+    "review": {
+      "it": "Un’Odissea in miniatura, tra Circe e Polifemo. Tyson è la sorpresa del libro.",
+      "en": "A miniature Odyssey, between Circe and Polyphemus. Tyson is the surprise of the book."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51++tWwF0mL._SL500_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "percy3",
+    "shelf": "personale",
+    "title": {
+      "it": "La maledizione del titano",
+      "en": "The Titan’s Curse"
+    },
+    "author": "Rick Riordan",
+    "pages": 320,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Percy Jackson 3",
+    "review": {
+      "it": "La saga si fa più seria e arrivano le prime perdite vere. Le Cacciatrici di Artemide sono un’ottima aggiunta.",
+      "en": "The saga gets more serious and the first real losses come. The Hunters of Artemis are a great addition."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51XhE54myBL._SL500_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "percy4",
+    "shelf": "personale",
+    "title": {
+      "it": "La battaglia del labirinto",
+      "en": "The Battle of the Labyrinth"
+    },
+    "author": "Rick Riordan",
+    "pages": 367,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Percy Jackson 4",
+    "review": {
+      "it": "Il labirinto di Dedalo come luogo vivo, che cambia sotto i piedi. Un’idea semplice sfruttata bene.",
+      "en": "Daedalus’s labyrinth as a living place that shifts under your feet. A simple idea, used well."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51u8VXB0m9L._SL500_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "percy5",
+    "shelf": "personale",
+    "title": {
+      "it": "Lo scontro finale",
+      "en": "The Last Olympian"
+    },
+    "author": "Rick Riordan",
+    "pages": 381,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Percy Jackson 5",
+    "review": {
+      "it": "Un’unica lunga battaglia per le strade di New York. La profezia si chiude in un modo che non avevo previsto.",
+      "en": "One long battle through the streets of New York. The prophecy resolves in a way I had not foreseen."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51+uJr3xrZL._SL500_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "percy-segreto",
+    "shelf": "personale",
+    "title": {
+      "it": "Il libro segreto",
+      "en": "The Demigod Files"
+    },
+    "author": "Rick Riordan",
+    "pages": 152,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Percy Jackson, extra",
+    "review": {
+      "it": "Racconti brevi e materiali extra: poco più di tre ore, per chi non vuole ancora lasciare il Campo Mezzosangue.",
+      "en": "Short stories and extras: a little over three hours, for those not ready to leave Camp Half-Blood."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51dAz7dno7L._SL500_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "narnia1",
+    "shelf": "personale",
+    "title": {
+      "it": "Il nipote del mago",
+      "en": "The Magician’s Nephew"
+    },
+    "author": "C. S. Lewis",
+    "pages": 186,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Le cronache di Narnia 1",
+      "en": "The Chronicles of Narnia 1"
+    },
+    "review": {
+      "it": "La nascita di Narnia, cantata da un leone. Vale la pena partire da qui per capire tutto il resto.",
+      "en": "The birth of Narnia, sung by a lion. Worth starting here to understand all the rest."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51dsMHZgAVL._SL500_.jpg",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "narnia2",
+    "shelf": "personale",
+    "title": {
+      "it": "Il leone, la strega e l’armadio",
+      "en": "The Lion, the Witch and the Wardrobe"
+    },
+    "author": "C. S. Lewis",
+    "pages": 186,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Le cronache di Narnia 2",
+      "en": "The Chronicles of Narnia 2"
+    },
+    "review": {
+      "it": "Una porta in fondo a un armadio, e dietro un mondo intero. L’idea più semplice è anche la più riuscita.",
+      "en": "A door at the back of a wardrobe, and a whole world behind it. The simplest idea is also the best one."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41CDgPvuUCL._SL500_.jpg",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "narnia3",
+    "shelf": "personale",
+    "title": {
+      "it": "Il cavallo e il ragazzo",
+      "en": "The Horse and His Boy"
+    },
+    "author": "C. S. Lewis",
+    "pages": 208,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Le cronache di Narnia 3",
+      "en": "The Chronicles of Narnia 3"
+    },
+    "review": {
+      "it": "Una fuga nel deserto che sta quasi in piedi da sola. Il meno citato della serie, e merita di più.",
+      "en": "An escape through the desert that almost stands on its own. The least quoted of the series, and it deserves more."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51ko-KipXyL._SL500_.jpg",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "narnia4",
+    "shelf": "personale",
+    "title": {
+      "it": "Il principe Caspian",
+      "en": "Prince Caspian"
+    },
+    "author": "C. S. Lewis",
+    "pages": 216,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Le cronache di Narnia 4",
+      "en": "The Chronicles of Narnia 4"
+    },
+    "review": {
+      "it": "Tornare in un posto amato e trovarlo cambiato: è questo il vero tema, più della guerra per il trono.",
+      "en": "Going back to a place you loved and finding it changed: that is the real theme, more than the war for the throne."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41iH-4WZRzL._SL500_.jpg",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "narnia5",
+    "shelf": "personale",
+    "title": {
+      "it": "Il viaggio del veliero",
+      "en": "The Voyage of the Dawn Treader"
+    },
+    "author": "C. S. Lewis",
+    "pages": 224,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Le cronache di Narnia 5",
+      "en": "The Chronicles of Narnia 5"
+    },
+    "review": {
+      "it": "Un’isola per capitolo, ognuna con la sua regola. È il Narnia più avventuroso, e il mio tipo di viaggio.",
+      "en": "One island per chapter, each with its own rule. The most adventurous Narnia, and my kind of journey."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41imGjZNepL._SL500_.jpg",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "narnia6",
+    "shelf": "personale",
+    "title": {
+      "it": "La sedia d’argento",
+      "en": "The Silver Chair"
+    },
+    "author": "C. S. Lewis",
+    "pages": 217,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Le cronache di Narnia 6",
+      "en": "The Chronicles of Narnia 6"
+    },
+    "review": {
+      "it": "Più cupo degli altri, quasi tutto sottoterra. Pozzanghera, con il suo pessimismo, si prende la scena.",
+      "en": "Darker than the others, almost all of it underground. Puddleglum, with his pessimism, steals the show."
+    },
+    "cover": "https://m.media-amazon.com/images/I/518yHHwR6HL._SL500_.jpg",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "narnia7",
+    "shelf": "personale",
+    "title": {
+      "it": "L’ultima battaglia",
+      "en": "The Last Battle"
+    },
+    "author": "C. S. Lewis",
+    "pages": 192,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Le cronache di Narnia 7",
+      "en": "The Chronicles of Narnia 7"
+    },
+    "review": {
+      "it": "Un finale coraggioso e discutibile, che non fa sconti ai lettori più giovani. Fa pensare più di quanto consoli.",
+      "en": "A brave and debatable ending that gives younger readers no discount. It makes you think more than it comforts."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51v9+IQPClL._SL500_.jpg",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "maze1",
+    "shelf": "personale",
+    "title": {
+      "it": "Il labirinto",
+      "en": "The Maze Runner"
+    },
+    "author": "James Dashner",
+    "pages": 375,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Maze Runner 1",
+    "note": {
+      "it": "Distopia adolescenziale, ritmo serrato.",
+      "en": "Teenage dystopia, relentless pace."
+    },
+    "review": {
+      "it": "Mi è piaciuto il ritmo da puzzle che si scioglie. Il finale meno, ma il viaggio vale.",
+      "en": "I liked the puzzle-like pace that slowly unravels. The ending less so, but the journey is worth it."
+    },
+    "cover": "https://m.media-amazon.com/images/I/511hZZeaj8L._SL500_.jpg",
+    "color": "#4a5a3a"
+  },
+  {
+    "id": "maze2",
+    "shelf": "personale",
+    "title": {
+      "it": "La fuga",
+      "en": "The Scorch Trials"
+    },
+    "author": "James Dashner",
+    "pages": 372,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Maze Runner 2",
+    "review": {
+      "it": "Fuori dal labirinto è peggio che dentro. Ritmo altissimo, e non sai mai di chi fidarti.",
+      "en": "Outside the maze is worse than inside. Relentless pace, and you never know whom to trust."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51enXdOu4QL._SL500_.jpg",
+    "color": "#4a5a3a"
+  },
+  {
+    "id": "maze3",
+    "shelf": "personale",
+    "title": {
+      "it": "La rivelazione",
+      "en": "The Death Cure"
+    },
+    "author": "James Dashner",
+    "pages": 358,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Maze Runner 3",
+    "review": {
+      "it": "Non tutte le domande trovano risposta, ma la storia di Newt resta addosso.",
+      "en": "Not every question gets an answer, but Newt’s story stays with you."
+    },
+    "cover": "https://m.media-amazon.com/images/I/514lRnCDSsL._SL500_.jpg",
+    "color": "#4a5a3a"
+  },
+  {
+    "id": "maze-prequel1",
+    "shelf": "personale",
+    "title": {
+      "it": "La mutazione",
+      "en": "The Kill Order"
+    },
+    "author": "James Dashner",
+    "pages": 384,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Maze Runner, prequel 1",
+    "review": {
+      "it": "L’inizio della catastrofe, con personaggi tutti nuovi. Più un romanzo post-apocalittico che un Maze Runner.",
+      "en": "The start of the catastrophe, with an all-new cast. More a post-apocalyptic novel than a Maze Runner."
+    },
+    "cover": "https://m.media-amazon.com/images/I/518WsgMPl3L._SL500_.jpg",
+    "color": "#4a5a3a"
+  },
+  {
+    "id": "maze-prequel2",
+    "shelf": "personale",
+    "title": {
+      "it": "Il codice",
+      "en": "The Fever Code"
+    },
+    "author": "James Dashner",
+    "pages": 384,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Maze Runner, prequel 2",
+    "review": {
+      "it": "Il dietro le quinte del labirinto, visto da chi l’ha costruito. Riempie i vuoti e cambia il modo di guardare Thomas.",
+      "en": "Behind the scenes of the maze, seen by those who built it. It fills the gaps and changes how you look at Thomas."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51HVjfsKeAL._SL500_.jpg",
+    "color": "#4a5a3a"
+  },
+  {
+    "id": "hunger1",
+    "shelf": "personale",
+    "title": {
+      "it": "Hunger Games",
+      "en": "The Hunger Games"
+    },
+    "author": "Suzanne Collins",
+    "pages": 397,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Hunger Games 1",
+      "en": "The Hunger Games 1"
+    },
+    "review": {
+      "it": "La televisione come arma politica. Katniss funziona perché non vuole essere un’eroina.",
+      "en": "Television as a political weapon. Katniss works because she does not want to be a heroine."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41ULdJTxoYL._SL500_.jpg",
+    "color": "#2a2a33"
+  },
+  {
+    "id": "hunger2",
+    "shelf": "personale",
+    "title": {
+      "it": "La ragazza di fuoco",
+      "en": "Catching Fire"
+    },
+    "author": "Suzanne Collins",
+    "pages": 400,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Hunger Games 2",
+      "en": "The Hunger Games 2"
+    },
+    "review": {
+      "it": "Riprende il gioco e ne cambia le regole. Per me il migliore dei tre.",
+      "en": "It takes the game up again and changes its rules. For me the best of the three."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41o626yWQBL._SL500_.jpg",
+    "color": "#2a2a33"
+  },
+  {
+    "id": "hunger3",
+    "shelf": "personale",
+    "title": {
+      "it": "Il canto della rivolta",
+      "en": "Mockingjay"
+    },
+    "author": "Suzanne Collins",
+    "pages": 424,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Hunger Games 3",
+      "en": "The Hunger Games 3"
+    },
+    "review": {
+      "it": "Niente arena, solo la guerra e la propaganda, da entrambe le parti. Finale amaro e onesto.",
+      "en": "No arena, only war and propaganda, on both sides. A bitter and honest ending."
+    },
+    "cover": "https://m.media-amazon.com/images/I/414f-8idlqL._SL500_.jpg",
+    "color": "#2a2a33"
+  },
+  {
+    "id": "dune1",
+    "shelf": "personale",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "pages": 604,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Il ciclo di Dune 1",
+      "en": "The Dune cycle 1"
+    },
+    "review": {
+      "it": "Ecologia, religione e politica in un sistema dove tutto è collegato. All’inizio chiede pazienza, poi la ripaga.",
+      "en": "Ecology, religion and politics in a system where everything is connected. It asks for patience at first, then pays it back."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41nSdqKI9ZL._SL500_.jpg",
+    "color": "#a8662f"
+  },
+  {
+    "id": "dune2",
+    "shelf": "personale",
+    "title": {
+      "it": "Messia di Dune",
+      "en": "Dune Messiah"
+    },
+    "author": "Frank Herbert",
+    "pages": 279,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Il ciclo di Dune 2",
+      "en": "The Dune cycle 2"
+    },
+    "review": {
+      "it": "Smonta l’eroe costruito nel primo libro. Più breve e più amaro, ma necessario.",
+      "en": "It takes apart the hero built in the first book. Shorter and more bitter, but necessary."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51Anaa-wTHL._SL500_.jpg",
+    "color": "#a8662f"
+  },
+  {
+    "id": "lotr1",
+    "shelf": "personale",
+    "title": {
+      "it": "La Compagnia dell’Anello",
+      "en": "The Fellowship of the Ring"
+    },
+    "author": "J. R. R. Tolkien",
+    "pages": 492,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Il Signore degli Anelli 1",
+      "en": "The Lord of the Rings 1"
+    },
+    "review": {
+      "it": "Parte piano, dalla Contea, e fa bene: quando il viaggio si fa serio sai già cosa c’è da perdere. Un team messo insieme in fretta, con obiettivi diversi e una sola missione.",
+      "en": "It starts slowly, in the Shire, and rightly so: when the journey turns serious you already know what is at stake. A team put together in a hurry, with different goals and a single mission."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41YekueEMoL._SL500_.jpg",
+    "color": "#3a4a5a"
+  },
+  {
+    "id": "lotr2",
+    "shelf": "personale",
+    "title": {
+      "it": "Le due torri",
+      "en": "The Two Towers"
+    },
+    "author": "J. R. R. Tolkien",
+    "pages": 435,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Il Signore degli Anelli 2",
+      "en": "The Lord of the Rings 2"
+    },
+    "review": {
+      "it": "La Compagnia si divide e la storia diventa più grande. Il Fosso di Helm resta impresso, ma il personaggio che non ti lascia è Gollum.",
+      "en": "The Fellowship splits and the story grows larger. Helm’s Deep stays with you, but the character who never leaves is Gollum."
+    },
+    "cover": "https://m.media-amazon.com/images/I/415ranuzpNL._SL500_.jpg",
+    "color": "#3a4a5a"
+  },
+  {
+    "id": "lotr3",
+    "shelf": "personale",
+    "title": {
+      "it": "Il ritorno del re",
+      "en": "The Return of the King"
+    },
+    "author": "J. R. R. Tolkien",
+    "pages": 502,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "Il Signore degli Anelli 3",
+      "en": "The Lord of the Rings 3"
+    },
+    "review": {
+      "it": "La battaglia è epica, ma sono Sam e Frodo a reggere il libro. E il ritorno nella Contea è la parte più vera.",
+      "en": "The battle is epic, but Sam and Frodo carry the book. And the return to the Shire is the truest part."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41+ZjZ6XGhL._SL500_.jpg",
+    "color": "#3a4a5a"
+  },
+  {
+    "id": "oceano",
+    "shelf": "personale",
+    "title": {
+      "it": "Oceano mare",
+      "en": "Ocean Sea"
+    },
+    "author": "Alessandro Baricco",
+    "pages": 227,
+    "read": 0,
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "note": {
+      "it": "La scrittura di Baricco al suo meglio.",
+      "en": "Baricco’s writing at its best."
+    },
+    "review": {
+      "it": "Capitoli che sembrano onde. Lo riapro a caso e funziona sempre.",
+      "en": "Chapters that feel like waves. I open it at random and it always works."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8807883023.01._SCLZZZZZZZ_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "novecento",
+    "shelf": "personale",
+    "title": "Novecento",
+    "author": "Alessandro Baricco",
+    "pages": 64,
+    "read": 0,
+    "tag": {
+      "it": "monologo",
+      "en": "monologue"
+    },
+    "note": {
+      "it": "Si legge in un’ora, resta dentro per anni.",
+      "en": "You read it in an hour, it stays with you for years."
+    },
+    "review": {
+      "it": "Il limite è una scelta, non una condanna. Lo penso spesso.",
+      "en": "A limit is a choice, not a sentence. I think about it often."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8807880881.01._SCLZZZZZZZ_.jpg",
+    "color": "#1f3a5a"
+  },
+  {
+    "id": "gwyn",
+    "shelf": "personale",
+    "title": "Mr Gwyn",
+    "author": "Alessandro Baricco",
+    "pages": 158,
+    "read": 0,
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "note": {
+      "it": "Sull’arte dello sparire e tornare diversi.",
+      "en": "On the art of disappearing and coming back different."
+    },
+    "review": {
+      "it": "Una specie di manuale poetico per chi si fa domande sul mestiere.",
+      "en": "A sort of poetic handbook for anyone questioning their craft."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8807880016.01._SCLZZZZZZZ_.jpg",
+    "color": "#a84a2f"
+  },
+  {
+    "id": "castelli",
+    "shelf": "personale",
+    "title": {
+      "it": "Castelli di rabbia",
+      "en": "Lands of Glass"
+    },
+    "author": "Alessandro Baricco",
+    "pages": 244,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "L’esordio di Baricco ha già tutto: Quinnipak, i treni, la musica e personaggi rincorsi da un’idea fissa.",
+      "en": "Baricco’s debut already has it all: Quinnipak, trains, music and characters chased by a fixed idea."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41pRGnco7oL._SL500_.jpg",
+    "color": "#5a3a5a"
+  },
+  {
+    "id": "alba",
+    "shelf": "personale",
+    "title": {
+      "it": "Tre volte all’alba",
+      "en": "Three Times at Dawn"
+    },
+    "author": "Alessandro Baricco",
+    "pages": 96,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Due persone si incontrano tre volte, in tre età impossibili. Breve, da ascoltare tutto di fila.",
+      "en": "Two people meet three times, at three impossible ages. Short, to be listened to in one go."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41Y9khz7l+L._SL500_.jpg",
+    "color": "#a84a2f"
+  },
+  {
+    "id": "nebbia",
+    "shelf": "personale",
+    "title": {
+      "it": "Il principe della nebbia",
+      "en": "The Prince of Mist"
+    },
+    "author": "Carlos Ruiz Zafón",
+    "read": 0,
+    "tag": {
+      "it": "gotico",
+      "en": "gothic"
+    },
+    "note": {
+      "it": "Atmosfera prima della trama.",
+      "en": "Atmosphere before plot."
+    },
+    "review": {
+      "it": "Romanzo d’iniziazione gotico. Funziona bene da rileggere d’estate.",
+      "en": "A gothic coming-of-age novel. A good one to reread in summer."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8804676523.01._SCLZZZZZZZ_.jpg",
+    "color": "#3a2b19"
+  },
+  {
+    "id": "vento",
+    "shelf": "personale",
+    "title": {
+      "it": "L’ombra del vento",
+      "en": "The Shadow of the Wind"
+    },
+    "author": "Carlos Ruiz Zafón",
+    "pages": 500,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Il Cimitero dei Libri Dimenticati è un’idea che vorrei fosse vera. Barcellona è un personaggio tra gli altri.",
+      "en": "The Cemetery of Forgotten Books is an idea I wish were real. Barcelona is a character among the others."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41RaOr6DO4L._SL500_.jpg",
+    "color": "#3a2b19"
+  },
+  {
+    "id": "autostop",
+    "shelf": "personale",
+    "title": {
+      "it": "Guida galattica per gli autostoppisti",
+      "en": "The Hitchhiker’s Guide to the Galaxy"
+    },
+    "author": "Douglas Adams",
+    "pages": 174,
+    "read": 0,
+    "tag": "sci-fi · Urania 843, 1980",
+    "note": "42.",
+    "review": {
+      "it": "Comicità intelligente che invecchia bene. Una palestra di pensiero laterale.",
+      "en": "Intelligent comedy that ages well. A gym for lateral thinking."
+    },
+    "format": "paper",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGt8CtqoG0Xfhza3SZ0KXpsQMTSx5_l7LssiBQ9_dG9rjjrtZF8aRs7TP5j4cT04EP4TuIjEkUhYWQGSKziSOTiSPgqR5pr5G9Lr6ChXSWhkh_GsVPOuARGbV3YYcicrRjBHq9oXGSomkMKp5zv-jrB2XExy62Ayci0T9dmxhpihLkFTyrrnyzdRYTQeRA/s630/u843.webp",
+    "color": "#c79428"
+  },
+  {
+    "id": "ristorante",
+    "shelf": "personale",
+    "title": {
+      "it": "Ristorante al termine dell’universo",
+      "en": "The Restaurant at the End of the Universe"
+    },
+    "author": "Douglas Adams",
+    "read": 0,
+    "tag": "sci-fi · Urania 968, 1984",
+    "note": {
+      "it": "Seguito all’altezza.",
+      "en": "A sequel that lives up to the first."
+    },
+    "review": {
+      "it": "Forse ancora più sciolto del primo. Adams quando trova il ritmo non sbaglia un colpo.",
+      "en": "Perhaps even looser than the first. When Adams finds his rhythm he never misses."
+    },
+    "pages": 160,
+    "format": "paper",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLIQX0Q_A934KaaZBQ3VhGp7WvU0G30Rjtd7jdPU3oyqz3sAOEC0qs1WBKAiXdvq5cPpIPib1B2CG3c3j_xws1L40WEsKkq2SV0xhTf3e1hNaHk2vj1Ot71jRpHPfikyF_gRfRqx-b5Q8aBUhle32G6RA0aaQRNi7elA8eEvUckFis1Eivg7GH6TIjWJrN/s630/u968.webp",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "vita-universo",
+    "shelf": "personale",
+    "title": {
+      "it": "La vita, l’universo e tutto quanto",
+      "en": "Life, the Universe and Everything"
+    },
+    "author": "Douglas Adams",
+    "pages": 160,
+    "read": 0,
+    "format": "paper",
+    "tag": "sci-fi · Urania 973, 1984",
+    "review": {
+      "it": "Il più caotico dei cinque, con il cricket come minaccia cosmica. Tra una gag e l’altra insegna anche a volare: basta mancare il pavimento.",
+      "en": "The most chaotic of the five, with cricket as a cosmic threat. Between gags it even teaches you to fly: just miss the ground."
+    },
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPxJSoXcTtHLmA96PAaA81ZMUO7Y02MkBWKMqpZCUhhwD2bXUfCKvyePs4W-5pri8iUBmMR9-I0SYeDXHhN45ysIHI6WvAx4TsXi_AOFy8V1y5v8VnyHalg_qL5sKsKbikbYhzdyYnLWjWz_ZqdwjfLeKoymh7SDXpCnLlc8ffcb5iPN7kgEY2Sy8SU7Sg/s630/u973.webp",
+    "color": "#6b4a8a"
+  },
+  {
+    "id": "addio-pesce",
+    "shelf": "personale",
+    "title": {
+      "it": "Addio, e grazie per tutto il pesce",
+      "en": "So Long, and Thanks for All the Fish"
+    },
+    "author": "Douglas Adams",
+    "pages": 142,
+    "read": 0,
+    "format": "paper",
+    "tag": "sci-fi · Urania 1028, 1986",
+    "review": {
+      "it": "Adams rallenta, torna sulla Terra e scrive quasi una storia d’amore. Mi aspettavo i delfini, mi sono affezionato ad Arthur.",
+      "en": "Adams slows down, comes back to Earth and almost writes a love story. I came for the dolphins and grew fond of Arthur."
+    },
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXEOPcVF8mHIwOvsjA6BRjxCZ-1UQyInwmf-2rxiBWRWzDDPQ2zr_xBpGNYDv6w7IHeznK4wPHhStwEr4xsINv8zzOpUZuT7IIAoMn3ISP-66WAp3dJCRPARNPqrXKv8QGd-F2S2IGRW9WJGCjKdMv0kAKirlC5x7jZhdZalZTtfrEQQXA47BtjfyhoQ9V/s630/u1028.webp",
+    "color": "#2f7f86"
+  },
+  {
+    "id": "innocuo",
+    "shelf": "personale",
+    "title": {
+      "it": "Praticamente innocuo",
+      "en": "Mostly Harmless"
+    },
+    "author": "Douglas Adams",
+    "pages": 176,
+    "read": 0,
+    "format": "paper",
+    "tag": "sci-fi · Urania 1209, 1993",
+    "review": {
+      "it": "Il più cupo della saga. Si ride ancora, ma il finale non fa sconti a nessuno.",
+      "en": "The darkest of the saga. Still funny, but the ending lets nobody off."
+    },
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3Di5DB90M4WX-xdvncjRZbRBlZnXf6ELqryORHmqtLRuNgTlXbYENZL0KUA-OKlfOwRMBn3v52Lbo-LRCAVmKovvjM3p6HIEkLRvoTJlRvKQ4K5KQUDIS5JrpturPj9zq2CU-oUxpFJyKOBKb4l8XmThOvpA5aVvQvAWjNnnZxJZpbbQWdTjZDJI0-zdM/s630/u1209.webp",
+    "color": "#4a4f5c"
+  },
+  {
+    "id": "androidi",
+    "shelf": "personale",
+    "title": {
+      "it": "Ma gli androidi sognano pecore elettriche?",
+      "en": "Do Androids Dream of Electric Sheep?"
+    },
+    "author": "Philip K. Dick",
+    "pages": 224,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "sci-fi",
+    "review": {
+      "it": "Molto più del film che ne hanno tratto. La domanda su che cosa sia l’empatia oggi pesa ancora di più.",
+      "en": "Much more than the film it inspired. The question of what empathy is weighs even more today."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51k7B7Cc8+L._SL500_.jpg",
+    "color": "#1f3a5a"
+  },
+  {
+    "id": "macchina",
+    "shelf": "personale",
+    "title": {
+      "it": "La macchina del tempo",
+      "en": "The Time Machine"
+    },
+    "author": "H. G. Wells",
+    "pages": 120,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "sci-fi",
+    "review": {
+      "it": "Più di un secolo e ancora attuale: il viaggio nel tempo serve a parlare di classi sociali.",
+      "en": "Over a century old and still current: time travel is a way to talk about social classes."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61ufXXYHLuL._SL500_.jpg",
+    "color": "#4a5a6a"
+  },
+  {
+    "id": "sandman1",
+    "shelf": "personale",
+    "title": {
+      "it": "The Sandman: Atto I",
+      "en": "The Sandman: Act I"
+    },
+    "author": "Neil Gaiman, Dirk Maggs",
+    "pages": 360,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "audio drama 1",
+    "review": {
+      "it": "Un fumetto trasformato in teatro per le orecchie. Regia e voci reggono il confronto con le tavole.",
+      "en": "A comic turned into theatre for the ears. Direction and voices hold up against the drawn pages."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51ivjTPabqL._SL500_.jpg",
+    "color": "#2a2040"
+  },
+  {
+    "id": "sandman2",
+    "shelf": "personale",
+    "title": {
+      "it": "The Sandman: Atto II",
+      "en": "The Sandman: Act II"
+    },
+    "author": "Neil Gaiman, Dirk Maggs",
+    "pages": 440,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "audio drama 2",
+    "review": {
+      "it": "Dalla Rivoluzione francese a Baghdad, seguendo Sogno. Più ampio del primo atto, e altrettanto curato.",
+      "en": "From the French Revolution to Baghdad, following Dream. Wider than the first act, and just as polished."
+    },
+    "cover": "https://m.media-amazon.com/images/I/5180bPyUmgL._SL500_.jpg",
+    "color": "#2a2040"
+  },
+  {
+    "id": "alliances",
+    "shelf": "personale",
+    "title": {
+      "it": "Un gioco di luce",
+      "en": "A Trick of Light"
+    },
+    "author": "Stan Lee, Kat Rosenfield",
+    "pages": 360,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "Stan Lee’s Alliances",
+    "review": {
+      "it": "Identità online, poteri e mondi costruiti per sé stessi. Si sente la mano di Stan Lee, in versione digitale.",
+      "en": "Online identities, powers and worlds built for oneself. You can feel Stan Lee’s hand, in a digital version."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51UgwlxzXCL._SL500_.jpg",
+    "color": "#1f3a8a"
+  },
+  {
+    "id": "isola",
+    "shelf": "personale",
+    "title": {
+      "it": "L’isola del tesoro",
+      "en": "Treasure Island"
+    },
+    "author": "Robert Louis Stevenson",
+    "pages": 237,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "avventura",
+      "en": "adventure"
+    },
+    "note": {
+      "it": "Il classico che funziona ancora.",
+      "en": "The classic that still works."
+    },
+    "review": {
+      "it": "Long John Silver è uno dei personaggi meglio costruiti della letteratura inglese del ’800.",
+      "en": "Long John Silver is one of the best-built characters in 19th-century English literature."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41gQmWqy+CL._SL500_.jpg",
+    "color": "#6a4a1a"
+  },
+  {
+    "id": "silver",
+    "shelf": "personale",
+    "title": {
+      "it": "La vera storia del pirata Long John Silver",
+      "en": "Long John Silver"
+    },
+    "author": "Björn Larsson",
+    "pages": 520,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "avventura",
+      "en": "adventure"
+    },
+    "note": {
+      "it": "Riscrittura adulta del classico.",
+      "en": "An adult rewriting of the classic."
+    },
+    "review": {
+      "it": "Larsson regala a Silver una voce e una vita prima del galeone. Lettura perfetta dopo Stevenson.",
+      "en": "Larsson gives Silver a voice and a life before the galleon. Perfect reading after Stevenson."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51I2q13PfEL._SL500_.jpg",
+    "color": "#3a2010"
+  },
+  {
+    "id": "moschettieri1",
+    "shelf": "personale",
+    "title": {
+      "it": "I tre moschettieri, parte prima",
+      "en": "The Three Musketeers, part one"
+    },
+    "author": "Alexandre Dumas",
+    "pages": 250,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "I tre moschettieri 1",
+      "en": "The Three Musketeers 1"
+    },
+    "review": {
+      "it": "D’Artagnan arriva a Parigi e in un giorno si procura tre duelli. Uno degli inizi più divertenti che conosca.",
+      "en": "D’Artagnan reaches Paris and gets himself three duels in a day. One of the funniest openings I know."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51Bdw9YhVLL._SL500_.jpg",
+    "color": "#7a1f2a"
+  },
+  {
+    "id": "moschettieri2",
+    "shelf": "personale",
+    "title": {
+      "it": "I tre moschettieri, parte seconda",
+      "en": "The Three Musketeers, part two"
+    },
+    "author": "Alexandre Dumas",
+    "pages": 260,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "I tre moschettieri 2",
+      "en": "The Three Musketeers 2"
+    },
+    "review": {
+      "it": "La corsa per i puntali di diamanti è ritmo puro. Dumas scriveva a puntate, e si sente nel modo migliore.",
+      "en": "The race for the diamond studs is pure rhythm. Dumas wrote in instalments, and it shows in the best way."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51hJwZCj7-L._SL500_.jpg",
+    "color": "#7a1f2a"
+  },
+  {
+    "id": "moschettieri3",
+    "shelf": "personale",
+    "title": {
+      "it": "I tre moschettieri, parte terza",
+      "en": "The Three Musketeers, part three"
+    },
+    "author": "Alexandre Dumas",
+    "pages": 300,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "I tre moschettieri 3",
+      "en": "The Three Musketeers 3"
+    },
+    "review": {
+      "it": "Milady si prende la storia, e il tono si fa scuro. Un’antagonista così ce l’hanno in pochi.",
+      "en": "Milady takes over the story, and the tone turns dark. Few books have an antagonist like her."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51KeLqD-60L._SL500_.jpg",
+    "color": "#7a1f2a"
+  },
+  {
+    "id": "robin",
+    "shelf": "personale",
+    "title": "Robin Hood",
+    "author": "Alexandre Dumas",
+    "pages": 278,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "avventura",
+      "en": "adventure"
+    },
+    "review": {
+      "it": "La leggenda nella versione di Dumas: meno favola, più romanzo d’avventura.",
+      "en": "The legend in Dumas’s version: less fairy tale, more adventure novel."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51kgSaUKKXL._SL500_.jpg",
+    "color": "#4a5a3a"
+  },
+  {
+    "id": "gulliver",
+    "shelf": "personale",
+    "title": {
+      "it": "I viaggi di Gulliver",
+      "en": "Gulliver’s Travels"
+    },
+    "author": "Jonathan Swift",
+    "pages": 278,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "avventura",
+      "en": "adventure"
+    },
+    "review": {
+      "it": "Passa per un libro da ragazzi, ma è una satira feroce. Lilliput è solo l’inizio.",
+      "en": "It passes for a children’s book, but it is a fierce satire. Lilliput is only the beginning."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51fXJcCj6AL._SL500_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "ventimila",
+    "shelf": "personale",
+    "title": {
+      "it": "Ventimila leghe sotto i mari",
+      "en": "Twenty Thousand Leagues Under the Seas"
+    },
+    "author": "Jules Verne",
+    "pages": 406,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "avventura",
+      "en": "adventure"
+    },
+    "review": {
+      "it": "Nemo è il motivo per leggerlo. Le classificazioni dei pesci sono lunghe, il Nautilus le fa perdonare.",
+      "en": "Nemo is the reason to read it. The lists of fish are long, but the Nautilus makes up for them."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61Pw4TYpsiL._SL500_.jpg",
+    "color": "#1f3a5a"
+  },
+  {
+    "id": "giro80",
+    "shelf": "personale",
+    "title": {
+      "it": "Il giro del mondo in ottanta giorni",
+      "en": "Around the World in Eighty Days"
+    },
+    "author": "Jules Verne",
+    "pages": 150,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "avventura",
+      "en": "adventure"
+    },
+    "review": {
+      "it": "Un project plan con vincoli impossibili e un Passepartout che li fa saltare tutti. Divertentissimo.",
+      "en": "A project plan with impossible constraints, and a Passepartout who breaks them all. Great fun."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41TU3GFwjkL._SL500_.jpg",
+    "color": "#a84a2f"
+  },
+  {
+    "id": "centro",
+    "shelf": "personale",
+    "title": {
+      "it": "Viaggio al centro della Terra",
+      "en": "Journey to the Center of the Earth"
+    },
+    "author": "Jules Verne",
+    "pages": 310,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "avventura",
+      "en": "adventure"
+    },
+    "review": {
+      "it": "La scienza è superata, la meraviglia no. Il professor Lidenbrock è testardo quanto basta.",
+      "en": "The science is outdated, the wonder is not. Professor Lidenbrock is just stubborn enough."
+    },
+    "cover": "https://m.media-amazon.com/images/I/618zp2VC-fL._SL500_.jpg",
+    "color": "#5a3a1a"
+  },
+  {
+    "id": "mobydick",
+    "shelf": "personale",
+    "title": {
+      "it": "Moby Dick",
+      "en": "Moby-Dick"
+    },
+    "author": "Herman Melville",
+    "pages": 450,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Una caccia che diventa ossessione. Le digressioni sono tante, ma senza non sarebbe lo stesso libro.",
+      "en": "A hunt that becomes an obsession. The digressions are many, but without them it would not be the same book."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51cIp63mm9L._SL500_.jpg",
+    "color": "#3a4a5a"
+  },
+  {
+    "id": "giungla",
+    "shelf": "personale",
+    "title": {
+      "it": "Il libro della giungla",
+      "en": "The Jungle Book"
+    },
+    "author": "Rudyard Kipling",
+    "pages": 180,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Più duro e più bello del cartone. La Legge della giungla è un sistema di regole che funziona.",
+      "en": "Harsher and more beautiful than the cartoon. The Law of the Jungle is a system of rules that works."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61l+ZfKDMGL._SL500_.jpg",
+    "color": "#1a3a2a"
+  },
+  {
+    "id": "lupin",
+    "shelf": "personale",
+    "title": {
+      "it": "Arsène Lupin, ladro gentiluomo",
+      "en": "Arsène Lupin, Gentleman Burglar"
+    },
+    "author": "Maurice Leblanc",
+    "pages": 229,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "giallo",
+      "en": "crime"
+    },
+    "review": {
+      "it": "Racconti brevi, eleganti, con il ladro sempre un passo avanti a tutti. Anche a chi legge.",
+      "en": "Short, elegant stories, with the thief always one step ahead of everyone. The reader included."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51I2WUwuo+L._SL500_.jpg",
+    "color": "#1a1a1a"
+  },
+  {
+    "id": "frankenstein",
+    "shelf": "personale",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "pages": 240,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Il vero tema è la responsabilità di chi crea. Andrebbe letto prima di mettere qualsiasi cosa in produzione.",
+      "en": "The real theme is the responsibility of the creator. It should be read before shipping anything to production."
+    },
+    "cover": "https://m.media-amazon.com/images/I/413tOTKANlL._SL500_.jpg",
+    "color": "#3a3a3a"
+  },
+  {
+    "id": "dorian",
+    "shelf": "personale",
+    "title": {
+      "it": "Il ritratto di Dorian Gray",
+      "en": "The Picture of Dorian Gray"
+    },
+    "author": "Oscar Wilde",
+    "pages": 246,
+    "read": 0,
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Uno dei classici che mi sono piaciuti di più. Le battute di Lord Henry sono brillanti e velenose, e il quadro in soffitta resta l’immagine migliore di un conto che prima o poi arriva.",
+      "en": "One of the classics I have enjoyed the most. Lord Henry’s lines are brilliant and poisonous, and the picture in the attic is still the best image of a bill that comes due sooner or later."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8807900580.01._SCLZZZZZZZ_.jpg",
+    "color": "#6b3f1d"
+  },
+  {
+    "id": "notredame",
+    "shelf": "personale",
+    "title": {
+      "it": "Notre-Dame de Paris",
+      "en": "The Hunchback of Notre-Dame"
+    },
+    "author": "Victor Hugo",
+    "pages": 442,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "La cattedrale è la protagonista, le persone le girano attorno. Hugo si prende i suoi tempi e fa bene.",
+      "en": "The cathedral is the lead, and people revolve around it. Hugo takes his time, and rightly so."
+    },
+    "cover": "https://m.media-amazon.com/images/I/516L7R7xqKL._SL500_.jpg",
+    "color": "#5a4a3a"
+  },
+  {
+    "id": "natale",
+    "shelf": "personale",
+    "title": {
+      "it": "Canto di Natale",
+      "en": "A Christmas Carol"
+    },
+    "author": "Charles Dickens",
+    "pages": 114,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Breve e perfetto nella struttura. Si sa come finisce, e funziona lo stesso ogni volta.",
+      "en": "Short and perfectly structured. You know how it ends, and it works every time."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61NHLDZ4B9L._SL500_.jpg",
+    "color": "#7a1f2a"
+  },
+  {
+    "id": "oz",
+    "shelf": "personale",
+    "title": {
+      "it": "Il meraviglioso mago di Oz",
+      "en": "The Wonderful Wizard of Oz"
+    },
+    "author": "L. Frank Baum",
+    "pages": 159,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Tutti cercano qualcosa che hanno già. Semplice, ma non banale.",
+      "en": "Everyone is looking for something they already have. Simple, but not trivial."
+    },
+    "cover": "https://m.media-amazon.com/images/I/61SQUBJtHbL._SL500_.jpg",
+    "color": "#2f6b4a"
+  },
+  {
+    "id": "poppins",
+    "shelf": "personale",
+    "title": "Mary Poppins",
+    "author": "P. L. Travers",
+    "pages": 206,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Molto più spigolosa di quella del film, e proprio per questo più interessante.",
+      "en": "Much spikier than the one in the film, and more interesting for that very reason."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51LbqMM92jL._SL500_.jpg",
+    "color": "#1f3a5a"
+  },
+  {
+    "id": "principe",
+    "shelf": "personale",
+    "title": {
+      "it": "Il piccolo principe",
+      "en": "The Little Prince"
+    },
+    "author": "Antoine de Saint-Exupéry",
+    "pages": 60,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Cambia insieme a chi lo legge. La volpe ha ragione su quasi tutto.",
+      "en": "It changes along with its reader. The fox is right about almost everything."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51nsMn-j-eL._SL500_.jpg",
+    "color": "#c79428"
+  },
+  {
+    "id": "ickabog",
+    "shelf": "personale",
+    "title": {
+      "it": "L’Ickabog",
+      "en": "The Ickabog"
+    },
+    "author": "J. K. Rowling",
+    "pages": 304,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "fiaba",
+      "en": "fairy tale"
+    },
+    "review": {
+      "it": "Una fiaba su come una bugia diventa un sistema di potere. Più politica di quanto sembri.",
+      "en": "A fairy tale about how a lie becomes a system of power. More political than it looks."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51zTdc5zvOL._SL500_.jpg",
+    "color": "#4a5a3a"
+  },
+  {
+    "id": "fattoria",
+    "shelf": "personale",
+    "title": {
+      "it": "La fattoria degli animali",
+      "en": "Animal Farm"
+    },
+    "author": "George Orwell",
+    "pages": 128,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "Poche pagine per spiegare come si corrompe una rivoluzione. Nessuna parola di troppo.",
+      "en": "A few pages to explain how a revolution gets corrupted. Not one word too many."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41tcZTAnRWL._SL500_.jpg",
+    "color": "#7a3a3a"
+  },
+  {
+    "id": "siepe",
+    "shelf": "personale",
+    "title": {
+      "it": "Il buio oltre la siepe",
+      "en": "To Kill a Mockingbird"
+    },
+    "author": "Harper Lee",
+    "pages": 320,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "classico",
+      "en": "classic"
+    },
+    "review": {
+      "it": "L’ingiustizia vista da una bambina, senza prediche. Atticus è il tipo di integrità a cui guardare.",
+      "en": "Injustice seen by a child, with no preaching. Atticus is the kind of integrity to look up to."
+    },
+    "cover": "https://m.media-amazon.com/images/I/517rIxDqo1L._SL500_.jpg",
+    "color": "#5a3a1a"
+  },
+  {
+    "id": "cecita",
+    "shelf": "personale",
+    "title": {
+      "it": "Cecità",
+      "en": "Blindness"
+    },
+    "author": "José Saramago",
+    "pages": 288,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Basta togliere una cosa sola perché la società crolli. Duro, a tratti difficile da reggere, enorme.",
+      "en": "Take away just one thing and society collapses. Harsh, at times hard to bear, immense."
+    },
+    "cover": "https://m.media-amazon.com/images/I/518F7DuIIKL._SL500_.jpg",
+    "color": "#4a4a4a"
+  },
+  {
+    "id": "strada",
+    "shelf": "personale",
+    "title": {
+      "it": "La strada",
+      "en": "The Road"
+    },
+    "author": "Cormac McCarthy",
+    "pages": 256,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Un padre, un figlio e la cenere. Scrittura ridotta all’osso, e proprio per questo devastante.",
+      "en": "A father, a son and the ash. Writing cut to the bone, and devastating for that very reason."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41Q0lIgbfnL._SL500_.jpg",
+    "color": "#2a2a2a"
+  },
+  {
+    "id": "kerouac",
+    "shelf": "personale",
+    "title": {
+      "it": "Sulla strada",
+      "en": "On the Road"
+    },
+    "author": "Jack Kerouac",
+    "pages": 310,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Conta il movimento, non la meta. A volte irrita, ma l’energia della scrittura trascina.",
+      "en": "What matters is the movement, not the destination. It can be irritating, but the energy of the writing carries you."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51LaupDgedL._SL500_.jpg",
+    "color": "#a8662f"
+  },
+  {
+    "id": "pirandello",
+    "shelf": "personale",
+    "title": {
+      "it": "Uno, nessuno e centomila",
+      "en": "One, No One and One Hundred Thousand"
+    },
+    "author": "Luigi Pirandello",
+    "pages": 200,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Tutto parte da un naso che pende a destra. Ognuno ha una versione diversa di noi, e nessuna è quella giusta.",
+      "en": "It all starts with a nose that leans to the right. Everyone has a different version of us, and none is the right one."
+    },
+    "cover": "https://m.media-amazon.com/images/I/4148FLFu2lL._SL500_.jpg",
+    "color": "#3a2010"
+  },
+  {
+    "id": "spiriti",
+    "shelf": "personale",
+    "title": {
+      "it": "La casa degli spiriti",
+      "en": "The House of the Spirits"
+    },
+    "author": "Isabel Allende",
+    "pages": 570,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Quattro generazioni, il Cile e i fantasmi trattati come persone di famiglia. Una saga che scorre.",
+      "en": "Four generations, Chile, and ghosts treated as relatives. A saga that flows."
+    },
+    "cover": "https://m.media-amazon.com/images/I/516FpremcmL._SL500_.jpg",
+    "color": "#5a3a5a"
+  },
+  {
+    "id": "trepiani",
+    "shelf": "personale",
+    "title": {
+      "it": "Tre piani",
+      "en": "Three Floors Up"
+    },
+    "author": "Eshkol Nevo",
+    "pages": 260,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Tre confessioni, una per piano. Ogni narratore si giustifica, e sta a noi decidere se credergli.",
+      "en": "Three confessions, one per floor. Each narrator makes excuses, and it is up to us whether to believe them."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51BMdin1jiL._SL500_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "fame",
+    "shelf": "personale",
+    "title": "Fame d’aria",
+    "author": "Daniele Mencarelli",
+    "pages": 110,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Un padre, un figlio e un’auto ferma in un paese sperduto. Racconta la fatica senza addolcirla.",
+      "en": "A father, a son and a car broken down in a remote village. It tells of exhaustion without sweetening it."
+    },
+    "cover": "https://m.media-amazon.com/images/I/516DK4bBPNL._SL500_.jpg",
+    "color": "#4a5a6a"
+  },
+  {
+    "id": "berlino",
+    "shelf": "personale",
+    "title": {
+      "it": "Noi, i ragazzi dello zoo di Berlino",
+      "en": "Christiane F."
+    },
+    "author": "Christiane F.",
+    "pages": 390,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "testimonianza",
+      "en": "memoir"
+    },
+    "review": {
+      "it": "Una testimonianza senza filtri e senza morale. Fa male, ed è giusto così.",
+      "en": "A testimony with no filters and no moral. It hurts, and rightly so."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41PdF01mY-L._SL500_.jpg",
+    "color": "#1a1a1a"
+  },
+  {
+    "id": "trainspotting",
+    "shelf": "personale",
+    "title": "Trainspotting",
+    "author": "Irvine Welsh",
+    "pages": 352,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "romanzo",
+      "en": "novel"
+    },
+    "review": {
+      "it": "Sporco, cattivo, spesso comico. Le voci dei personaggi sono così forti che sembra di averli accanto.",
+      "en": "Dirty, mean, often funny. The characters’ voices are so strong they seem to be sitting next to you."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51+OrTla6JL._SL500_.jpg",
+    "color": "#a84a2f"
+  },
+  {
+    "id": "bukowski",
+    "shelf": "personale",
+    "title": {
+      "it": "Taccuino di un vecchio sporcaccione",
+      "en": "Notes of a Dirty Old Man"
+    },
+    "author": "Charles Bukowski",
+    "pages": 255,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "racconti",
+      "en": "short stories"
+    },
+    "review": {
+      "it": "Cavalli, sbornie e bar. Va preso a piccole dosi, ma sotto la crudezza c’è molta ironia.",
+      "en": "Horses, hangovers and bars. Best in small doses, but there is a lot of irony under the rawness."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51rmifqEZpL._SL500_.jpg",
+    "color": "#5a4a3a"
+  },
+  {
+    "id": "bobbycosa",
+    "shelf": "personale",
+    "title": "La Bobbycosa",
+    "author": "Yuri Storasi",
+    "pages": 50,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "horror",
+    "review": {
+      "it": "Un inizio che inquieta subito, con un ragazzino, una frusta e un uomo in catene. Disturbante nel modo giusto.",
+      "en": "An opening that unsettles at once, with a boy, a whip and a man in chains. Disturbing in the right way."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51lg2O4waUL._SL500_.jpg",
+    "color": "#3a1a1a"
+  },
+  {
+    "id": "tacchini",
+    "shelf": "personale",
+    "title": "I tacchini non ringraziano",
+    "author": "Andrea Camilleri",
+    "pages": 60,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "racconti",
+      "en": "short stories"
+    },
+    "review": {
+      "it": "Gli animali di una vita, raccontati con affetto e ironia. Camilleri qui è in stato di grazia.",
+      "en": "The animals of a lifetime, told with affection and irony. Camilleri at his most graceful."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51LDFgob28L._SL500_.jpg",
+    "color": "#7a5a2a"
+  },
+  {
+    "id": "felicita",
+    "shelf": "personale",
+    "title": {
+      "it": "Momenti di trascurabile felicità",
+      "en": "Moments of Trifling Happiness"
+    },
+    "author": "Francesco Piccolo",
+    "pages": 134,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "racconti",
+      "en": "short pieces"
+    },
+    "review": {
+      "it": "Un elenco di piccole gioie quotidiane, alcune inconfessabili. Ci si riconosce di continuo.",
+      "en": "A list of small everyday joys, some of them unmentionable. You keep recognising yourself."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51P1a+H8sHL._SL500_.jpg",
+    "color": "#c79428"
+  },
+  {
+    "id": "staizitta",
+    "shelf": "personale",
+    "title": "Stai zitta",
+    "author": "Michela Murgia",
+    "pages": 80,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "saggio",
+      "en": "essay"
+    },
+    "review": {
+      "it": "Nove frasi sentite mille volte, smontate una per una. Dopo, si fa più attenzione alle parole.",
+      "en": "Nine sentences heard a thousand times, taken apart one by one. Afterwards you pay more attention to words."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41JgzolvApL._SL500_.jpg",
+    "color": "#a3201a"
+  },
+  {
+    "id": "allblacks",
+    "shelf": "personale",
+    "title": {
+      "it": "Niente teste di cazzo",
+      "en": "Legacy"
+    },
+    "author": "James Kerr",
+    "pages": 216,
+    "read": 0,
+    "format": "audiobook",
+    "tag": "leadership",
+    "review": {
+      "it": "La cultura degli All Blacks: anche i campioni puliscono lo spogliatoio. Da ex rugbista e tech leader, lo sento vicino.",
+      "en": "The culture of the All Blacks: even champions sweep the shed. With rugby behind me and a tech leader role, it feels close."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51rkjbEi8sL._SL500_.jpg",
+    "color": "#1a1a1a"
+  },
+  {
+    "id": "carnegie",
+    "shelf": "personale",
+    "title": {
+      "it": "Come trattare gli altri e farseli amici",
+      "en": "How to Win Friends and Influence People"
+    },
+    "author": "Dale Carnegie",
+    "pages": 283,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "crescita personale",
+      "en": "self-help"
+    },
+    "review": {
+      "it": "Consigli semplici, quasi ovvi, che quasi nessuno applica. Ascoltare davvero resta il più utile.",
+      "en": "Simple, almost obvious advice that hardly anyone follows. Really listening is still the most useful one."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51bz0uDToqL._SL500_.jpg",
+    "color": "#1f3a8a"
+  },
+  {
+    "id": "suntzu",
+    "shelf": "personale",
+    "title": {
+      "it": "L’arte della guerra",
+      "en": "The Art of War"
+    },
+    "author": "Sun Tzu",
+    "pages": 92,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "strategia",
+      "en": "strategy"
+    },
+    "review": {
+      "it": "La battaglia migliore è quella che non serve combattere. Vale anche per molte riunioni.",
+      "en": "The best battle is the one you do not need to fight. It holds for many meetings too."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51JeSBq1IdL._SL500_.jpg",
+    "color": "#7a1f2a"
+  },
+  {
+    "id": "genitori",
+    "shelf": "personale",
+    "title": "Tu non sei i tuoi genitori",
+    "author": "Maria Beatrice Alonzi",
+    "pages": 160,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "crescita personale",
+      "en": "self-help"
+    },
+    "review": {
+      "it": "Diretto, a volte scomodo. Aiuta a distinguere ciò che scegliamo da ciò che abbiamo ereditato.",
+      "en": "Direct, at times uncomfortable. It helps tell what we choose from what we inherited."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41VLeQlpKzL._SL500_.jpg",
+    "color": "#4a5a6a"
+  },
+  {
+    "id": "zen",
+    "shelf": "personale",
+    "title": {
+      "it": "Lo Zen e l’arte della felicità",
+      "en": "Zen and the Art of Happiness"
+    },
+    "author": "Chris Prentiss",
+    "pages": 152,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "crescita personale",
+      "en": "self-help"
+    },
+    "review": {
+      "it": "Un’idea sola, ripetuta bene: conta come rispondi a ciò che accade. Non tutto convince, ma quella resta.",
+      "en": "A single idea, well repeated: what matters is how you respond to what happens. Not all of it convinces, but that one stays."
+    },
+    "cover": "https://m.media-amazon.com/images/I/41NAKv-JLuL._SL500_.jpg",
+    "color": "#2f6b4a"
+  },
+  {
+    "id": "dhammapada",
+    "shelf": "personale",
+    "title": {
+      "it": "Dhammapada, la via del Buddha",
+      "en": "The Dhammapada"
+    },
+    "author": {
+      "it": "Anonimo",
+      "en": "Anonymous"
+    },
+    "pages": 90,
+    "read": 0,
+    "format": "audiobook",
+    "tag": {
+      "it": "spiritualità",
+      "en": "spirituality"
+    },
+    "review": {
+      "it": "Versi brevi da prendere uno alla volta. Più un testo da riaprire che da finire.",
+      "en": "Short verses to take one at a time. More a text to reopen than to finish."
+    },
+    "cover": "https://m.media-amazon.com/images/I/51aRgxQgUIL._SL500_.jpg",
+    "color": "#9a6a1a"
+  },
+  {
+    "id": "mente",
+    "shelf": "personale",
+    "title": {
+      "it": "Come creare una mente",
+      "en": "How to Create a Mind"
+    },
+    "author": "Ray Kurzweil",
+    "pages": 304,
+    "read": 0,
+    "format": "paper",
+    "tag": "AI",
+    "review": {
+      "it": "La neocorteccia come una gerarchia di pattern recognizer: un’idea semplice, spinta fino in fondo. Non tutto convince, ma cambia il modo di guardare una rete neurale.",
+      "en": "The neocortex as a hierarchy of pattern recognizers: a simple idea, pushed all the way. Not all of it convinces, but it changes how you look at a neural network."
+    },
+    "cover": "https://m.media-amazon.com/images/P/883878857X.01._SCLZZZZZZZ_.jpg",
+    "color": "#b5321f"
+  },
+  {
+    "id": "singolarita",
+    "shelf": "personale",
+    "title": {
+      "it": "La singolarità è vicina",
+      "en": "The Singularity Is Near"
+    },
+    "author": "Ray Kurzweil",
+    "read": 0,
+    "format": "paper",
+    "tag": "AI",
+    "review": {
+      "it": "Curve esponenziali ovunque e un ottimismo quasi testardo. Sulle date si può discutere, sulla direzione molto meno.",
+      "en": "Exponential curves everywhere and an almost stubborn optimism. The dates are debatable, the direction much less so."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8850337426.01._SCLZZZZZZZ_.jpg",
+    "color": "#0f6b4f"
+  },
+  {
+    "id": "computer-cervello",
+    "shelf": "personale",
+    "title": {
+      "it": "Computer e cervello",
+      "en": "The Computer and the Brain"
+    },
+    "author": "John von Neumann",
+    "pages": 144,
+    "read": 0,
+    "format": "paper",
+    "tag": {
+      "it": "informatica",
+      "en": "computer science"
+    },
+    "review": {
+      "it": "Poche pagine, rimaste incompiute, e dentro c’è già il confronto giusto: precisione contro parallelismo, digitale contro analogico. Impressionante pensare che è degli anni Cinquanta.",
+      "en": "A short, unfinished book that already draws the right comparison: precision against parallelism, digital against analog. Striking to think it dates from the 1950s."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8842830585.01._SCLZZZZZZZ_.jpg",
+    "color": "#8e2a2a"
+  },
+  {
+    "id": "fretboard-logic",
+    "shelf": "personale",
+    "title": "Fretboard Logic SE",
+    "author": "Bill Edwards",
+    "pages": 120,
+    "read": 0,
+    "format": "paper",
+    "tag": {
+      "it": "chitarra",
+      "en": "guitar"
+    },
+    "note": {
+      "it": "La fretboard è un sistema operativo, le canzoni sono il software.",
+      "en": "The fretboard is an operating system, songs are the software."
+    },
+    "review": {
+      "it": "Il libro che mi ha fatto vedere la chitarra da developer. L’accordatura è il sistema operativo: decide come sono organizzate le note e mette a disposizione cinque forme, sempre le stesse, che si ripetono lungo tutta la fretboard. Accordi, scale e arpeggi sono i pattern costruiti sopra, pezzi riutilizzabili con cui si scrive il software, cioè le canzoni. Da lì smetti di imparare a memoria posizioni e inizi a comporre.",
+      "en": "The book that made me see the guitar as a developer. The tuning is the operating system: it decides how notes are laid out and exposes five shapes, always the same ones, repeating along the whole fretboard. Chords, scales and arpeggios are the patterns built on top, reusable parts for writing the software, meaning the songs. From there you stop memorising positions and start composing."
+    },
+    "cover": "/covers/fretboard-logic.jpg",
+    "color": "#1d2a55"
+  },
+  {
+    "id": "aieng",
+    "shelf": "professionale",
+    "title": "AI Engineering",
+    "author": "Chip Huyen",
+    "pages": 534,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Sistemi LLM in produzione: evaluation, costi, guardrails.",
+      "en": "LLM systems in production: evaluation, costs, guardrails."
+    },
+    "review": {
+      "it": "Il libro che mi mancava per smettere di considerare gli LLM una scatola magica. I capitoli su evaluation e costi sono oro.",
+      "en": "The book I needed to stop treating LLMs as a magic box. The chapters on evaluation and costs are gold."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1098166302.01._SCLZZZZZZZ_.jpg",
+    "color": "#1f3a8a"
+  },
+  {
+    "id": "staff",
+    "shelf": "professionale",
+    "title": "The Staff Engineer’s Path",
+    "author": "Tanya Reilly",
+    "pages": 250,
+    "read": 1,
+    "note": {
+      "it": "Da senior a staff: ambito tecnico e politico.",
+      "en": "From senior to staff: technical and political scope."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1098118731.01._SCLZZZZZZZ_.jpg",
+    "color": "#2c6b8f"
+  },
+  {
+    "id": "lddd",
+    "shelf": "professionale",
+    "title": "Learning Domain-Driven Design",
+    "author": "Vladik Khononov",
+    "pages": 342,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "DDD moderno, asciutto, applicabile.",
+      "en": "Modern DDD, lean and applicable."
+    },
+    "review": {
+      "it": "Versione contemporanea del Blue Book di Evans, senza lo zucchero accademico. La parte sui bounded context è la più lucida che ho letto.",
+      "en": "A contemporary take on Evans’ Blue Book, without the academic sugar. The part on bounded contexts is the clearest I have read."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1098100131.01._SCLZZZZZZZ_.jpg",
+    "color": "#a84a2f"
+  },
+  {
+    "id": "cleancode",
+    "shelf": "professionale",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "pages": 431,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Discusso, citato, comunque utile come prima palestra.",
+      "en": "Debated, quoted, still useful as a first training ground."
+    },
+    "review": {
+      "it": "Da leggere e poi mettere in discussione. Il valore non sta nelle regole ma nel ragionare sull’estetica del codice.",
+      "en": "Read it, then question it. The value is not in the rules but in thinking about the aesthetics of code."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0132350882.01._SCLZZZZZZZ_.jpg",
+    "color": "#1a1a1a"
+  },
+  {
+    "id": "cleanarch",
+    "shelf": "professionale",
+    "title": "Clean Architecture",
+    "author": "Robert C. Martin",
+    "pages": 432,
+    "read": 0,
+    "format": "paper",
+    "note": "Boundaries, dependencies, layers.",
+    "review": {
+      "it": "Mi è piaciuto più di Clean Code. La parte sulle dependencies mi è tornata utile in mille refactoring.",
+      "en": "I liked it more than Clean Code. The part on dependencies has helped me in countless refactorings."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0134494164.01._SCLZZZZZZZ_.jpg",
+    "color": "#3a3a3a"
+  },
+  {
+    "id": "ddia",
+    "shelf": "professionale",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "pages": 624,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Indispensabile.",
+      "en": "Indispensable."
+    },
+    "review": {
+      "it": "Il libro che cito più spesso. Storage, replication e consistency spiegati con un livello di chiarezza raro.",
+      "en": "The book I quote most often. Storage, replication and consistency explained with rare clarity."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1449373321.01._SCLZZZZZZZ_.jpg",
+    "color": "#5a3a1a"
+  },
+  {
+    "id": "awsdev",
+    "shelf": "professionale",
+    "title": "AWS Certified Developer Official Study Guide",
+    "author": "Nick Alteen",
+    "pages": 504,
+    "read": 0,
+    "format": "paper",
+    "tag": {
+      "it": "certificazione",
+      "en": "certification"
+    },
+    "note": {
+      "it": "Conseguito.",
+      "en": "Achieved."
+    },
+    "review": {
+      "it": "Più operativo che concettuale. Utile per fissare i nomi dei servizi e i pattern minimi.",
+      "en": "More operational than conceptual. Useful to fix service names and the basic patterns."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1119508193.01._SCLZZZZZZZ_.jpg",
+    "color": "#c79428"
+  },
+  {
+    "id": "building-microservices",
+    "shelf": "professionale",
+    "title": "Building Microservices",
+    "author": "Sam Newman",
+    "pages": 612,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Seconda edizione: come dividere un sistema in microservices, farli comunicare e portarli in produzione.",
+      "en": "Second edition: how to split a system into microservices, make them talk and run them in production."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1492034029.01._SCLZZZZZZZ_.jpg",
+    "color": "#b8462f"
+  },
+  {
+    "id": "production-ready-microservices",
+    "shelf": "professionale",
+    "title": "Production-Ready Microservices",
+    "author": "Susan J. Fowler",
+    "pages": 172,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Gli standard che rendono un microservice affidabile: stability, scalability, monitoring, documentazione.",
+      "en": "The standards that make a microservice reliable: stability, scalability, monitoring, documentation."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1491965975.01._SCLZZZZZZZ_.jpg",
+    "color": "#5b2a7a"
+  },
+  {
+    "id": "microservices-up-and-running",
+    "shelf": "professionale",
+    "title": "Microservices: Up and Running",
+    "author": "Ronnie Mitra, Irakli Nadareishvili",
+    "pages": 316,
+    "read": 0,
+    "note": {
+      "it": "Una guida passo per passo alla prima architettura a microservices: operating model, service design, infrastruttura e deploy su AWS.",
+      "en": "A step-by-step guide to a first microservices architecture: operating model, service design, infrastructure and deployment on AWS."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1492075450.01._SCLZZZZZZZ_.jpg",
+    "color": "#1c6f8c"
+  },
+  {
+    "id": "pragmatic-programmer",
+    "shelf": "professionale",
+    "title": "The Pragmatic Programmer",
+    "author": "David Thomas, Andrew Hunt",
+    "pages": 352,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Edizione del ventesimo anniversario: DRY, orthogonality, tracer bullets e cura del mestiere.",
+      "en": "20th anniversary edition: DRY, orthogonality, tracer bullets and care for the craft."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0135957052.01._SCLZZZZZZZ_.jpg",
+    "color": "#6b5442"
+  },
+  {
+    "id": "goos",
+    "shelf": "professionale",
+    "title": "Growing Object-Oriented Software, Guided by Tests",
+    "author": "Steve Freeman, Nat Pryce",
+    "pages": 358,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "TDD dall’esterno verso l’interno: acceptance test, mock objects e design che emerge dai test.",
+      "en": "Outside-in TDD: acceptance tests, mock objects and design that emerges from the tests."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0321503627.01._SCLZZZZZZZ_.jpg",
+    "color": "#1f2a33"
+  },
+  {
+    "id": "clean-coder",
+    "shelf": "professionale",
+    "title": "The Clean Coder",
+    "author": "Robert C. Martin",
+    "pages": 256,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Un codice di condotta: stime, impegni, saper dire di no.",
+      "en": "A code of conduct: estimates, commitments, knowing how to say no."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0137081073.01._SCLZZZZZZZ_.jpg",
+    "color": "#4a2f6b"
+  },
+  {
+    "id": "go",
+    "shelf": "professionale",
+    "title": "The Go Programming Language",
+    "author": "Alan A. A. Donovan, Brian W. Kernighan",
+    "pages": 380,
+    "read": 2,
+    "format": "paper",
+    "note": {
+      "it": "Il linguaggio Go dalle basi a goroutine, channel, testing e reflection.",
+      "en": "The Go language from the basics to goroutines, channels, testing and reflection."
+    },
+    "cover": "https://m.media-amazon.com/images/P/0134190440.01._SCLZZZZZZZ_.jpg",
+    "color": "#2f8fc4"
+  },
+  {
+    "id": "fundamentals-data-engineering",
+    "shelf": "professionale",
+    "title": "Fundamentals of Data Engineering",
+    "author": "Joe Reis, Matt Housley",
+    "pages": 450,
+    "read": 0,
+    "note": {
+      "it": "Il ciclo di vita del data engineering: generation, storage, ingestion, transformation, serving.",
+      "en": "The data engineering lifecycle: generation, storage, ingestion, transformation, serving."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1098108302.01._SCLZZZZZZZ_.jpg",
+    "color": "#a5532a"
+  },
+  {
+    "id": "rest-api-design-rulebook",
+    "shelf": "professionale",
+    "title": "REST API Design Rulebook",
+    "author": "Mark Massé",
+    "pages": 112,
+    "read": 0,
+    "note": {
+      "it": "Regole concrete per progettare REST API coerenti: URI, metodi HTTP, metadata, rappresentazioni.",
+      "en": "Concrete rules to design consistent REST APIs: URIs, HTTP methods, metadata, representations."
+    },
+    "cover": "https://m.media-amazon.com/images/P/B005XE5A7Q.01._SCLZZZZZZZ_.jpg",
+    "color": "#1a9a94"
+  },
+  {
+    "id": "building-software-platforms",
+    "shelf": "professionale",
+    "title": "Building Software Platforms",
+    "author": "Pablo Bermejo",
+    "pages": 253,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Dalla migrazione in cloud a una piattaforma SaaS su AWS.",
+      "en": "From cloud migration to a SaaS platform on AWS."
+    },
+    "cover": "https://m.media-amazon.com/images/P/B09L56CZKD.01._SCLZZZZZZZ_.jpg",
+    "color": "#24282b"
+  },
+  {
+    "id": "applied-cryptography",
+    "shelf": "professionale",
+    "title": "Applied Cryptography",
+    "author": "Bruce Schneier",
+    "pages": 784,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Protocolli, algoritmi e codice sorgente in C. Edizione del ventesimo anniversario.",
+      "en": "Protocols, algorithms and source code in C. 20th anniversary edition."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1119096723.01._SCLZZZZZZZ_.jpg",
+    "color": "#7a1f24"
+  },
+  {
+    "id": "crittografia-reti",
+    "shelf": "professionale",
+    "title": {
+      "it": "Crittografia e sicurezza delle reti",
+      "en": "Cryptography and Network Security"
+    },
+    "author": "William Stallings",
+    "pages": 694,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Dai cifrari classici alla crittografia a chiave pubblica, fino ai protocolli di sicurezza in rete.",
+      "en": "From classical ciphers to public-key cryptography and network security protocols."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8838663777.01._SCLZZZZZZZ_.jpg",
+    "color": "#c2571f"
+  },
+  {
+    "id": "vehicles-security",
+    "shelf": "professionale",
+    "title": "Information Security of Intelligent Vehicles Communication",
+    "author": "Madhusudan Singh",
+    "pages": 245,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "La sicurezza delle comunicazioni tra veicoli intelligenti: minacce, trust e possibili soluzioni.",
+      "en": "Security of the communication between intelligent vehicles: threats, trust and possible solutions."
+    },
+    "cover": "https://m.media-amazon.com/images/P/9811622167.01._SCLZZZZZZZ_.jpg",
+    "color": "#c23b2e"
+  },
+  {
+    "id": "intelligenza-artificiale",
+    "shelf": "professionale",
+    "title": {
+      "it": "Intelligenza artificiale. Un approccio moderno, vol. 1",
+      "en": "Artificial Intelligence: A Modern Approach, vol. 1"
+    },
+    "author": "Stuart Russell, Peter Norvig",
+    "pages": 704,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Agenti, ricerca, logica, pianificazione e incertezza. Terza edizione.",
+      "en": "Agents, search, logic, planning and uncertainty. Third edition."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8871925939.01._SCLZZZZZZZ_.jpg",
+    "color": "#c47a2c"
+  },
+  {
+    "id": "reti-neurali",
+    "shelf": "professionale",
+    "title": {
+      "it": "Reti neurali e neurofuzzy",
+      "en": "Neural Networks and Neuro-Fuzzy"
+    },
+    "author": "Marco Buttolo",
+    "pages": 136,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Reti neurali e fuzzy logic, con esempi pratici e librerie open source.",
+      "en": "Neural networks and fuzzy logic, with practical examples and open source libraries."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8897599583.01._SCLZZZZZZZ_.jpg",
+    "color": "#2d5fa8"
+  },
+  {
+    "id": "hci",
+    "shelf": "professionale",
+    "title": "Human-Computer Interaction",
+    "author": "Luciano Gamberini, Luca Chittaro, Fabio Paternò",
+    "pages": 336,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "I fondamenti dell’interazione tra persone e computer: usabilità, progettazione, evaluation.",
+      "en": "The foundations of human-computer interaction: usability, design, evaluation."
+    },
+    "color": "#1f4fa3"
+  },
+  {
+    "id": "cpp",
+    "shelf": "professionale",
+    "title": {
+      "it": "C++. Linguaggio, libreria standard, principi di programmazione",
+      "en": "The C++ Programming Language"
+    },
+    "author": "Bjarne Stroustrup",
+    "pages": 1257,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Quarta edizione: il C++11 raccontato da chi ha creato il linguaggio.",
+      "en": "Fourth edition: C++11 told by the creator of the language."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8865184485.01._SCLZZZZZZZ_.jpg",
+    "color": "#1b2147"
+  },
+  {
+    "id": "java",
+    "shelf": "professionale",
+    "title": {
+      "it": "Java. La guida completa",
+      "en": "Java: The Complete Reference"
+    },
+    "author": "Herbert Schildt",
+    "pages": 1166,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Ottava edizione, aggiornata a Java SE 7.",
+      "en": "Eighth edition, updated to Java SE 7."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8838667667.01._SCLZZZZZZZ_.jpg",
+    "color": "#5d7fa3"
+  },
+  {
+    "id": "imparare-python",
+    "shelf": "professionale",
+    "title": {
+      "it": "Imparare Python",
+      "en": "Learning Python"
+    },
+    "author": "Mark Lutz",
+    "pages": 1100,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Quarta edizione: Python 2.6 e 3, dai tipi di base a classi e decorator.",
+      "en": "Fourth edition: Python 2.6 and 3, from core types to classes and decorators."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8848125956.01._SCLZZZZZZZ_.jpg",
+    "color": "#23307a"
+  },
+  {
+    "id": "csharp",
+    "shelf": "professionale",
+    "title": {
+      "it": "Programmare con C# 5. Guida completa",
+      "en": "Programming with C# 5"
+    },
+    "author": "Antonio Pelleriti",
+    "pages": 783,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Dalla sintassi alla programmazione asincrona, fino alle app per Windows e web.",
+      "en": "From the syntax to asynchronous programming, up to Windows and web apps."
+    },
+    "cover": "https://m.media-amazon.com/images/P/B00L990DGC.01._SCLZZZZZZZ_.jpg",
+    "color": "#3f86c8"
+  },
+  {
+    "id": "php6",
+    "shelf": "professionale",
+    "title": {
+      "it": "PHP 6. Guida per lo sviluppatore",
+      "en": "Professional PHP6"
+    },
+    "author": "Ed Lecky-Thompson, Steven D. Nowicki, Thomas Myer",
+    "pages": 656,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "La versione di PHP mai uscita: object-oriented, design pattern e architettura di applicazioni web.",
+      "en": "The PHP version that never shipped: object-oriented code, design patterns and web application architecture."
+    },
+    "cover": "https://m.media-amazon.com/images/P/8820343592.01._SCLZZZZZZZ_.jpg",
+    "color": "#b01c22"
+  },
+  {
+    "id": "gnu-linux",
+    "shelf": "professionale",
+    "title": {
+      "it": "Amministrare GNU/Linux",
+      "en": "Administering GNU/Linux"
+    },
+    "author": "Simone Piccardi",
+    "pages": 678,
+    "read": 0,
+    "format": "paper",
+    "note": {
+      "it": "Quarta edizione: shell, filesystem, servizi e rete, con la preparazione all’esame LPIC-1.",
+      "en": "Fourth edition: shell, filesystem, services and networking, with LPIC-1 exam preparation."
+    },
+    "cover": "https://m.media-amazon.com/images/P/1326160842.01._SCLZZZZZZZ_.jpg",
+    "color": "#d9861f"
+  }
+]

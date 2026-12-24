@@ -1,0 +1,12 @@
+@import '@fontsource-variable/fraunces/opsz.css';
+@import '@fontsource/instrument-serif/400-italic.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import './tokens.css';
+@import './base.css';
+@import './sidebar.css';
+@import './content.css';
+@import './books.css';
+@import './articles.css';
+@import './blog.css';
+@import './cv.css';
+@import './motion.css';

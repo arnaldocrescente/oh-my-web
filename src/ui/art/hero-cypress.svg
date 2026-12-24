@@ -1,0 +1,14 @@
+<svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice">
+<rect width="1200" height="400" fill="var(--paper)"/>
+<g stroke="var(--accent)" fill="none" stroke-linecap="round" opacity=".45">
+<path d="M 0 280 Q 300 250 600 280 T 1200 280" stroke-width="1.6"/>
+<path d="M 0 320 Q 300 295 600 320 T 1200 320" stroke-width="1.2"/>
+</g>
+<g fill="var(--ink)" opacity=".88">
+<path d="M 580 380 C 562 320, 558 240, 580 160 C 590 120, 588 80, 604 40 C 620 80, 618 120, 626 160 C 648 240, 644 320, 626 380 Z"/>
+</g>
+<g fill="var(--ink)" opacity=".55">
+<path d="M 220 380 C 212 340, 210 280, 224 230 C 230 200, 228 170, 240 140 C 252 170, 250 200, 256 230 C 270 280, 266 340, 258 380 Z"/>
+<path d="M 940 380 C 932 350, 930 300, 942 260 C 948 240, 946 215, 956 195 C 968 215, 966 240, 970 260 C 984 300, 980 350, 972 380 Z"/>
+</g>
+</svg>

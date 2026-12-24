@@ -1,0 +1,18 @@
+<svg class="stars" viewBox="0 0 340 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="halo-about" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="var(--gold)" stop-opacity=".8"/>
+      <stop offset="1" stop-color="var(--gold)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g stroke="var(--accent)" fill="none" stroke-linecap="round" opacity=".4">
+    <path d="M 10 60 Q 100 10 200 50 T 330 60" stroke-width="1.5"/>
+    <path d="M 260 40 q -10 -26 16 -26 t 26 26 t -26 26 t -26 -26 t 26 -52 t 52 52" stroke-width="1.2"/>
+  </g>
+  <circle cx="60" cy="30" r="22" fill="url(#halo-about)"/>
+  <g fill="var(--gold)">
+    <circle cx="60"  cy="30" r="3"/>
+    <circle cx="280" cy="50" r="2.5"/>
+    <circle cx="200" cy="70" r="1.5"/>
+  </g>
+</svg>

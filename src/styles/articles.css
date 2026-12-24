@@ -1,0 +1,259 @@
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 36px 28px;
+  margin-top: 36px;
+}
+.article-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: none;
+  transition: transform 0.25s ease;
+}
+a.article-card:hover {
+  transform: translateY(-3px);
+}
+.article-card .cover {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+}
+/* More images: a pile of prints, with their number. */
+.cover-stack {
+  position: relative;
+  display: block;
+  margin: 0 8px 8px 0;
+}
+.cover-stack .cover {
+  display: block;
+  box-shadow:
+    3px 3px 0 var(--paper),
+    4px 4px 0 var(--rule),
+    7px 7px 0 var(--paper),
+    8px 8px 0 var(--rule);
+}
+.cover-count {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 4px 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 12px/1.4 var(--mono);
+}
+/* No image: the words take its place, on a sheet as tall as the other cards. */
+.article-card.text-only {
+  padding: 22px 20px;
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent);
+}
+.article-card.text-only :is(h2, h3) {
+  margin-top: 12px;
+  font-size: 30px;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.article-card.text-only p {
+  font-size: 19px;
+}
+.article-card svg,
+.article-hero svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.article-card .meta,
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  color: var(--muted);
+  font: 12px/1.4 var(--mono);
+}
+.article-card :is(h2, h3) {
+  margin: 0;
+  font-size: 22px;
+}
+.article-card p {
+  margin: 0;
+  color: var(--ink-med);
+  font: italic 17px/1.4 var(--display);
+}
+
+.article-hero {
+  aspect-ratio: 21 / 9;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+}
+.article {
+  max-width: 660px;
+  margin-top: 28px;
+  line-height: 1.75;
+}
+/* No image: a rule and a large first letter open the page. */
+.article.text-only {
+  padding-top: 24px;
+  border-top: 3px solid var(--accent);
+}
+.article.text-only > section:first-child > p:first-child::first-letter {
+  float: left;
+  margin: 0.06em 0.1em 0 0;
+  color: var(--accent);
+  font: 600 3.9em/0.8 var(--display);
+}
+.article h2 {
+  margin-top: 36px;
+  font-size: 26px;
+}
+.article em {
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ---- Gallery ---- */
+.gallery {
+  margin-bottom: 20px;
+}
+.gallery-track {
+  display: flex;
+  overflow: auto hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.gallery figure {
+  margin: 0;
+}
+.gallery-track figure {
+  flex: none;
+  width: 100%;
+  scroll-snap-align: start;
+}
+.gallery img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+/* Every slide has the same height, whatever the shape of its picture. */
+.gallery-track img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+}
+.gallery.single img {
+  max-height: 80vh;
+  object-fit: contain;
+}
+.gallery figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font: italic 16px/1.4 var(--display);
+}
+
+/* The label opens under its slide: the track would cut it. */
+.gallery .museum-piece {
+  margin-bottom: 0;
+}
+.gallery-track .museum-piece {
+  display: grid;
+  align-content: start;
+}
+.gallery-track .museum-piece :is(img, button) {
+  position: static;
+  grid-area: 1 / 1;
+}
+.gallery-track .museum-piece figcaption {
+  position: static;
+  width: 100%;
+  margin-top: 8px;
+  box-shadow: none;
+}
+
+/* ---- Lists and code ---- */
+/* Upright in captions too, with != and => as they are typed. */
+.article code {
+  font-style: normal;
+  font-variant-ligatures: none;
+}
+.article :is(ul, ol) {
+  margin: 16px 0;
+  padding-left: 1.4em;
+}
+.article li + li {
+  margin-top: 6px;
+}
+.article li::marker {
+  color: var(--accent);
+}
+.article :not(pre) > code {
+  padding: 0.12em 0.35em;
+  background: var(--bg-soft);
+  font-family: var(--mono);
+  font-size: 0.86em;
+  overflow-wrap: anywhere;
+}
+.code-block {
+  position: relative;
+  margin: 24px 0;
+}
+.code-block pre {
+  margin: 0;
+  padding: 36px 18px 18px;
+  overflow-x: auto;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  font: 14px/1.6 var(--mono);
+  tab-size: 2;
+}
+.code-block pre code {
+  font-family: inherit;
+  font-size: inherit;
+}
+.code-language {
+  position: absolute;
+  top: 10px;
+  left: 18px;
+  color: var(--muted);
+  font: 12px/1.4 var(--mono);
+}
+.code-block figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font: italic 16px/1.4 var(--display);
+}
+.hljs-comment,
+.hljs-quote,
+.hljs-meta {
+  color: var(--muted);
+}
+.hljs-keyword,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-tag,
+.hljs-selector-class {
+  color: var(--accent);
+}
+.hljs-string,
+.hljs-regexp,
+.hljs-number,
+.hljs-literal,
+.hljs-addition {
+  color: var(--terra);
+}
+.hljs-title,
+.hljs-attr,
+.hljs-attribute,
+.hljs-built_in,
+.hljs-type {
+  color: var(--wave);
+}
+.hljs-deletion {
+  color: var(--muted);
+  text-decoration: line-through;
+}

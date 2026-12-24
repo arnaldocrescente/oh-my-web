@@ -1,0 +1,145 @@
+.employment {
+  margin-bottom: 36px;
+}
+.employment header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.employment header h3 {
+  margin: 0;
+  color: var(--terra);
+  font: italic 26px/1.2 var(--display);
+}
+.employment header span {
+  color: var(--muted);
+}
+.employment ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.employment ol > li {
+  position: relative;
+  padding: 0 0 28px 28px;
+}
+/* A star for every role, joined by a thin line through the same company. */
+.employment ol > li::before {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+.employment ol > li[data-current]::before {
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--gold) 30%, transparent);
+}
+.employment ol > li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 24px;
+  bottom: 2px;
+  left: 5px;
+  width: 1px;
+  background: var(--rule);
+}
+.period {
+  margin-bottom: 4px;
+  color: var(--muted);
+  font: 13px/1.6 var(--mono);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chips li {
+  padding: 3px 10px;
+  border-radius: 3px;
+  background: var(--bg-soft);
+  color: var(--ink-med);
+  font: 12px/1.5 var(--mono);
+}
+.education p {
+  margin-bottom: 4px;
+}
+
+.export-dialog {
+  width: min(480px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 28px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 24px 60px rgb(0 0 0 / 0.3);
+}
+.export-dialog::backdrop {
+  background: rgb(8 14 32 / 0.55);
+}
+.export-dialog h2 {
+  margin: 0 0 18px;
+}
+.export-dialog fieldset {
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+}
+.export-dialog legend {
+  padding: 0;
+  font-weight: 500;
+}
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-right: 24px;
+  cursor: pointer;
+}
+.check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+}
+.hint {
+  margin: 4px 0 14px;
+  color: var(--ink-med);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.field {
+  display: block;
+  margin-bottom: 14px;
+}
+.field input {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--muted);
+  border-radius: 3px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.4 var(--serif);
+}
+.field input[aria-invalid] {
+  border-color: var(--terra);
+}
+.error {
+  color: var(--terra);
+  font-size: 15px;
+}
+.export-dialog .btn-row {
+  margin-bottom: 0;
+}
