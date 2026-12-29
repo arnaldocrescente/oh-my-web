@@ -4,6 +4,223 @@ import type { Post } from '../domain/posts';
 /** Newest first. */
 export const POSTS: readonly Post[] = [
   {
+    id: 'bug-e-monitoring',
+    date: '2026-12-29',
+    draft: true,
+    title: {
+      it: 'Un bug lo impari una volta, il monitoring no',
+      en: 'You learn a bug once, monitoring takes practice',
+    },
+    excerpt: {
+      it: 'Ore di debug lasciano il segno. Perché servano a qualcosa, devono diventare una procedura.',
+      en: 'Hours of debugging leave a mark. To be of any use, they have to become a procedure.',
+    },
+    tag: same('monitoring'),
+    minutes: 4,
+    images: [
+      {
+        src: '/images/bug-e-monitoring/tre-occhi.webp',
+        alt: {
+          it: 'Quadro cubista: su un tavolo inclinato un telefono, un arco, tre cubi, due cilindri e una fila di tessere, collegati da frecce nere. Un collegamento è spezzato, in rosso. A destra un volto con tre occhi, metà di profilo e metà di fronte, segue una linea gialla che attraversa la scena.',
+          en: 'A cubist painting: on a tilted table a phone, an arch, three cubes, two cylinders and a row of tiles, joined by black arrows. One link is broken, in red. On the right a face with three eyes, half in profile and half from the front, follows a yellow line that crosses the scene.',
+        },
+        label: {
+          title: {
+            it: 'Tre occhi sul sistema',
+            en: 'Three eyes on the system',
+          },
+          summary: {
+            it: 'Log, metriche e trace, nello stesso volto',
+            en: 'Logs, metrics and traces, in a single face',
+          },
+          facts: [
+            {
+              it: 'Composizione cubista disegnata in codice, dipinta come un olio su tela',
+              en: 'Cubist composition drawn in code, painted like an oil on canvas',
+            },
+          ],
+          text: {
+            it: 'Il diagramma di architettura c’è tutto: il client a sinistra, il gateway ad arco, tre service, due database e una coda con quattro messaggi in attesa. Come in ogni diagramma, le frecce sembrano funzionare tutte. Una è rotta, e sul foglio in alto restano un 503, tre retry e un trace_id con il punto di domanda. Il volto a destra ha un occhio per i log, uno per le metriche e uno per le trace. La linea gialla attraversa il sistema e arriva fino a lì. Il dito è già sul database.',
+            en: 'The whole architecture diagram is there: the client on the left, the gateway as an arch, three services, two databases and a queue with four messages waiting. As in every diagram, all the arrows look as if they work. One is broken, and the sheet at the top holds a 503, three retries and a trace_id with a question mark. The face on the right has one eye for logs, one for metrics and one for traces. The yellow line crosses the system and ends there. The finger is already on the database.',
+          },
+        },
+      },
+    ],
+    body: [
+      {
+        text: {
+          it: 'C’è un bug che ci ha segnato: ore di debug prima di riuscire a risolverlo. Un’esperienza così non la dimentichi. Il problema è che ricordarsela non impedisce al prossimo bug di fare lo stesso.',
+          en: 'There is a bug that left its mark on us: hours of debugging before we managed to fix it. You do not forget an experience like that. The trouble is that remembering it does not stop the next bug from doing the same.',
+        },
+      },
+      {
+        text: {
+          it: 'Il 23 dicembre il MIT ha pubblicato [uno studio](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) su un meccanismo che può spiegare come il cervello adulto impari da una sola esperienza, o da poche. La teoria più diffusa prevede invece che i neuroni si attivino insieme circa cento volte. Lo studio è sui topi, quindi prendila come analogia. Però chi ha passato ore su un bug riconosce la prima modalità. Per il monitoring serve la seconda.',
+          en: 'On 23 December MIT published [a study](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) on a mechanism that may explain how the adult brain learns from a single experience, or from a few. The prevailing theory has neurons firing together around a hundred times instead. The study was done on mice, so take it as an analogy. Still, anyone who has spent hours on a bug will recognise the first mode. Monitoring needs the second.',
+        },
+      },
+      {
+        heading: {
+          it: 'Scrivi cosa ti è mancato, non solo cosa era rotto',
+          en: 'Write down what you were missing, not just what was broken',
+        },
+        text: {
+          it: 'Quando il fix è in produzione viene voglia di chiudere tutto e non parlarne più. Prima di farlo, ripercorri le ore di debug e segna dove sono finite. Di solito il fix occupa una riga, e il resto del tempo è servito a capire quale.',
+          en: 'Once the fix is in production, you want to close everything and never speak of it again. Before you do, walk back through the hours of debugging and note where they went. The fix usually takes one line, and the rest of the time went into finding out which.',
+        },
+      },
+      {
+        items: [
+          {
+            it: 'Quale segnale avrebbe mostrato il problema prima di noi?',
+            en: 'Which signal would have shown the problem before we did?',
+          },
+          {
+            it: 'Quale domanda abbiamo fatto al sistema senza avere risposta?',
+            en: 'Which question did we ask the system and get no answer to?',
+          },
+          {
+            it: 'Quale ipotesi sbagliata è durata di più, e quale dato l’avrebbe smentita?',
+            en: 'Which wrong theory lasted longest, and which piece of data would have ruled it out?',
+          },
+        ],
+      },
+      {
+        text: {
+          it: 'Ogni risposta diventa un ticket: una metrica, un log, un alert. Un post-mortem senza ticket è un diario.',
+          en: 'Every answer becomes a ticket: a metric, a log, an alert. A post-mortem without tickets is a diary.',
+        },
+      },
+      {
+        heading: {
+          it: 'Studia le basi, poi ristudiale',
+          en: 'Study the basics, then study them again',
+        },
+        text: {
+          it: 'Il monitoring è quella materia che tutti pensano di sapere perché hanno una dashboard aperta sul secondo monitor. Le basi sono poche. Il libro SRE di Google parte da [quattro segnali](https://sre.google/sre-book/monitoring-distributed-systems/): latency, traffic, errors e saturation. E distingue il sintomo, cioè cosa è rotto, dalla causa, cioè perché.',
+          en: 'Monitoring is the subject everyone thinks they know because there is a dashboard open on their second screen. The basics are few. Google’s SRE book starts from [four signals](https://sre.google/sre-book/monitoring-distributed-systems/): latency, traffic, errors and saturation. And it separates the symptom, what is broken, from the cause, why it is.',
+        },
+      },
+      {
+        text: {
+          it: 'Leggerle richiede un’ora, usarle sotto pressione richiede di averle ripetute. Riprendi un incident vecchio e prova a risolverlo solo con log, metriche e trace, senza aprire il codice. Dove ti blocchi, hai trovato il prossimo pezzo da studiare o da strumentare.',
+          en: 'Reading them takes an hour, using them under pressure takes repetition. Pick an old incident and try to solve it with logs, metrics and traces alone, without opening the code. Where you get stuck, you have found the next thing to study or to instrument.',
+        },
+      },
+      {
+        heading: {
+          it: 'Fatti aiutare dall’AI, ma decidi tu cosa ti sveglia',
+          en: 'Let AI help, but you decide what wakes you up',
+        },
+        text: {
+          it: 'La parte noiosa del monitoring è anche quella che si rimanda sempre: structured logging, trace propagate tra i service, dashboard, regole di alert, runbook. Un agent la prepara volentieri, e senza dire “lo facciamo nel prossimo sprint”. Dagli il contesto: architettura, flussi critici e le risposte del post-mortem.',
+          en: 'The boring part of monitoring is also the one that always gets postponed: structured logging, traces propagated across services, dashboards, alert rules, runbooks. An agent will gladly prepare it, and without saying “let’s do it next sprint”. Give it context: the architecture, the critical flows and the answers from the post-mortem.',
+        },
+      },
+      {
+        text: {
+          it: 'Poi fai code review come faresti con chiunque. Un alert generato bene parte da un sintomo che l’utente sente, aspetta prima di suonare e dice cosa fare:',
+          en: 'Then do a code review, as you would with anyone. A well-made alert starts from a symptom users feel, waits before it rings and says what to do:',
+        },
+      },
+      {
+        language: 'yaml',
+        code: `groups:
+  - name: checkout
+    rules:
+      - alert: CheckoutHighErrorRate
+        expr: |
+          sum(rate(http_requests_total{job="checkout", status=~"5.."}[5m]))
+            / sum(rate(http_requests_total{job="checkout"}[5m])) > 0.02
+        for: 10m
+        labels:
+          severity: page
+        annotations:
+          summary: "{{ $value | humanizePercentage }} of checkout requests fail"
+          runbook_url: https://example.com/runbooks/checkout-errors`,
+        caption: {
+          it: 'Regola per Prometheus: soglia, durata e nomi delle metriche sono un esempio',
+          en: 'A Prometheus rule: threshold, duration and metric names are an example',
+        },
+      },
+      {
+        text: {
+          it: 'L’AI sa scrivere questa regola, ma non sa se il 2% per dieci minuti è un disastro o un normale lunedì. Quel numero lo mette chi conosce il prodotto. Prima di fidarti, rompi qualcosa in staging e controlla che l’alert arrivi davvero: finché non ha mai suonato, è solo YAML ottimista.',
+          en: 'AI can write this rule, but it cannot tell whether 2% for ten minutes is a disaster or a normal Monday. That number comes from someone who knows the product. Before you trust it, break something in staging and check that the alert really arrives: until it has rung once, it is just optimistic YAML.',
+        },
+      },
+      {
+        heading: {
+          it: 'Mettilo nel template, non nella memoria',
+          en: 'Put it in the template, not in your memory',
+        },
+        text: {
+          it: 'Una base solida su un progetto solo protegge quel progetto. Portala nel template da cui partono gli altri e nella Definition of Done, così nessuno deve ricordarsi di chiederla. Lo standard minimo sta in poche righe:',
+          en: 'A solid base on one project protects that project. Move it into the template the others start from and into the Definition of Done, so that nobody has to remember to ask for it. The minimum standard fits in a few lines:',
+        },
+      },
+      {
+        ordered: true,
+        items: [
+          {
+            it: 'Log strutturati, con lo stesso `trace_id` da un service all’altro.',
+            en: 'Structured logs, with the same `trace_id` from one service to the next.',
+          },
+          {
+            it: 'Una dashboard per service con i quattro segnali.',
+            en: 'One dashboard per service with the four signals.',
+          },
+          {
+            it: 'Alert sui sintomi, ognuno con un runbook e provato almeno una volta.',
+            en: 'Alerts on symptoms, each with a runbook and tested at least once.',
+          },
+          {
+            it: 'Dopo ogni incident, una modifica al template oltre che al codice.',
+            en: 'After every incident, a change to the template as well as to the code.',
+          },
+        ],
+      },
+      {
+        text: {
+          it: 'Il quarto punto è quello che tiene vivi gli altri tre. Senza, tra un anno il template sarà un reperto, con un README molto convinto.',
+          en: 'The fourth point keeps the other three alive. Without it, a year from now the template will be an artefact, with a very confident README.',
+        },
+      },
+      {
+        heading: {
+          it: 'Fai guidare un junior, con la rete sotto',
+          en: 'Let a junior drive, with a safety net',
+        },
+        text: {
+          it: 'Chi è arrivato dopo quel bug non ha il ricordo, ha solo la regola. E una regola senza la storia sembra burocrazia. Raccontagli l’incident, ipotesi sbagliate comprese: sono la parte più utile e quella che nel documento finale sparisce sempre.',
+          en: 'Whoever joined after that bug does not have the memory, only the rule. And a rule without its story looks like bureaucracy. Tell them about the incident, wrong theories included: they are the most useful part, and the one that always vanishes from the final document.',
+        },
+      },
+      {
+        text: {
+          it: 'Poi falli provare. In Google gli SRE lo fanno con un [gioco di ruolo](https://sre.google/sre-book/accelerating-sre-on-call/): qualcuno annuncia un alert, gli altri dicono cosa guarderebbero e perché. Bastano mezz’ora e un incident vero. Tu conosci già il finale, quindi il tuo esercizio è stare zitto.',
+          en: 'Then let them practise. SREs at Google do it with a [role-playing game](https://sre.google/sre-book/accelerating-sre-on-call/): someone announces an alert, the others say what they would look at and why. Half an hour and a real incident are enough. You already know the ending, so your exercise is to keep quiet.',
+        },
+      },
+      {
+        heading: {
+          it: 'Non monitorare tutto',
+          en: 'Do not monitor everything',
+        },
+        text: {
+          it: 'Dopo un brutto bug la tentazione è mettere un alert su qualsiasi cosa si muova. Dura due settimane, poi il canale finisce in mute e il prossimo problema vero arriva lì, tra gli altri. Log e metriche costano, e ogni alert consuma attenzione. Se quando suona non c’è niente da fare, toglilo.',
+          en: 'After a bad bug, the temptation is to put an alert on anything that moves. It lasts two weeks, then the channel gets muted and the next real problem lands there, among the others. Logs and metrics cost money, and every alert costs attention. If there is nothing to do when it rings, remove it.',
+        },
+      },
+      {
+        text: {
+          it: 'E il monitoring non evita tutti i bug. Ti evita di scoprirli tardi e di cercarli al buio. Il prossimo arriverà comunque: fai in modo che ti costi minuti, e che la storia da raccontare sia molto più noiosa.',
+          en: 'And monitoring does not prevent every bug. It spares you from finding out late and searching in the dark. The next one will come anyway: make sure it costs you minutes, and that the story to tell is a much duller one.',
+        },
+      },
+    ],
+  },
+  {
     id: 'mentoring-secondo-flop',
     date: '2026-12-24',
     draft: false,
