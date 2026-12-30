@@ -5,8 +5,8 @@ import type { Post } from '../domain/posts';
 export const POSTS: readonly Post[] = [
   {
     id: 'bug-e-monitoring',
-    date: '2026-12-29',
-    draft: true,
+    date: '2026-12-30',
+    draft: false,
     title: {
       it: 'Mai sprecare un buon bug',
       en: 'Never waste a good bug',
