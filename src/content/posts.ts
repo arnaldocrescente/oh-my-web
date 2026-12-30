@@ -16,7 +16,7 @@ export const POSTS: readonly Post[] = [
       en: 'Hours of debugging leave a mark. To be of any use, they have to become a procedure.',
     },
     tag: same('monitoring'),
-    minutes: 4,
+    minutes: 6,
     images: [
       {
         src: '/images/bug-e-monitoring/tre-occhi.webp',
@@ -55,8 +55,8 @@ export const POSTS: readonly Post[] = [
       },
       {
         text: {
-          it: 'Il 23 dicembre il MIT ha pubblicato [uno studio](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) su un meccanismo che può spiegare come il cervello adulto impari da una sola esperienza, o da poche. La teoria più diffusa prevede invece che i neuroni si attivino insieme circa cento volte. Lo studio è sui topi, quindi prendila come analogia. Però chi ha passato ore su un bug riconosce la prima modalità. Per il monitoring serve la seconda.',
-          en: 'On 23 December MIT published [a study](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) on a mechanism that may explain how the adult brain learns from a single experience, or from a few. The prevailing theory has neurons firing together around a hundred times instead. The study was done on mice, so take it as an analogy. Still, anyone who has spent hours on a bug will recognise the first mode. Monitoring needs the second.',
+          it: 'Il 23 dicembre il MIT ha pubblicato [uno studio](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) su un meccanismo che può spiegare come il cervello adulto impari da una sola esperienza, o da poche. La teoria più diffusa prevede invece che i neuroni si attivino insieme circa cento volte. Lo studio è sui topi, quindi prendila come analogia. Però il messaggio mi piace: anche da adulti si cambia in fretta, quindi “ormai lavoro così” non è una scusa.',
+          en: 'On 23 December MIT published [a study](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) on a mechanism that may explain how the adult brain learns from a single experience, or from a few. The prevailing theory has neurons firing together around a hundred times instead. The study was done on mice, so take it as an analogy. I like the message, though: adults can change fast too, so “this is how I work by now” is no excuse.',
         },
       },
       {
@@ -93,6 +93,22 @@ export const POSTS: readonly Post[] = [
       },
       {
         heading: {
+          it: 'Se sei senior, studia per primo',
+          en: 'If you are a senior, study first',
+        },
+        text: {
+          it: 'Dopo tanti bug hai due cose che nessun corso ti dà: esperienza e senso critico. Usale per scegliere cosa vale la pena studiare, non solo per spiegare perché la novità di turno non funzionerà. Quella parte ci riesce benissimo.',
+          en: 'After enough bugs you have two things no course can give you: experience and a critical eye. Use them to choose what is worth studying, not only to explain why the latest novelty will not work. We are already very good at that part.',
+        },
+      },
+      {
+        text: {
+          it: 'Prendi una tecnologia nuova, provala su un problema che conosci bene e racconta al team cosa regge e cosa no. Il senior che promuove lo studio studia in pubblico, dubbi compresi. Se condividi soltanto un link in chat, hai promosso il link.',
+          en: 'Pick a new technology, try it on a problem you know well and tell the team what holds up and what does not. A senior who promotes learning learns in public, doubts included. If all you do is share a link in the chat, you have promoted the link.',
+        },
+      },
+      {
+        heading: {
           it: 'Studia le basi, poi ristudiale',
           en: 'Study the basics, then study them again',
         },
@@ -103,8 +119,8 @@ export const POSTS: readonly Post[] = [
       },
       {
         text: {
-          it: 'Leggerle richiede un’ora, usarle sotto pressione richiede di averle ripetute. Riprendi un incident vecchio e prova a risolverlo solo con log, metriche e trace, senza aprire il codice. Dove ti blocchi, hai trovato il prossimo pezzo da studiare o da strumentare.',
-          en: 'Reading them takes an hour, using them under pressure takes repetition. Pick an old incident and try to solve it with logs, metrics and traces alone, without opening the code. Where you get stuck, you have found the next thing to study or to instrument.',
+          it: 'Il bug ti resta in testa al primo colpo, queste no: leggerle richiede un’ora, usarle sotto pressione richiede di averle ripetute. Riprendi un incident vecchio e prova a risolverlo solo con log, metriche e trace, senza aprire il codice. Dove ti blocchi, hai trovato il prossimo pezzo da studiare o da strumentare.',
+          en: 'The bug sticks at the first go, these do not: reading them takes an hour, using them under pressure takes repetition. Pick an old incident and try to solve it with logs, metrics and traces alone, without opening the code. Where you get stuck, you have found the next thing to study or to instrument.',
         },
       },
       {
@@ -113,8 +129,8 @@ export const POSTS: readonly Post[] = [
           en: 'Let AI help, but you decide what wakes you up',
         },
         text: {
-          it: 'La parte noiosa del monitoring è anche quella che si rimanda sempre: structured logging, trace propagate tra i service, dashboard, regole di alert, runbook. Un agent la prepara volentieri, e senza dire “lo facciamo nel prossimo sprint”. Dagli il contesto: architettura, flussi critici e le risposte del post-mortem.',
-          en: 'The boring part of monitoring is also the one that always gets postponed: structured logging, traces propagated across services, dashboards, alert rules, runbooks. An agent will gladly prepare it, and without saying “let’s do it next sprint”. Give it context: the architecture, the critical flows and the answers from the post-mortem.',
+          it: 'Oggi una soluzione possibile è mettere insieme AI e template. La parte noiosa del monitoring è anche quella che si rimanda sempre: structured logging, trace propagate tra i service, dashboard, regole di alert, runbook. Un agent la prepara volentieri, e senza dire “lo facciamo nel prossimo sprint”. Dagli il contesto: architettura, flussi critici e le risposte del post-mortem.',
+          en: 'One possible solution today is to combine AI and templates. The boring part of monitoring is also the one that always gets postponed: structured logging, traces propagated across services, dashboards, alert rules, runbooks. An agent will gladly prepare it, and without saying “let’s do it next sprint”. Give it context: the architecture, the critical flows and the answers from the post-mortem.',
         },
       },
       {
@@ -188,6 +204,22 @@ export const POSTS: readonly Post[] = [
       },
       {
         heading: {
+          it: 'Affidati a strumenti che hanno già sbagliato',
+          en: 'Rely on tools that have already made their mistakes',
+        },
+        text: {
+          it: 'AI e template sono una strada, ma non devi generare tutto. Uno strumento affidabile, open source o gestito che sia, porta con sé documentazione, aggiornamenti e problemi che qualcuno ha già avuto prima di te. E chi entra nel team magari lo conosce già, cosa improbabile per la dashboard fatta in casa.',
+          en: 'AI and templates are one road, but you do not have to generate everything. A reliable tool, open source or managed, comes with documentation, updates and problems somebody else has already had. And whoever joins the team may know it already, which is unlikely for the home-made dashboard.',
+        },
+      },
+      {
+        text: {
+          it: 'In cambio paghi una licenza o la gestione, e ti leghi alle scelte di altri. Per tenerti una porta aperta, separa la raccolta dei dati da dove li guardi: [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) nasce per questo, e funziona con backend diversi. All’AI lascia la configurazione, allo strumento il lavoro di tutti i giorni.',
+          en: 'In return you pay for a licence or for running it, and you tie yourself to other people’s choices. To keep a door open, separate collecting the data from where you look at it: [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) was made for this, and works with different backends. Leave the configuration to AI, and the everyday work to the tool.',
+        },
+      },
+      {
+        heading: {
           it: 'Fai guidare un junior, con la rete sotto',
           en: 'Let a junior drive, with a safety net',
         },
@@ -200,6 +232,13 @@ export const POSTS: readonly Post[] = [
         text: {
           it: 'Poi falli provare. In Google gli SRE lo fanno con un [gioco di ruolo](https://sre.google/sre-book/accelerating-sre-on-call/): qualcuno annuncia un alert, gli altri dicono cosa guarderebbero e perché. Bastano mezz’ora e un incident vero. Tu conosci già il finale, quindi il tuo esercizio è stare zitto.',
           en: 'Then let them practise. SREs at Google do it with a [role-playing game](https://sre.google/sre-book/accelerating-sre-on-call/): someone announces an alert, the others say what they would look at and why. Half an hour and a real incident are enough. You already know the ending, so your exercise is to keep quiet.',
+        },
+      },
+      {
+        heading: { it: 'Poi scambiatevi i posti', en: 'Then swap seats' },
+        text: {
+          it: 'Zitto, ma con le orecchie aperte. Chi ha una mente più giovane non sa ancora che “si è sempre fatto così”, e per questo fa la domanda che tu hai smesso di farti. Spesso arriva anche con uno strumento che non hai mai aperto. Fattelo spiegare: per mezz’ora il junior sei tu, e fa bene a entrambi.',
+          en: 'Quiet, but with your ears open. A younger mind does not know yet that “we have always done it this way”, and so asks the question you stopped asking. Often it also brings a tool you have never opened. Have it explained to you: for half an hour you are the junior, and it does you both good.',
         },
       },
       {
