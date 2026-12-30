@@ -8,6 +8,7 @@ Personal website: a static React app, deployed to GitHub Pages on every push to 
 - **Themes**: light, dark and sepia.
 - **Languages**: Italian and English.
 - **CV**: the CV page and the exported PDF read the same data. The export form asks for the languages and, optionally, an email and a phone number. The PDF is built in the browser, so contacts are never stored or sent.
+- **Analytics**: Microsoft Clarity, loaded from `index.html` on the live domain only.
 
 ## Development
 

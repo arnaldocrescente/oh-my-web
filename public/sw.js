@@ -7,10 +7,14 @@ const MAX_AGE = 30 * 24 * 60 * 60 * 1000;
 // Cross-origin responses hide their headers, so the date is stored apart.
 const dateKey = (url) => `/covers/saved-at?${encodeURIComponent(url)}`;
 
+// Microsoft Clarity's tracking pixels are images too, and must not be cached.
+const isTracker = (hostname) => /(^|\.)(clarity\.ms|bing\.com)$/.test(hostname);
+
 const isCover = ({ destination, url }) => {
-  const { origin, pathname } = new URL(url);
+  const { origin, hostname, pathname } = new URL(url);
   return (
     destination === 'image' &&
+    !isTracker(hostname) &&
     (origin !== self.location.origin || pathname.startsWith('/covers/'))
   );
 };
