@@ -35,8 +35,8 @@ export function AboutPage() {
         </p>
         <p>
           {text({
-            it: 'Al lavoro seguo il sistema end-to-end, tra backend, frontend, cloud e dati, e realizzo agenti AI. Oggi il mio percorso va verso il Data Engineering.',
-            en: 'At work I follow the system end to end, across backend, frontend, cloud and data, and I build AI agents. My career is now heading towards Data Engineering.',
+            it: 'Al lavoro seguo il sistema end-to-end, tra backend, frontend, cloud e dati, e realizzo agenti AI. Negli ultimi tempi ho iniziato a studiare per ricoprire al meglio anche il ruolo di data engineer.',
+            en: 'At work I follow the system end to end, across backend, frontend, cloud and data, and I build AI agents. Lately I have started studying to do the data engineer role well too.',
           })}
         </p>
         <p>
