@@ -79,3 +79,34 @@ describe('preferences', () => {
     expect(document.documentElement.dataset.theme).toBe('dark');
   });
 });
+
+describe('cookie consent', () => {
+  const banner = () =>
+    screen.queryByRole('region', { name: 'Posso usare i cookie?' });
+  const stored = () => localStorage.getItem('arnaldo.link:consent');
+  const click = (name: string) =>
+    userEvent.click(screen.getByRole('button', { name }));
+
+  it.each([
+    ['accetta', '"granted"'],
+    ['rifiuta', '"denied"'],
+    ['Chiudi senza accettare', '"denied"'],
+  ])('asks once: "%s" is remembered as %s', async (button, choice) => {
+    const { unmount } = open('/');
+    await click(button);
+    expect(banner()).toBeNull();
+    expect(stored()).toBe(choice);
+
+    unmount();
+    open('/');
+    expect(banner()).toBeNull();
+  });
+
+  it('lets the visitor withdraw on the privacy page', async () => {
+    localStorage.setItem('arnaldo.link:consent', '"granted"');
+    open('/privacy');
+    await click('revoca il consenso');
+    expect(stored()).toBe('"denied"');
+    expect(screen.getByRole('status').textContent).toMatch(/^Hai rifiutato/);
+  });
+});

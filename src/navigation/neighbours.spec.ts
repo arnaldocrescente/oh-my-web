@@ -18,6 +18,10 @@ describe('neighboursOf', () => {
     expect(paths('/cv/')).toEqual(paths('/cv'));
   });
 
+  it('goes back from the privacy page to about', () => {
+    expect(paths('/privacy')).toEqual([undefined, '/about', undefined]);
+  });
+
   it('stays on the shelf when browsing books', () => {
     expect(paths('/libri/hp2')).toEqual([
       '/libri/hp1',

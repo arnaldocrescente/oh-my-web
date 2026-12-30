@@ -55,6 +55,14 @@ function PageFoot() {
       {previous && link(previous, caps.left, 'previous')}
       {parent && link(parent, 'Esc', 'parent')}
       {next && link(next, caps.right, 'next')}
+      <p className="page-legal">
+        <Link to="/privacy">
+          {text({ it: 'privacy e cookie', en: 'privacy and cookies' })}
+        </Link>
+        <Link to="/privacy#cookie">
+          {text({ it: 'preferenze cookie', en: 'cookie preferences' })}
+        </Link>
+      </p>
     </footer>
   );
 }

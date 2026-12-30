@@ -8,6 +8,7 @@ import { HomePage } from '../pages/HomePage';
 import { NotFoundPage } from '../pages/NotFoundPage';
 import { PersonalPage } from '../pages/PersonalPage';
 import { PostPage } from '../pages/PostPage';
+import { PrivacyPage } from '../pages/PrivacyPage';
 import { ProfessionalPage } from '../pages/ProfessionalPage';
 import { ProjectPage } from '../pages/ProjectPage';
 import { PreferencesProvider } from '../preferences/preferences';
@@ -27,6 +28,7 @@ export function App() {
           <Route path="progetti/:id" element={<ProjectPage />} />
           <Route path="libri/:id" element={<BookPage />} />
           <Route path="about" element={<AboutPage />} />
+          <Route path="privacy" element={<PrivacyPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
