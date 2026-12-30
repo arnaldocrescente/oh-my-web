@@ -29,8 +29,8 @@ export function HomePage() {
       >
         <p className="lead">
           {text({
-            it: 'Costruisco sistemi per mestiere e oggetti con le mani per piacere. Scrivo Clean Code e lo difendo in code review; studio distributed systems; suono la chitarra, faccio trekking, lavoro il legno e il ferro.',
-            en: 'I build systems for a living and things with my hands for pleasure. I write Clean Code and defend it in code review; I study distributed systems; I play the guitar, go trekking, and work wood and iron.',
+            it: 'Ciao, sono Arnaldo! Faccio il software engineer in AgileLab: mi occupo di backend, frontend, cloud e dati, e realizzo agenti AI. Negli ultimi tempi ho iniziato a studiare per ricoprire al meglio anche il ruolo di data engineer. Fuori dal lavoro suono la chitarra, cucino, lavoro il legno e il ferro e, quando c’è il sole, vado a fare trekking.',
+            en: 'Hi, I’m Arnaldo! I’m a software engineer at AgileLab: I work on backend, frontend, cloud and data, and I build AI agents. Lately I’ve started studying to do the data engineer role well too. Outside work I play the guitar, cook, work wood and iron and, when the sun is out, go trekking.',
           })}
         </p>
         <div className="btn-row">
