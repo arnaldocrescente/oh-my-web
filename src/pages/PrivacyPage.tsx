@@ -54,7 +54,7 @@ export function PrivacyPage() {
         })}
       </p>
 
-      <h2>{text({ it: 'La tua scelta', en: 'Your choice' })}</h2>
+      <h2 id="cookie">{text({ it: 'La tua scelta', en: 'Your choice' })}</h2>
       <p role="status">
         {consent === 'granted'
           ? text({

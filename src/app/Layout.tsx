@@ -10,20 +10,22 @@ import { Sidebar } from '../ui/Sidebar';
 
 export function Layout() {
   const { keys, consent } = usePreferences();
-  const { pathname } = useLocation();
+  const { pathname, hash, key } = useLocation();
   const main = useRef<HTMLElement>(null);
-  const firstPage = useRef(pathname);
+  const firstVisit = useRef(key);
 
   useKeyboardNavigation(keys);
   useSwipeNavigation();
   useClarity(consent);
 
   useEffect(() => {
-    if (firstPage.current === pathname) return;
-    firstPage.current = '';
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    if (firstVisit.current === key) return;
+    firstVisit.current = '';
     main.current?.focus({ preventScroll: true });
-  }, [pathname]);
+    const anchor = hash && document.getElementById(hash.slice(1));
+    if (anchor) anchor.scrollIntoView({ behavior: 'instant' });
+    else window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [key, hash]);
 
   return (
     <div className="app">

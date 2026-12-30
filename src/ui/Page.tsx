@@ -59,6 +59,9 @@ function PageFoot() {
         <Link to="/privacy">
           {text({ it: 'privacy e cookie', en: 'privacy and cookies' })}
         </Link>
+        <Link to="/privacy#cookie">
+          {text({ it: 'preferenze cookie', en: 'cookie preferences' })}
+        </Link>
       </p>
     </footer>
   );

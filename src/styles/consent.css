@@ -50,12 +50,20 @@
   stroke: var(--accent);
 }
 .page-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
   grid-column: 1 / -1;
   margin: 16px 0 0;
   font: 12px/1.4 var(--mono);
 }
 .page-legal a {
   color: var(--muted);
+}
+
+/* Clears the sticky bar of small screens. */
+#cookie {
+  scroll-margin-top: 130px;
 }
 
 @media (max-width: 900px) {
