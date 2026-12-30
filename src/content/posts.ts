@@ -7,7 +7,10 @@ export const POSTS: readonly Post[] = [
     id: 'bug-e-monitoring',
     date: '2026-12-29',
     draft: true,
-    title: same('Never waste a good bug'),
+    title: {
+      it: 'Mai sprecare un buon bug',
+      en: 'Never waste a good bug',
+    },
     excerpt: {
       it: 'Ore di debug lasciano il segno. Perché servano a qualcosa, devono diventare una procedura.',
       en: 'Hours of debugging leave a mark. To be of any use, they have to become a procedure.',
