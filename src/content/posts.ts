@@ -12,11 +12,11 @@ export const POSTS: readonly Post[] = [
       en: 'Never waste a good bug',
     },
     excerpt: {
-      it: 'Ore di debug lasciano il segno. Perché servano a qualcosa, devono diventare una procedura.',
-      en: 'Hours of debugging leave a mark. To be of any use, they have to become a procedure.',
+      it: 'Ore di debug lasciano il segno. Con un po’ di metodo diventano monitoring, uno standard e qualcosa da insegnare.',
+      en: 'Hours of debugging leave a mark. With a bit of method they become monitoring, a standard and something to teach.',
     },
     tag: same('monitoring'),
-    minutes: 6,
+    minutes: 5,
     images: [
       {
         src: '/images/bug-e-monitoring/tre-occhi.webp',
@@ -30,7 +30,7 @@ export const POSTS: readonly Post[] = [
             en: 'Three eyes on the system',
           },
           summary: {
-            it: 'Log, metriche e trace, nello stesso volto',
+            it: 'Log, metrics e trace, nello stesso volto',
             en: 'Logs, metrics and traces, in a single face',
           },
           facts: [
@@ -40,7 +40,7 @@ export const POSTS: readonly Post[] = [
             },
           ],
           text: {
-            it: 'Il diagramma di architettura c’è tutto: il client a sinistra, il gateway ad arco, tre service, due database e una coda con quattro messaggi in attesa. Come in ogni diagramma, le frecce sembrano funzionare tutte. Una è rotta, e sul foglio in alto restano un 503, tre retry e un trace_id con il punto di domanda. Il volto a destra ha un occhio per i log, uno per le metriche e uno per le trace. La linea gialla attraversa il sistema e arriva fino a lì. Il dito è già sul database.',
+            it: 'Il diagramma di architettura c’è tutto: il client a sinistra, il gateway ad arco, tre service, due database e una queue con quattro messaggi in attesa. Come in ogni diagramma, le frecce sembrano funzionare tutte. Una è rotta, e sul foglio in alto restano un 503, tre retry e un trace_id con il punto di domanda. Il volto a destra ha un occhio per i log, uno per le metrics e uno per le trace. La linea gialla attraversa il sistema e arriva fino a lì. Il dito è già sul database.',
             en: 'The whole architecture diagram is there: the client on the left, the gateway as an arch, three services, two databases and a queue with four messages waiting. As in every diagram, all the arrows look as if they work. One is broken, and the sheet at the top holds a 503, three retries and a trace_id with a question mark. The face on the right has one eye for logs, one for metrics and one for traces. The yellow line crosses the system and ends there. The finger is already on the database.',
           },
         },
@@ -49,24 +49,24 @@ export const POSTS: readonly Post[] = [
     body: [
       {
         text: {
-          it: 'C’è un bug che ci ha segnato: ore di debug prima di riuscire a risolverlo. Un’esperienza così non la dimentichi. Il problema è che ricordarsela non impedisce al prossimo bug di fare lo stesso.',
-          en: 'There is a bug that left its mark on us: hours of debugging before we managed to fix it. You do not forget an experience like that. The trouble is that remembering it does not stop the next bug from doing the same.',
+          it: 'C’è un bug che ci ha segnato: ore di debug prima di riuscire a risolverlo. Un’esperienza così non la dimentichi, e sembra già una lezione imparata. Poi arriva il bug successivo, diverso dal primo, e ti accorgi che ricordare la fatica non ti ha reso più veloce.',
+          en: 'There is a bug that left its mark on us: hours of debugging before we managed to fix it. You do not forget an experience like that, and it already feels like a lesson learned. Then the next bug comes along, different from the first, and you notice that remembering the effort has not made you any faster.',
         },
       },
       {
         text: {
-          it: 'Il 23 dicembre il MIT ha pubblicato [uno studio](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) su un meccanismo che può spiegare come il cervello adulto impari da una sola esperienza, o da poche. La teoria più diffusa prevede invece che i neuroni si attivino insieme circa cento volte. Lo studio è sui topi, quindi prendila come analogia. Però il messaggio mi piace: anche da adulti si cambia in fretta, quindi “ormai lavoro così” non è una scusa.',
-          en: 'On 23 December MIT published [a study](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) on a mechanism that may explain how the adult brain learns from a single experience, or from a few. The prevailing theory has neurons firing together around a hundred times instead. The study was done on mice, so take it as an analogy. I like the message, though: adults can change fast too, so “this is how I work by now” is no excuse.',
+          it: 'Eppure la testa è pronta a cambiare. Il 23 dicembre il MIT ha pubblicato [uno studio](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) su un meccanismo che può spiegare come il cervello adulto impari da una sola esperienza, o da poche. È stato osservato nei topi, quindi prendila come analogia, ma toglie una scusa a chi dice “ormai lavoro così”. Un bug da ore di debug è proprio una di quelle esperienze. Sta a te decidere se farne un aneddoto o un metodo.',
+          en: 'And yet the mind is ready to change. On 23 December MIT published [a study](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223) on a mechanism that may explain how the adult brain learns from a single experience, or from a few. It was observed in mice, so take it as an analogy, but it removes one excuse for anyone who says “this is how I work by now”. A bug that costs hours of debugging is exactly that kind of experience. Whether it becomes an anecdote or a method is up to you.',
         },
       },
       {
         heading: {
-          it: 'Scrivi cosa ti è mancato, non solo cosa era rotto',
-          en: 'Write down what you were missing, not just what was broken',
+          it: 'Riapri il bug quando è già chiuso',
+          en: 'Reopen the bug once it is closed',
         },
         text: {
-          it: 'Quando il fix è in produzione viene voglia di chiudere tutto e non parlarne più. Prima di farlo, ripercorri le ore di debug e segna dove sono finite. Di solito il fix occupa una riga, e il resto del tempo è servito a capire quale.',
-          en: 'Once the fix is in production, you want to close everything and never speak of it again. Before you do, walk back through the hours of debugging and note where they went. The fix usually takes one line, and the rest of the time went into finding out which.',
+          it: 'Il metodo comincia quando il fix è già in produzione e tutti vorrebbero non parlarne più. Prima di chiudere il ticket, ripercorri quelle ore e guarda dove sono finite. Di solito il fix occupa una riga, e il resto del tempo è servito a capire quale. Per ricostruirlo bastano tre domande:',
+          en: 'The method starts when the fix is already in production and everyone would rather never speak of it again. Before you close the ticket, walk back through those hours and see where they went. The fix usually takes one line, and the rest of the time went into finding out which. Three questions are enough to piece it together:',
         },
       },
       {
@@ -87,8 +87,8 @@ export const POSTS: readonly Post[] = [
       },
       {
         text: {
-          it: 'Ogni risposta diventa un ticket: una metrica, un log, un alert. Un post-mortem senza ticket è un diario.',
-          en: 'Every answer becomes a ticket: a metric, a log, an alert. A post-mortem without tickets is a diary.',
+          it: 'Le risposte portano quasi sempre nello stesso posto: il problema c’era, ma nessuno poteva vederlo. Mancava un log, una metric, un alert. In altre parole mancava il monitoring, ed è da lì che conviene ripartire.',
+          en: 'The answers almost always lead to the same place: the problem was there, but nobody could see it. A log was missing, or a metric, or an alert. In other words, monitoring was missing, and that is the place to start again from.',
         },
       },
       {
@@ -97,46 +97,24 @@ export const POSTS: readonly Post[] = [
           en: 'If you are a senior, study first',
         },
         text: {
-          it: 'Dopo tanti bug hai due cose che nessun corso ti dà: esperienza e senso critico. Usale per scegliere cosa vale la pena studiare, non solo per spiegare perché la novità di turno non funzionerà. Quella parte ci riesce benissimo.',
-          en: 'After enough bugs you have two things no course can give you: experience and a critical eye. Use them to choose what is worth studying, not only to explain why the latest novelty will not work. We are already very good at that part.',
+          it: 'Ripartire vuol dire studiare, e il primo a farlo dovrebbe essere il senior. Ha l’esperienza per riconoscere cosa serve davvero e il senso critico per scartare il resto. Di solito quel senso critico lo usiamo per spiegare perché la novità di turno non funzionerà, e ci riesce benissimo. Rende di più se lo usi per provare una tecnologia nuova su un problema che conosci e raccontare al team cosa regge e cosa no.',
+          en: 'Starting again means studying, and the senior should be the first to do it. Seniors have the experience to recognise what is really needed and the critical eye to discard the rest. We usually spend that critical eye on explaining why the latest novelty will not work, and we are very good at it. It pays off more when you use it to try a new technology on a problem you know, and tell the team what holds up and what does not.',
         },
       },
       {
         text: {
-          it: 'Prendi una tecnologia nuova, provala su un problema che conosci bene e racconta al team cosa regge e cosa no. Il senior che promuove lo studio studia in pubblico, dubbi compresi. Se condividi soltanto un link in chat, hai promosso il link.',
-          en: 'Pick a new technology, try it on a problem you know well and tell the team what holds up and what does not. A senior who promotes learning learns in public, doubts included. If all you do is share a link in the chat, you have promoted the link.',
-        },
-      },
-      {
-        heading: {
-          it: 'Studia le basi, poi ristudiale',
-          en: 'Study the basics, then study them again',
-        },
-        text: {
-          it: 'Il monitoring è quella materia che tutti pensano di sapere perché hanno una dashboard aperta sul secondo monitor. Le basi sono poche. Il libro SRE di Google parte da [quattro segnali](https://sre.google/sre-book/monitoring-distributed-systems/): latency, traffic, errors e saturation. E distingue il sintomo, cioè cosa è rotto, dalla causa, cioè perché.',
-          en: 'Monitoring is the subject everyone thinks they know because there is a dashboard open on their second screen. The basics are few. Google’s SRE book starts from [four signals](https://sre.google/sre-book/monitoring-distributed-systems/): latency, traffic, errors and saturation. And it separates the symptom, what is broken, from the cause, why it is.',
-        },
-      },
-      {
-        text: {
-          it: 'Il bug ti resta in testa al primo colpo, queste no: leggerle richiede un’ora, usarle sotto pressione richiede di averle ripetute. Riprendi un incident vecchio e prova a risolverlo solo con log, metriche e trace, senza aprire il codice. Dove ti blocchi, hai trovato il prossimo pezzo da studiare o da strumentare.',
-          en: 'The bug sticks at the first go, these do not: reading them takes an hour, using them under pressure takes repetition. Pick an old incident and try to solve it with logs, metrics and traces alone, without opening the code. Where you get stuck, you have found the next thing to study or to instrument.',
+          it: 'Nel monitoring, per fortuna, le basi sono poche. Il libro SRE di Google parte dai [four golden signals](https://sre.google/sre-book/monitoring-distributed-systems/), cioè latency, traffic, errors e saturation, e insegna a distinguere il sintomo dalla causa: cosa è rotto e perché. Si leggono in un’ora. Usarle mentre la produzione è ferma è un’altra storia, e lì serve ripetizione. Riprendi il tuo bug e prova a risolverlo di nuovo solo con log, metrics e trace, senza aprire il codice. Il punto in cui ti blocchi è il prossimo pezzo da studiare, oppure l’instrumentation che ancora manca.',
+          en: 'In monitoring, luckily, the basics are few. Google’s SRE book starts from the [four golden signals](https://sre.google/sre-book/monitoring-distributed-systems/), latency, traffic, errors and saturation, and teaches you to tell the symptom from the cause: what is broken and why. They take an hour to read. Using them while production is down is another story, and that takes repetition. Go back to your bug and try to solve it again with logs, metrics and traces alone, without opening the code. The point where you get stuck is the next thing to study, or the instrumentation that is still missing.',
         },
       },
       {
         heading: {
-          it: 'Fatti aiutare dall’AI, ma decidi tu cosa ti sveglia',
-          en: 'Let AI help, but you decide what wakes you up',
+          it: 'Trasforma la lezione in uno standard',
+          en: 'Turn the lesson into a standard',
         },
         text: {
-          it: 'Oggi una soluzione possibile è mettere insieme AI e template. La parte noiosa del monitoring è anche quella che si rimanda sempre: structured logging, trace propagate tra i service, dashboard, regole di alert, runbook. Un agent la prepara volentieri, e senza dire “lo facciamo nel prossimo sprint”. Dagli il contesto: architettura, flussi critici e le risposte del post-mortem.',
-          en: 'One possible solution today is to combine AI and templates. The boring part of monitoring is also the one that always gets postponed: structured logging, traces propagated across services, dashboards, alert rules, runbooks. An agent will gladly prepare it, and without saying “let’s do it next sprint”. Give it context: the architecture, the critical flows and the answers from the post-mortem.',
-        },
-      },
-      {
-        text: {
-          it: 'Poi fai code review come faresti con chiunque. Un alert generato bene parte da un sintomo che l’utente sente, aspetta prima di suonare e dice cosa fare:',
-          en: 'Then do a code review, as you would with anyone. A well-made alert starts from a symptom users feel, waits before it rings and says what to do:',
+          it: 'A quel punto sai cosa serve, e resta da costruirlo. È il momento in cui di solito tutto si ferma, perché structured logging, distributed tracing, dashboard, alerting rule e runbook sono lavoro lungo e poco glorioso. Oggi una soluzione possibile è affidarne la prima versione all’AI: un agent la prepara volentieri, e senza dire “lo facciamo nel prossimo sprint”. Dagli l’architettura, i flussi critici e le risposte alle tre domande, poi fai code review come faresti con chiunque. Ecco come può essere una buona alerting rule:',
+          en: 'By now you know what you need, and it still has to be built. This is where everything usually stops, because structured logging, distributed tracing, dashboards, alerting rules and runbooks are long work with little glory. One possible solution today is to hand the first version to AI: an agent will gladly prepare it, and without saying “let’s do it next sprint”. Give it the architecture, the critical flows and the answers to the three questions, then do a code review as you would with anyone. This is what a good alerting rule can look like:',
         },
       },
       {
@@ -155,106 +133,58 @@ export const POSTS: readonly Post[] = [
           summary: "{{ $value | humanizePercentage }} of checkout requests fail"
           runbook_url: https://example.com/runbooks/checkout-errors`,
         caption: {
-          it: 'Regola per Prometheus: soglia, durata e nomi delle metriche sono un esempio',
+          it: 'Rule per Prometheus: threshold, durata e nomi delle metrics sono un esempio',
           en: 'A Prometheus rule: threshold, duration and metric names are an example',
         },
       },
       {
         text: {
-          it: 'L’AI sa scrivere questa regola, ma non sa se il 2% per dieci minuti è un disastro o un normale lunedì. Quel numero lo mette chi conosce il prodotto. Prima di fidarti, rompi qualcosa in staging e controlla che l’alert arrivi davvero: finché non ha mai suonato, è solo YAML ottimista.',
-          en: 'AI can write this rule, but it cannot tell whether 2% for ten minutes is a disaster or a normal Monday. That number comes from someone who knows the product. Before you trust it, break something in staging and check that the alert really arrives: until it has rung once, it is just optimistic YAML.',
+          it: 'La rule parte da un sintomo che l’utente sente, aspetta dieci minuti prima di mandare l’alert e indica il runbook da seguire. Quello che l’AI non può sapere è se il 2% di errori sia un disastro o un normale lunedì: la threshold la decide chi conosce il prodotto. E prima di fidarti, provoca l’errore in staging e verifica che l’alert ti arrivi davvero. Un alert che nessuno ha mai visto scattare è solo YAML ottimista.',
+          en: 'The rule starts from a symptom users feel, waits ten minutes before sending the alert and points to the runbook to follow. What AI cannot know is whether 2% of errors is a disaster or a normal Monday: the threshold is up to someone who knows the product. And before you trust it, cause the error in staging and check that the alert really reaches you. An alert nobody has ever seen fire is just optimistic YAML.',
+        },
+      },
+      {
+        text: {
+          it: 'Non tutto però va generato. Per raccogliere e mostrare i dati esistono tool affidabili, open source o managed, con documentazione, aggiornamenti e bug che qualcuno ha già pagato al posto tuo. In cambio accetti un costo e un po’ di lock-in, che puoi ridurre se l’instrumentation resta indipendente dal vendor, come con [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/). La divisione che ne esce è semplice: i tool fanno il lavoro di tutti i giorni, l’AI ti aiuta a configurarli.',
+          en: 'Not everything has to be generated, though. To collect and display the data there are reliable tools, open source or managed, with documentation, updates and bugs somebody else has already paid for. In return you accept a cost and some lock-in, which you can reduce by keeping the instrumentation independent of the vendor, as with [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/). The split that comes out of it is simple: the tools do the everyday work, AI helps you configure them.',
+        },
+      },
+      {
+        text: {
+          it: 'Fin qui, però, hai protetto un solo progetto. Perché la lezione valga anche per gli altri, metti il risultato nel template da cui partono e nella Definition of Done, così nessuno deve ricordarsi di chiederlo. E a ogni incident aggiorna il template insieme al codice, altrimenti tra un anno sarà un reperto con un README molto convinto.',
+          en: 'So far, though, you have protected a single project. For the lesson to hold for the others too, put the result in the template they start from and in the Definition of Done, so that nobody has to remember to ask for it. And with every incident update the template along with the code, or a year from now it will be an artefact with a very confident README.',
         },
       },
       {
         heading: {
-          it: 'Mettilo nel template, non nella memoria',
-          en: 'Put it in the template, not in your memory',
+          it: 'Racconta la storia, poi ascolta',
+          en: 'Tell the story, then listen',
         },
         text: {
-          it: 'Una base solida su un progetto solo protegge quel progetto. Portala nel template da cui partono gli altri e nella Definition of Done, così nessuno deve ricordarsi di chiederla. Lo standard minimo sta in poche righe:',
-          en: 'A solid base on one project protects that project. Move it into the template the others start from and into the Definition of Done, so that nobody has to remember to ask for it. The minimum standard fits in a few lines:',
+          it: 'Un template trasmette le regole, ma non il motivo per cui esistono. Chi è arrivato dopo quel bug trova un runbook obbligatorio e vede burocrazia. Allora raccontagli l’incident, ipotesi sbagliate comprese, e poi faglielo rivivere. In Google gli SRE usano il [role playing](https://sre.google/sre-book/accelerating-sre-on-call/): qualcuno annuncia un alert, gli altri dicono cosa guarderebbero e perché. Il tuo vecchio bug è un copione perfetto. Tu conosci già il finale, quindi il tuo esercizio è stare zitto.',
+          en: 'A template passes on the rules, but not the reason they exist. Whoever joined after that bug finds a mandatory runbook and sees bureaucracy. So tell them about the incident, wrong theories included, and then let them live through it. SREs at Google use [role playing](https://sre.google/sre-book/accelerating-sre-on-call/): someone announces an alert, the others say what they would look at and why. Your old bug is a perfect script. You already know the ending, so your exercise is to keep quiet.',
         },
       },
       {
-        ordered: true,
-        items: [
-          {
-            it: 'Log strutturati, con lo stesso `trace_id` da un service all’altro.',
-            en: 'Structured logs, with the same `trace_id` from one service to the next.',
-          },
-          {
-            it: 'Una dashboard per service con i quattro segnali.',
-            en: 'One dashboard per service with the four signals.',
-          },
-          {
-            it: 'Alert sui sintomi, ognuno con un runbook e provato almeno una volta.',
-            en: 'Alerts on symptoms, each with a runbook and tested at least once.',
-          },
-          {
-            it: 'Dopo ogni incident, una modifica al template oltre che al codice.',
-            en: 'After every incident, a change to the template as well as to the code.',
-          },
-        ],
-      },
-      {
         text: {
-          it: 'Il quarto punto è quello che tiene vivi gli altri tre. Senza, tra un anno il template sarà un reperto, con un README molto convinto.',
-          en: 'The fourth point keeps the other three alive. Without it, a year from now the template will be an artefact, with a very confident README.',
+          it: 'Stando zitto ti accorgi che la lezione va anche nell’altra direzione. Chi ha una mente più giovane non sa ancora che “si è sempre fatto così”, e fa la domanda che tu hai smesso di farti. A volte propone un tool che non hai mai aperto. Fattelo spiegare: per mezz’ora il junior sei tu, e quello che impari finisce nel prossimo giro di studio.',
+          en: 'Keeping quiet, you notice that the lesson goes the other way too. A younger mind does not know yet that “we have always done it this way”, and asks the question you stopped asking. Sometimes it suggests a tool you have never opened. Have it explained to you: for half an hour you are the junior, and what you learn goes into your next round of study.',
         },
       },
       {
         heading: {
-          it: 'Affidati a strumenti che hanno già sbagliato',
-          en: 'Rely on tools that have already made their mistakes',
+          it: 'Fermati prima di monitorare tutto',
+          en: 'Stop before you monitor everything',
         },
         text: {
-          it: 'AI e template sono una strada, ma non devi generare tutto. Uno strumento affidabile, open source o gestito che sia, porta con sé documentazione, aggiornamenti e problemi che qualcuno ha già avuto prima di te. E chi entra nel team magari lo conosce già, cosa improbabile per la dashboard fatta in casa.',
-          en: 'AI and templates are one road, but you do not have to generate everything. A reliable tool, open source or managed, comes with documentation, updates and problems somebody else has already had. And whoever joins the team may know it already, which is unlikely for the home-made dashboard.',
+          it: 'In tutto questo entusiasmo c’è un rischio: dopo un brutto bug viene voglia di mettere un alert su qualsiasi cosa si muova. Dura due settimane, poi il canale finisce in mute e il prossimo problema vero arriva lì, in mezzo agli altri. Tieni solo gli alert a cui segue un’azione, e lascia il resto nelle dashboard.',
+          en: 'All this enthusiasm carries a risk: after a bad bug you want to put an alert on anything that moves. It lasts two weeks, then the channel gets muted and the next real problem lands there, in the middle of the others. Keep only the alerts that call for an action, and leave the rest to the dashboards.',
         },
       },
       {
         text: {
-          it: 'In cambio paghi una licenza o la gestione, e ti leghi alle scelte di altri. Per tenerti una porta aperta, separa la raccolta dei dati da dove li guardi: [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) nasce per questo, e funziona con backend diversi. All’AI lascia la configurazione, allo strumento il lavoro di tutti i giorni.',
-          en: 'In return you pay for a licence or for running it, and you tie yourself to other people’s choices. To keep a door open, separate collecting the data from where you look at it: [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) was made for this, and works with different backends. Leave the configuration to AI, and the everyday work to the tool.',
-        },
-      },
-      {
-        heading: {
-          it: 'Fai guidare un junior, con la rete sotto',
-          en: 'Let a junior drive, with a safety net',
-        },
-        text: {
-          it: 'Chi è arrivato dopo quel bug non ha il ricordo, ha solo la regola. E una regola senza la storia sembra burocrazia. Raccontagli l’incident, ipotesi sbagliate comprese: sono la parte più utile e quella che nel documento finale sparisce sempre.',
-          en: 'Whoever joined after that bug does not have the memory, only the rule. And a rule without its story looks like bureaucracy. Tell them about the incident, wrong theories included: they are the most useful part, and the one that always vanishes from the final document.',
-        },
-      },
-      {
-        text: {
-          it: 'Poi falli provare. In Google gli SRE lo fanno con un [gioco di ruolo](https://sre.google/sre-book/accelerating-sre-on-call/): qualcuno annuncia un alert, gli altri dicono cosa guarderebbero e perché. Bastano mezz’ora e un incident vero. Tu conosci già il finale, quindi il tuo esercizio è stare zitto.',
-          en: 'Then let them practise. SREs at Google do it with a [role-playing game](https://sre.google/sre-book/accelerating-sre-on-call/): someone announces an alert, the others say what they would look at and why. Half an hour and a real incident are enough. You already know the ending, so your exercise is to keep quiet.',
-        },
-      },
-      {
-        heading: { it: 'Poi scambiatevi i posti', en: 'Then swap seats' },
-        text: {
-          it: 'Zitto, ma con le orecchie aperte. Chi ha una mente più giovane non sa ancora che “si è sempre fatto così”, e per questo fa la domanda che tu hai smesso di farti. Spesso arriva anche con uno strumento che non hai mai aperto. Fattelo spiegare: per mezz’ora il junior sei tu, e fa bene a entrambi.',
-          en: 'Quiet, but with your ears open. A younger mind does not know yet that “we have always done it this way”, and so asks the question you stopped asking. Often it also brings a tool you have never opened. Have it explained to you: for half an hour you are the junior, and it does you both good.',
-        },
-      },
-      {
-        heading: {
-          it: 'Non monitorare tutto',
-          en: 'Do not monitor everything',
-        },
-        text: {
-          it: 'Dopo un brutto bug la tentazione è mettere un alert su qualsiasi cosa si muova. Dura due settimane, poi il canale finisce in mute e il prossimo problema vero arriva lì, tra gli altri. Log e metriche costano, e ogni alert consuma attenzione. Se quando suona non c’è niente da fare, toglilo.',
-          en: 'After a bad bug, the temptation is to put an alert on anything that moves. It lasts two weeks, then the channel gets muted and the next real problem lands there, among the others. Logs and metrics cost money, and every alert costs attention. If there is nothing to do when it rings, remove it.',
-        },
-      },
-      {
-        text: {
-          it: 'E il monitoring non evita tutti i bug. Ti evita di scoprirli tardi e di cercarli al buio. Il prossimo arriverà comunque: fai in modo che ti costi minuti, e che la storia da raccontare sia molto più noiosa.',
-          en: 'And monitoring does not prevent every bug. It spares you from finding out late and searching in the dark. The next one will come anyway: make sure it costs you minutes, and that the story to tell is a much duller one.',
+          it: 'Il monitoring non eviterà tutti i bug, e il prossimo arriverà comunque. La differenza è che lo vedrai prima, saprai dove guardare e accanto a te ci sarà qualcuno che sa farlo quanto te. Le ore di debug le hai già pagate: tanto vale portarsi a casa quello che hai comprato.',
+          en: 'Monitoring will not prevent every bug, and the next one will come anyway. The difference is that you will see it sooner, you will know where to look, and next to you there will be someone who can do it as well as you. You have already paid for those hours of debugging: you may as well take home what you bought.',
         },
       },
     ],
