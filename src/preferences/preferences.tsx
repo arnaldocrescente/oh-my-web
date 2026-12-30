@@ -14,13 +14,19 @@ import { KEY_SCHEMES, type KeyScheme } from '../navigation/key-intent';
 export const THEMES = ['light', 'dark', 'read'] as const;
 export type Theme = (typeof THEMES)[number];
 
+export const CONSENTS = ['unset', 'granted', 'denied'] as const;
+export type Consent = (typeof CONSENTS)[number];
+
 interface Preferences {
   theme: Theme;
   lang: Lang;
   keys: KeyScheme;
+  /** The visitor's answer on analytics cookies. */
+  consent: Consent;
   setTheme: (theme: Theme) => void;
   setLang: (lang: Lang) => void;
   setKeys: (keys: KeyScheme) => void;
+  setConsent: (consent: Consent) => void;
 }
 
 const PreferencesContext = createContext<Preferences | null>(null);
@@ -60,6 +66,7 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useStored('theme', THEMES, () => 'read');
   const [lang, setLang] = useStored('lang', LANGS, browserLang);
   const [keys, setKeys] = useStored('keys', KEY_SCHEMES, () => 'arrows');
+  const [consent, setConsent] = useStored('consent', CONSENTS, () => 'unset');
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -69,8 +76,17 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
   }, [lang]);
 
   const value = useMemo(
-    () => ({ theme, lang, keys, setTheme, setLang, setKeys }),
-    [theme, lang, keys, setTheme, setLang, setKeys],
+    () => ({
+      theme,
+      lang,
+      keys,
+      consent,
+      setTheme,
+      setLang,
+      setKeys,
+      setConsent,
+    }),
+    [theme, lang, keys, consent, setTheme, setLang, setKeys, setConsent],
   );
   return <PreferencesContext value={value}>{children}</PreferencesContext>;
 }

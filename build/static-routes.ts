@@ -20,6 +20,7 @@ const pages = (): Page[] => [
     path: s.path,
     title: s.label.it,
   })),
+  { path: '/privacy', title: 'privacy' },
   ...BOOKS.map((b) => ({ path: `/libri/${b.id}`, title: b.title.it })),
   ...PROJECTS.map((p) => ({
     path: `/progetti/${p.id}`,

@@ -8,7 +8,7 @@ Personal website: a static React app, deployed to GitHub Pages on every push to 
 - **Themes**: light, dark and sepia.
 - **Languages**: Italian and English.
 - **CV**: the CV page and the exported PDF read the same data. The export form asks for the languages and, optionally, an email and a phone number. The PDF is built in the browser, so contacts are never stored or sent.
-- **Analytics**: Microsoft Clarity, loaded from `index.html` on the live domain only.
+- **Analytics**: Microsoft Clarity (`src/analytics`), only on the live domain and only after the visitor accepts the banner. The choice can be changed on `/privacy`: update that page when what the site collects changes.
 
 ## Development
 
@@ -71,6 +71,6 @@ Every text has an `it` and an `en` version; the compiler flags a missing one, or
 
 - `src/domain`: types and pure rules
 - `src/content`: the site's data
-- `src/navigation`, `src/preferences`, `src/cv-export`: features
+- `src/navigation`, `src/preferences`, `src/cv-export`, `src/analytics`: features
 - `src/pages`, `src/ui`, `src/styles`: presentation
 - `build/static-routes.ts`: emits one HTML file per route, since GitHub Pages has no rewrites

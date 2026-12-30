@@ -65,5 +65,6 @@ export function neighboursOf(rawPath: string): Neighbours {
     }));
     return around(stops, path, stopAt(`/${home.section}`));
   }
+  if (path === '/privacy') return { parent: stopAt('/about') };
   return around(sectionStops, path);
 }

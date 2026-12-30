@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -22,6 +22,6 @@ describe('BookPage', () => {
   it('counts no pages for an audiobook', () => {
     open('hp1');
     expect(screen.getByText('audiolibro')).toBeTruthy();
-    expect(screen.queryByText(/pagine/)).toBeNull();
+    expect(within(screen.getByRole('main')).queryByText(/pagine/)).toBeNull();
   });
 });
