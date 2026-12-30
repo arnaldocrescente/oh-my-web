@@ -251,21 +251,21 @@ export const POSTS: readonly Post[] = [
           en: 'Start from what still works',
         },
         text: {
-          it: 'In una puntata Bing rompe il telefono di Flop. Ci resta male, come chiunque abbia rotto qualcosa di non suo. Flop non lo sgrida: gli mostra che il telefono funziona ancora, anche con lo schermo crepato.',
-          en: 'In one episode Bing breaks Flop’s phone. He feels awful, like anyone who has broken something that was not theirs. Flop does not tell him off: he shows him that the phone still works, cracked screen and all.',
+          it: 'La prima regola la applica quando qualcosa si rompe, cioè nel momento in cui noi la dimentichiamo. In una puntata Bing rompe il telefono di Flop. Ci resta male, come chiunque abbia rotto qualcosa di non suo. Flop non lo sgrida: gli mostra che il telefono funziona ancora, anche con lo schermo crepato.',
+          en: 'He applies the first rule when something breaks, which is exactly when we forget it. In one episode Bing breaks Flop’s phone. He feels awful, like anyone who has broken something that was not theirs. Flop does not tell him off: he shows him that the phone still works, cracked screen and all.',
         },
       },
       {
         text: {
-          it: 'Adesso pensa a una migration andata storta il venerdì pomeriggio. Chi l’ha lanciata lo sa già, e di solito è la persona più silenziosa della call. Chiedere “chi è stato?” serve solo a trovare qualcuno che la prossima volta ti avviserà più tardi. Chiedi cosa è ancora in piedi, rimettete in sicurezza il resto, poi fate un post-mortem blameless. Il nome dell’autore è già nel `git log`, non serve leggerlo ad alta voce.',
-          en: 'Now think of a migration gone wrong on a Friday afternoon. Whoever launched it already knows, and is usually the quietest person on the call. Asking “who did this?” only gets you someone who will tell you later next time. Ask what is still standing, make the rest safe together, then run a blameless post-mortem. The author’s name is already in the `git log`, there is no need to read it out loud.',
+          it: 'Adesso metti al posto del telefono una migration andata storta il venerdì pomeriggio. Chi l’ha lanciata lo sa già, e di solito è la persona più silenziosa della call. Chiedere “chi è stato?” serve solo a trovare qualcuno che la prossima volta ti avviserà più tardi. Chiedi cosa è ancora in piedi, rimettete in sicurezza il resto, poi fate un post-mortem blameless. Il nome dell’autore è già nel `git log`, non serve leggerlo ad alta voce.',
+          en: 'Now swap the phone for a migration gone wrong on a Friday afternoon. Whoever launched it already knows, and is usually the quietest person on the call. Asking “who did this?” only gets you someone who will tell you later next time. Ask what is still standing, make the rest safe together, then run a blameless post-mortem. The author’s name is already in the `git log`, there is no need to read it out loud.',
         },
       },
       {
         heading: { it: 'Lascia la tastiera', en: 'Let go of the keyboard' },
         text: {
-          it: 'Un’altra volta Bing ha un cerotto fatto con il nastro adesivo, e toglierlo fa male. Flop potrebbe strapparlo e chiudere il ticket in un secondo. Invece si inventa un gioco, così Bing riesce a toglierselo da solo.',
-          en: 'Another time Bing has a plaster made of sticky tape, and taking it off hurts. Flop could rip it off and close the ticket in a second. Instead he makes up a game, so that Bing can take it off himself.',
+          it: 'Passata l’emergenza arriva la tentazione opposta: visto che sai come si fa, finisci tu. Flop non ci casca. Un’altra volta Bing ha un cerotto fatto con il nastro adesivo, e toglierlo fa male. Basterebbe strapparlo per chiudere il ticket in un secondo. Flop invece si inventa un gioco, così Bing riesce a toglierselo da solo.',
+          en: 'Once the emergency is over, the opposite temptation arrives: you know how it is done, so you finish it yourself. Flop does not fall for it. Another time Bing has a plaster made of sticky tape, and taking it off hurts. Ripping it off would close the ticket in a second. Flop makes up a game instead, so that Bing can take it off himself.',
         },
       },
       {
@@ -299,37 +299,33 @@ export const POSTS: readonly Post[] = [
           en: 'Ask what the frog needs',
         },
         text: {
-          it: 'Bing e la sua amica Sula preparano una casa per una rana, dentro un secchio. La rana salta fuori. Flop non dice “ve l’avevo detto”: li aiuta a capire che non avevano pensato abbastanza a cosa serve a una rana.',
-          en: 'Bing and his friend Sula make a home for a frog, inside a bucket. The frog hops out. Flop does not say “I told you so”: he helps them see that they had not thought enough about what a frog needs.',
+          it: 'Le domande servono anche prima, quando non si è ancora rotto niente. Bing e la sua amica Sula preparano una casa per una rana, dentro un secchio. La rana salta fuori. Flop non dice “ve l’avevo detto”: li aiuta a capire che non avevano pensato abbastanza a cosa serve a una rana.',
+          en: 'Questions help earlier too, when nothing has broken yet. Bing and his friend Sula make a home for a frog, inside a bucket. The frog hops out. Flop does not say “I told you so”: he helps them see that they had not thought enough about what a frog needs.',
         },
       },
       {
         text: {
-          it: 'Tutti abbiamo visto un secchio del genere andare in produzione. Architettura pulita, test verdi, e l’utente che salta fuori al primo click. In quel momento un mentor può correggere la soluzione, oppure riportare il team alla domanda che mancava. La correzione sistema quel secchio. La domanda serve anche per il prossimo.',
+          it: 'Tutti abbiamo visto un secchio del genere andare in produzione. Clean Architecture, test verdi, e l’utente che salta fuori al primo click. In quel momento un mentor può correggere la soluzione, oppure riportare il team alla domanda che mancava. Il fix sistema quel secchio. La domanda serve anche per il prossimo.',
           en: 'We have all seen a bucket like that go to production. Clean architecture, green tests, and a user who hops out at the first click. At that point a mentor can fix the solution, or take the team back to the question nobody asked. The fix repairs that bucket. The question helps with the next one too.',
         },
       },
       {
-        heading: {
-          it: 'Rendi visibile il prossimo passo',
-          en: 'Make the next step visible',
-        },
         text: {
-          it: 'All’ora di dormire Flop usa un orologio diviso a spicchi: ogni spicchio è una cosa da fare, una dopo l’altra. Bing guarda e sa a che punto è. È una Kanban board con il WIP limit a uno, e la rispettano pure.',
-          en: 'At bedtime Flop uses a clock divided into slices: each slice is one thing to do, one after the other. Bing looks at it and knows where he is. It is a Kanban board with a WIP limit of one, and they even stick to it.',
+          it: 'Trovata la domanda giusta, bisogna ancora sapere da dove cominciare, e pure per questo Flop ha un metodo. All’ora di dormire usa un orologio diviso a spicchi: ogni spicchio è una cosa da fare, una dopo l’altra. Bing guarda e sa a che punto è. È una Kanban board con il WIP limit a uno, e la rispettano pure.',
+          en: 'Once you have the right question, you still need to know where to begin, and Flop has a method for that too. At bedtime he uses a clock divided into slices: each slice is one thing to do, one after the other. Bing looks at it and knows where he is. It is a Kanban board with a WIP limit of one, and they even stick to it.',
         },
       },
       {
         text: {
-          it: 'A chi è appena entrato nel team non serve sentirsi dire “tranquillo, è tutto su Confluence”. Servono un primo passo chiaro, uno successivo già in vista e qualcuno di calmo a cui chiedere. Dividi il lavoro in pezzi che si possono finire, mettili sulla board e lascia che sia l’altra persona a spostarli in Done.',
-          en: 'Someone who has just joined the team does not need to hear “don’t worry, it’s all on Confluence”. They need a clear first step, the next one already in sight and someone calm to ask. Split the work into pieces that can be finished, put them on the board, and let the other person be the one who moves them to Done.',
+          it: 'Lo stesso orologio serve a chi è appena entrato nel team, che non ha bisogno di sentirsi dire “tranquillo, è tutto su Confluence”. Gli servono un primo passo chiaro, uno successivo già in vista e qualcuno di calmo a cui chiedere. Dividi il lavoro in pezzi che si possono finire, mettili sulla board e lascia che sia l’altra persona a spostarli in Done.',
+          en: 'The same clock helps someone who has just joined the team, who does not need to hear “don’t worry, it’s all on Confluence”. They need a clear first step, the next one already in sight and someone calm to ask. Split the work into pieces that can be finished, put them on the board, and let the other person be the one who moves them to Done.',
         },
       },
       {
         heading: { it: 'Restituisci il merito', en: 'Give the credit back' },
         text: {
-          it: 'Ogni puntata si chiude con la stessa frase, che riprende quello che Bing ha imparato: “è una cosa da Bing”. Di Bing, anche se senza Flop sarebbe finita diversamente.',
-          en: 'Every episode ends with the same line, about whatever Bing has just learned: “it’s a Bing thing”. It is Bing’s, even if without Flop it would have ended differently.',
+          it: 'Quando quel lavoro arriva in Done, resta da dire di chi è. Su questo Flop non ha dubbi: ogni puntata si chiude con la stessa frase, che riprende quello che Bing ha imparato: “è una cosa da Bing”. Di Bing, anche se senza Flop sarebbe finita diversamente.',
+          en: 'When that work reaches Done, it remains to be said whose it is. Flop has no doubts about it: every episode ends with the same line, about whatever Bing has just learned: “it’s a Bing thing”. It is Bing’s, even if without Flop it would have ended differently.',
         },
       },
       {
@@ -341,14 +337,14 @@ export const POSTS: readonly Post[] = [
       {
         heading: { it: 'Dove Flop bara', en: 'Where Flop cheats' },
         text: {
-          it: 'Flop ha un solo Bing, nessuna roadmap e nessuno che gli chieda una stima. Tu hai una release, tre persone da seguire e un calendario che sembra Tetris. Con la produzione ferma la tastiera la prendi, ed è giusto così. Però il giorno dopo torna su quel problema insieme a chi era con te, altrimenti hai risolto un incident e perso una lezione.',
-          en: 'Flop has only one Bing, no roadmap and nobody asking him for an estimate. You have a release, three people to look after and a calendar that looks like Tetris. When production is down you take the keyboard, and rightly so. But the day after, go back to that problem with whoever was there with you, or you have solved an incident and lost a lesson.',
+          it: 'Raccontato così sembra facile, ma Flop gioca con le regole a suo favore: ha un solo Bing, nessuna roadmap e nessuno che gli chieda una stima. Tu hai una release, tre persone da seguire e un calendario che sembra Tetris. Con la produzione ferma la tastiera la prendi, ed è giusto così. Però il giorno dopo torna su quel problema insieme a chi era con te, altrimenti hai risolto un incident e perso una lezione.',
+          en: 'Told this way it sounds easy, but Flop plays with the rules on his side: he has only one Bing, no roadmap and nobody asking him for an estimate. You have a release, three people to look after and a calendar that looks like Tetris. When production is down you take the keyboard, and rightly so. But the day after, go back to that problem with whoever was there with you, or you have solved an incident and lost a lesson.',
         },
       },
       {
         text: {
-          it: 'E i colleghi non sono bambini. Quello che vale anche per loro è il modo: calma, fiducia e un passo indietro al momento giusto. I libri lo spiegano in trecento pagine. Un pupazzo lo fa tutti i giorni, prima di cena.',
-          en: 'And colleagues are not children. What does carry over is the manner: calm, trust, and a step back at the right moment. Books explain it in three hundred pages. A puppet does it every day, before dinner.',
+          it: 'C’è poi una differenza più ovvia: i colleghi non sono bambini. Quello che vale anche per loro è il modo: calma, fiducia e un passo indietro al momento giusto. I libri lo spiegano in trecento pagine. Un pupazzo lo fa tutti i giorni, prima di cena.',
+          en: 'Then there is a more obvious difference: colleagues are not children. What does carry over is the manner: calm, trust, and a step back at the right moment. Books explain it in three hundred pages. A puppet does it every day, before dinner.',
         },
       },
       {
@@ -379,7 +375,7 @@ export const POSTS: readonly Post[] = [
       en: 'Tuning, patterns and songs, through the eyes of a developer.',
     },
     tag: { it: 'chitarra', en: 'guitar' },
-    minutes: 3,
+    minutes: 4,
     images: [
       {
         src: '/images/fretboard-sistema-operativo/manico-nel-pc.webp',
@@ -429,14 +425,14 @@ export const POSTS: readonly Post[] = [
           en: 'Read the docs of the tuning',
         },
         text: {
-          it: 'Legno e corde sono l’hardware. Da soli non dicono dove stanno le note: lo decide l’accordatura. Mi, La, Re, Sol, Si, Mi: tutti intervalli di quarta, tranne quello tra Sol e Si, che è una terza maggiore.',
-          en: 'Wood and strings are the hardware. On their own they do not say where the notes are: the tuning does. E, A, D, G, B, E: all fourths, except the step between G and B, which is a major third.',
+          it: 'Per vedere se l’idea regge conviene partire dal basso. Legno e corde sono l’hardware, e da soli non dicono dove stanno le note: lo decide l’accordatura. Mi, La, Re, Sol, Si, Mi: tutti intervalli di quarta, tranne quello tra Sol e Si, che è una terza maggiore.',
+          en: 'To see whether the idea holds, it is best to start from the bottom. Wood and strings are the hardware, and on their own they do not say where the notes are: the tuning does. E, A, D, G, B, E: all fourths, except the step between G and B, which is a major third.',
         },
       },
       {
         text: {
-          it: 'La prima volta sembra il classico workaround lasciato lì da qualcuno che poi ha cambiato azienda. Invece è una scelta di design: è quella terza che tiene gli accordi sotto le dita. Prima di chiamare bug una stranezza, chiediti quale problema risolve. Vale per la chitarra e per il codice che hai ereditato.',
-          en: 'At first it looks like the classic workaround left there by someone who has since changed jobs. It is a design choice instead: that third is what keeps chords under your fingers. Before you call an oddity a bug, ask which problem it solves. That goes for the guitar and for the code you inherited.',
+          it: 'Quella terza, la prima volta, sembra il classico workaround lasciato lì da qualcuno che poi ha cambiato azienda. Invece è una scelta di design: è lei che tiene gli accordi sotto le dita. Prima di chiamare bug una stranezza, chiediti quale problema risolve. Vale per la chitarra e per il codice che hai ereditato.',
+          en: 'At first that third looks like the classic workaround left there by someone who has since changed jobs. It is a design choice instead: it is what keeps chords under your fingers. Before you call an oddity a bug, ask which problem it solves. That goes for the guitar and for the code you inherited.',
         },
       },
       {
@@ -445,14 +441,14 @@ export const POSTS: readonly Post[] = [
           en: 'Learn five shapes, not a hundred chords',
         },
         text: {
-          it: 'Da quell’accordatura escono cinque forme di accordo maggiore: Do, La, Sol, Mi, Re, in inglese *CAGED*. Si incastrano una nell’altra, sempre nello stesso ordine, e coprono tutta la fretboard. Poi il giro ricomincia. È una API con cinque metodi e nessuna breaking change da secoli.',
-          en: 'That tuning gives you five major chord shapes: C, A, G, E, D, hence *CAGED*. They fit into one another, always in the same order, and cover the whole fretboard. Then the cycle starts again. It is an API with five methods and no breaking changes in centuries.',
+          it: 'Il problema che risolve si vede appena provi a suonare un accordo. Da quell’accordatura escono cinque forme di accordo maggiore: Do, La, Sol, Mi, Re, in inglese *CAGED*. Si incastrano una nell’altra, sempre nello stesso ordine, e coprono tutta la fretboard. Poi il giro ricomincia. È una API con cinque metodi e nessuna breaking change da secoli.',
+          en: 'You see the problem it solves as soon as you try to play a chord. That tuning gives you five major chord shapes: C, A, G, E, D, hence *CAGED*. They fit into one another, always in the same order, and cover the whole fretboard. Then the cycle starts again. It is an API with five methods and no breaking changes in centuries.',
         },
       },
       {
         text: {
-          it: 'Un accordo aperto è un valore hardcoded: vale solo lì, in fondo al manico. Con il barré la stessa forma diventa una funzione, e il tasto è il parametro:',
-          en: 'An open chord is a hardcoded value: it only works there, at the end of the neck. With a barre the same shape becomes a function, and the fret is its parameter:',
+          it: 'Come ogni API, va chiamata nel modo giusto. Un accordo aperto è un valore hardcoded: vale solo lì, in fondo al manico. Con il barré la stessa forma diventa una funzione, e il tasto è il parametro:',
+          en: 'Like any API, it has to be called the right way. An open chord is a hardcoded value: it only works there, at the end of the neck. With a barre the same shape becomes a function, and the fret is its parameter:',
         },
       },
       {
@@ -479,16 +475,15 @@ play(E_SHAPE, 3); // G D G B D G, G major`,
         },
       },
       {
-        heading: { it: 'Riusa i pattern', en: 'Reuse the patterns' },
         text: {
-          it: 'Sopra le cinque forme si appoggiano arpeggi e scale, e condividono la stessa struttura. L’accordo sono le note suonate insieme, l’arpeggio le stesse note una alla volta, la scala riempie gli spazi in mezzo. Moduli piccoli, una responsabilità ciascuno, facili da comporre. Clean Code, con i calli sulle dita.',
-          en: 'Arpeggios and scales rest on top of the five shapes and share the same structure. A chord is the notes played together, an arpeggio the same notes one at a time, a scale fills the gaps in between. Small modules, one responsibility each, easy to compose. Clean Code, with calluses.',
+          it: 'Una volta che la forma è una funzione, puoi riusarla per tutto il resto. Sopra le cinque forme si appoggiano arpeggi e scale, e condividono la stessa struttura. L’accordo sono le note suonate insieme, l’arpeggio le stesse note una alla volta, la scala riempie gli spazi in mezzo. Moduli piccoli, una responsabilità ciascuno, facili da comporre. È Clean Code, con i calli sulle dita.',
+          en: 'Once the shape is a function, you can reuse it for everything else. Arpeggios and scales rest on top of the five shapes and share the same structure. A chord is the notes played together, an arpeggio the same notes one at a time, a scale fills the gaps in between. Small modules, one responsibility each, easy to compose. It is Clean Code, with calluses.',
         },
       },
       {
         text: {
-          it: 'Quando studi una scala nuova, cerca prima la forma che c’è sotto. Se la trovi, stai estendendo una classe che conosci già. Se non la trovi, stai imparando a memoria un’altra password.',
-          en: 'When you study a new scale, look for the shape underneath first. If you find it, you are extending a class you already know. If you do not, you are memorizing one more password.',
+          it: 'Per questo, quando studi una scala nuova, cerca prima la forma che c’è sotto. Se la trovi, stai estendendo una classe che conosci già. Se non la trovi, stai imparando a memoria un’altra password.',
+          en: 'So when you study a new scale, look for the shape underneath first. If you find it, you are extending a class you already know. If you do not, you are memorizing one more password.',
         },
       },
       {
@@ -497,14 +492,14 @@ play(E_SHAPE, 3); // G D G B D G, G major`,
           en: 'Write software, meaning songs',
         },
         text: {
-          it: 'Una canzone è un’applicazione: prende i pattern dalla libreria, li mette in ordine e ci aggiunge la sua logica. Per questo tante canzoni usano gli stessi giri di accordi, come tanti prodotti usano gli stessi design pattern. Nessuno ha mai lasciato un concerto perché il ritornello aveva dipendenze in comune con un altro. Conta *come lo metti insieme*.',
-          en: 'A song is an application: it takes patterns from the library, puts them in order and adds its own logic. That is why so many songs share the same chord progressions, just as many products share the same design patterns. Nobody has ever walked out of a concert because the chorus had dependencies in common with another one. What counts is *how you put it together*.',
+          it: 'Fin qui hai il sistema operativo e la libreria, manca il software. Una canzone è un’applicazione: prende i pattern dalla libreria, li mette in ordine e ci aggiunge la sua logica. Per questo tante canzoni usano gli stessi giri di accordi, come tanti prodotti usano gli stessi design pattern. Nessuno ha mai lasciato un concerto perché il ritornello aveva una dependency in comune con un altro. Conta *come lo metti insieme*.',
+          en: 'So far you have the operating system and the library, and the software is missing. A song is an application: it takes patterns from the library, puts them in order and adds its own logic. That is why so many songs share the same chord progressions, just as many products share the same design patterns. Nobody has ever walked out of a concert because the chorus had dependencies in common with another one. What counts is *how you put it together*.',
         },
       },
       {
         text: {
-          it: 'Puoi anche cambiare sistema operativo. Con un’accordatura aperta, per esempio in *open G*, le vecchie forme non girano più, però cose che prima erano scomode diventano semplici. È una migration: prima di farla, controlla cosa smette di funzionare.',
-          en: 'You can change the operating system too. With an open tuning, *open G* for example, the old shapes no longer run, but things that used to be awkward become simple. It is a migration: check what stops working before you start.',
+          it: 'E se quello che vuoi scrivere sta scomodo sotto le dita, puoi anche cambiare sistema operativo. Con un’accordatura aperta, per esempio in *open G*, le vecchie forme non girano più, però passaggi che prima erano faticosi diventano semplici. È una migration: prima di farla, controlla cosa smette di funzionare.',
+          en: 'And if what you want to write sits awkwardly under your fingers, you can change the operating system too. With an open tuning, *open G* for example, the old shapes no longer run, but passages that used to be hard work become simple. It is a migration: check what stops working before you start.',
         },
       },
       {
@@ -513,14 +508,14 @@ play(E_SHAPE, 3); // G D G B D G, G major`,
           en: 'Where the analogy crashes',
         },
         text: {
-          it: 'Un programma corretto fa sempre la stessa cosa, ed è un pregio. Una canzone suonata sempre uguale è una suoneria. Puoi avere tutti i pattern giusti e suonare qualcosa che compila ma non dice niente: tempo, dinamica e intenzione non stanno in nessuna libreria.',
-          en: 'A correct program always does the same thing, and that is a virtue. A song always played the same way is a ringtone. You can have all the right patterns and play something that compiles but says nothing: timing, dynamics and intention are not in any library.',
+          it: 'Fino a questo punto l’analogia regge, poi arriva il momento di suonare davanti a qualcuno. Un programma corretto fa sempre la stessa cosa, ed è un pregio. Una canzone suonata sempre uguale è una suoneria. Puoi avere tutti i pattern giusti e suonare qualcosa che compila ma non dice niente: tempo, dinamica e intenzione non stanno in nessuna libreria.',
+          en: 'Up to this point the analogy holds, then comes the moment to play in front of someone. A correct program always does the same thing, and that is a virtue. A song always played the same way is a ringtone. You can have all the right patterns and play something that compiles but says nothing: timing, dynamics and intention are not in any library.',
         },
       },
       {
         text: {
-          it: 'Conoscere il sistema serve a questo: a smettere di pensare a dove mettere le dita e iniziare a pensare a cosa vuoi dire. Quella parte non ha documentazione.',
-          en: 'That is what knowing the system is for: you stop thinking about where to put your fingers and start thinking about what you want to say. That part has no documentation.',
+          it: 'Conoscere il sistema serve proprio ad arrivare lì: a smettere di pensare a dove mettere le dita e iniziare a pensare a cosa vuoi dire. Quella parte non ha documentazione.',
+          en: 'Knowing the system is how you get there: you stop thinking about where to put your fingers and start thinking about what you want to say. That part has no documentation.',
         },
       },
     ],
