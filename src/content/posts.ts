@@ -8,8 +8,8 @@ export const POSTS: readonly Post[] = [
     date: '2026-12-29',
     draft: true,
     title: {
-      it: 'Un bug lo impari una volta, il monitoring no',
-      en: 'You learn a bug once, monitoring takes practice',
+      it: 'Il bug è servito, non sprechiamolo',
+      en: 'Never waste a good bug',
     },
     excerpt: {
       it: 'Ore di debug lasciano il segno. Perché servano a qualcosa, devono diventare una procedura.',
