@@ -87,7 +87,7 @@ export const POSTS: readonly Post[] = [
       },
       {
         text: {
-          it: 'Le risposte portano quasi sempre nello stesso posto: il problema c’era, ma nessuno poteva vederlo. Mancava un log, una metric, un alert. In altre parole mancava il monitoring, ed è da lì che conviene ripartire.',
+          it: 'Le risposte portano quasi sempre nello stesso posto: il problema c’era, ma nessuno poteva vederlo. Mancava un log, una metrica, un alert. In altre parole mancava il monitoring, ed è da lì che conviene ripartire.',
           en: 'The answers almost always lead to the same place: the problem was there, but nobody could see it. A log was missing, or a metric, or an alert. In other words, monitoring was missing, and that is the place to start again from.',
         },
       },
@@ -139,8 +139,8 @@ export const POSTS: readonly Post[] = [
       },
       {
         text: {
-          it: 'La rule parte da un sintomo che l’utente sente, aspetta dieci minuti prima di mandare l’alert e indica il runbook da seguire. Quello che l’AI non può sapere è se il 2% di errori sia un disastro o un normale lunedì: la threshold la decide chi conosce il prodotto. E prima di fidarti, provoca l’errore in staging e verifica che l’alert ti arrivi davvero. Un alert che nessuno ha mai visto scattare è solo YAML ottimista.',
-          en: 'The rule starts from a symptom users feel, waits ten minutes before sending the alert and points to the runbook to follow. What AI cannot know is whether 2% of errors is a disaster or a normal Monday: the threshold is up to someone who knows the product. And before you trust it, cause the error in staging and check that the alert really reaches you. An alert nobody has ever seen fire is just optimistic YAML.',
+          it: 'La rule parte da un sintomo che l’utente sente, aspetta dieci minuti prima di mandare l’alert e indica il runbook da seguire. Quello che l’AI non può sapere è se il 2% di errori sia un disastro o un normale lunedì: la threshold la decide chi conosce il prodotto. E prima di fidarti, provoca l’errore in staging e verifica che l’alert ti arrivi davvero. Un alert che non hai mai visto scattare rischia di essere solo lavoro inutile.',
+          en: 'The rule starts from a symptom users feel, waits ten minutes before sending the alert and points to the runbook to follow. What AI cannot know is whether 2% of errors is a disaster or a normal Monday: the threshold is up to someone who knows the product. And before you trust it, cause the error in staging and check that the alert really reaches you. An alert you have never seen fire may well be wasted work.',
         },
       },
       {
